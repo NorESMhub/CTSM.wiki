@@ -6,7 +6,7 @@
 
 2. @rosiealice gave a talk on the latest calibration efforts which are looking good. [here](https://docs.google.com/presentation/d/1LajDaZ5-OuLvU0EkkytmgGbNFQcqdtVi55NaLv3Njp8/edit)
 
-3. We will have a meeting about the NOCOMP restart bug next week. Greg will organise time.
+3. We will have a meeting about the NOCOMP restart bug next week. Greg will organise the time.
 
 4. New updated issue on fire emissions logic:  https://github.com/NGEET/fates/issues/1088 
 
