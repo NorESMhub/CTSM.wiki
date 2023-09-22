@@ -14,7 +14,7 @@ https://github.com/orgs/NorESMhub/projects/5
 
 4. INES2 WP descriptions.  
 
-5. We had a CLM meeting on the[ESCOMP CTSM-FATES tasks board](https://github.com/orgs/ESCOMP/projects/10) , which are heavily parallel with our board.
+5. We had a CLM meeting on the[ESCOMP CTSM-FATES tasks board](https://github.com/orgs/ESCOMP/projects/10) , which are heavily parallel with our board. The notes should be [in the minutes]( https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2023-Science) (but are not yet.. 
 
 
 Actions: 
