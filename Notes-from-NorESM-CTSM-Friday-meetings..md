@@ -1,4 +1,4 @@
-
+## Agenda for next meeting. 
 
 ## Notes from 22 Sept 2023
 
@@ -8,7 +8,9 @@ https://github.com/orgs/NorESMhub/projects/5
 
 2. @rosiealice gave a talk on the latest calibration efforts which are looking good. 
 
-3. We will have a meeting about the NOCOMP restart bug next week. Greg will organise time. 
+3. We will have a meeting about the NOCOMP restart bug next week. Greg will organise time.
+
+4. INES2 WP descriptions.  
 
 Actions: 
 - Rosie to send Mariana restart dataset . 
