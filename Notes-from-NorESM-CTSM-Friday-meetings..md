@@ -12,6 +12,8 @@
 
 5. We had a CLM meeting on the[ESCOMP CTSM-FATES tasks board](https://github.com/orgs/ESCOMP/projects/10) , which are heavily parallel with our board. The notes should be [in the minutes]( https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2023-Science) (but are not yet.. 
 
+6. INES2 planning underway. WP2 (land) and WP4(coupling) most relevant here. 
+
 
 Actions: 
 - Rosie to send Mariana restart dataset . Mariana will run a restart test. 
