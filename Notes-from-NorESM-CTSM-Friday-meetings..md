@@ -14,5 +14,8 @@ https://github.com/orgs/NorESMhub/projects/5
 
 4. INES2 WP descriptions.  
 
+5. We had a CLM meeting on the[ESCOMP CTSM-FATES tasks board](https://github.com/orgs/ESCOMP/projects/10) , which are heavily parallel with our board.
+
+
 Actions: 
 - Rosie to send Mariana restart dataset . 
