@@ -4,7 +4,7 @@
 
 1. We have created [this board](https://github.com/orgs/NorESMhub/projects/5) to track issues with FATES that need to be completed for the sake of the coupled NorESM FATES_NOCOMP 
 
-2. @rosiealice gave a talk on the latest calibration efforts which are looking good. 
+2. @rosiealice gave a talk on the latest calibration efforts which are looking good. [here](https://docs.google.com/presentation/d/1LajDaZ5-OuLvU0EkkytmgGbNFQcqdtVi55NaLv3Njp8/edit)
 
 3. We will have a meeting about the NOCOMP restart bug next week. Greg will organise time.
 
@@ -14,4 +14,4 @@
 
 
 Actions: 
-- Rosie to send Mariana restart dataset . 
+- Rosie to send Mariana restart dataset . Mariana will run a restart test. 
