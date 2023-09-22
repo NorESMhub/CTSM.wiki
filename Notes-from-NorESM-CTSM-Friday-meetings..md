@@ -10,6 +10,8 @@ https://github.com/orgs/NorESMhub/projects/5
 
 3. We will have a meeting about the NOCOMP restart bug next week. Greg will organise time.
 
+4. New updated issue on fire emissions logic:  https://github.com/NGEET/fates/issues/1088
+
 4. INES2 WP descriptions.  
 
 Actions: 
