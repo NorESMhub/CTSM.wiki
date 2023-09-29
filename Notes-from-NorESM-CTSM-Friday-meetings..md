@@ -4,7 +4,7 @@
 
 Discussion of FRAM: 
 1. Discussion with Greg and Ryan on FATES NOCOMP bug will happen on friday at 5pm 
-2. INES2 land model work package in preparation. 
+2. INES2 land model work package in preparation. Rosie & Heiko leading WP2. Please get in touch if you want to discuss anything. 
 3. Adele Zaini will start PhD on Oct 16th working on BVOCs in NorESM/CTSM/FATES
 4. Interesting discussion of modularity on [ILMF forum](https://hydro-jules.org/international-land-modeling-forum-ilmf). Model parameterization forum on Oct 10th. 
 5. New progress on calibration of tree allometry and respiration in FATES (Jessie Needham and Adrianna Foster). Much healthier boreal forest! (was a big bias in last weeks calibration). 
