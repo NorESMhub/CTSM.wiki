@@ -1,5 +1,16 @@
 ## Agenda for next meeting. 
 
+## Notes from 29 Sept 2023
+
+Discussion of FRAM: 
+1. Discussion with Greg and Ryan on FATES NOCOMP bug will happen on friday at 5pm 
+2. INES2 land model work package in preparation. 
+3. Adele Zaini will start PhD on Oct 16th working on BVOCs in NorESM/CTSM/FATES
+4. Interesting discussion of modularity on [ILMF forum](https://hydro-jules.org/international-land-modeling-forum-ilmf). Model parameterization forum on Oct 10th. 
+5. New progress on calibration of tree allometry and respiration in FATES (Jessie Needham and Adrianna Foster). Much healthier boreal forest! (was a big bias in last weeks calibration). 
+6. 
+
+
 ## Notes from 22 Sept 2023
 
 1. We have created [this board](https://github.com/orgs/NorESMhub/projects/5) to track issues with FATES that need to be completed for the sake of the coupled NorESM FATES_NOCOMP 
