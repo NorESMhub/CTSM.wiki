@@ -8,8 +8,7 @@ Discussion of FRAM:
 3. Adele Zaini will start PhD on Oct 16th working on BVOCs in NorESM/CTSM/FATES
 4. Interesting discussion of modularity on [ILMF forum](https://hydro-jules.org/international-land-modeling-forum-ilmf). Model parameterization forum on Oct 10th. 
 5. New progress on calibration of tree allometry and respiration in FATES (Jessie Needham and Adrianna Foster). Much healthier boreal forest! (was a big bias in last weeks calibration). 
-6. 
-
+6. Need to decide on he CTSM version for NorESM2.1. The current tag is v5.0.14 
 
 ## Notes from 22 Sept 2023
 
