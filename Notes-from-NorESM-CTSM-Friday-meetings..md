@@ -1,5 +1,11 @@
 ## Agenda for next meeting. 
 
+## Notes from Oct 27 2023
+-Discussion of Fram CESM compilation issues. 
+-Restart bug for FATES.
+-INES2 proposal  
+
+
 ## Notes from 29 Sept 2023
 
 Discussion of FRAM: 
