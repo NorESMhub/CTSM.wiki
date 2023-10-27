@@ -1,9 +1,10 @@
 ## Agenda for next meeting. 
 
 ## Notes from Oct 27 2023
--Discussion of Fram CESM compilation issues. 
--Restart bug for FATES.
--INES2 proposal  
+
+1. Discussion of Fram CESM compilation issues. Discussion [here](https://github.com/NorESMhub/CTSM/discussions/37)
+2. Restart bug for FATES.
+3. NES2 proposal  
 
 
 ## Notes from 29 Sept 2023
