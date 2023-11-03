@@ -4,6 +4,7 @@
 1. Issue with input data disk space. Do we want to be testing etc on Fram as well as Betsy? 
 Fram mostly used for offline land configurations. Do we need coupled model to be tested there? 
 Mat and Mariana to discuss Betsy vs Fram usage. UiO people mostly using Betsy with release tags. Other developers using Fram. 
+NorESM-3alpha is current development branch. 
 
 2. Discussion with Betty on MIMICS+
 3. Next steps with FATES once restart bug is fixed. 
