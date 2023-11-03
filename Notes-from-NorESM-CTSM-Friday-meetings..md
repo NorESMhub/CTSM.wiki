@@ -14,8 +14,6 @@ NorESM-3alpha is current development branch.
 
 - Need for N cycle to be linked from FATES to CTSM. Plan to do the CTSM side changes on the NorESM branch, .
 
-Need to write documentation for MIMICs. 
-
 ## Notes from Oct 27 2023
 
 1. Discussion of Fram CESM compilation issues. Discussion [here](https://github.com/NorESMhub/CTSM/discussions/37)
