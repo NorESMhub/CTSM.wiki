@@ -8,6 +8,13 @@ NorESM-3alpha is current development branch.
 
 2. Discussion with Betty on MIMICS+
 3. Next steps with FATES once restart bug is fixed. 
+- Wait until the radiation scheme and the bugfix for FATES restart are available to do performance tests. D these at nominal 1 degree resolution 
+  
+- Spin-up script sorted for FATES. Issue added to [project board](https://github.com/orgs/NorESMhub/projects/5/views/1)
+
+- Need for N cycle to be linked from FATES to CTSM. Plan to do the CTSM side changes on the NorESM branch, .
+
+Need to write documentation for MIMICs. 
 
 ## Notes from Oct 27 2023
 
