@@ -1,5 +1,10 @@
 ## Agenda for next meeting. 
 
+## Notes from 3 Nov 2023. 
+1. Issue with input data disk space. Do we want to be testing etc on Fram as well as Betsy? 
+Fram mostly used for offline land configurations. Do we need coupled model to be tested there? 
+
+
 ## Notes from Oct 27 2023
 
 1. Discussion of Fram CESM compilation issues. Discussion [here](https://github.com/NorESMhub/CTSM/discussions/37)
