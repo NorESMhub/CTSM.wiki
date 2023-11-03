@@ -4,6 +4,8 @@
 1. Issue with input data disk space. Do we want to be testing etc on Fram as well as Betsy? 
 Fram mostly used for offline land configurations. Do we need coupled model to be tested there? 
 
+2. Discussion with Betty on MIMICS+
+3. Next steps with FATES once restart bug is fixed. 
 
 ## Notes from Oct 27 2023
 
