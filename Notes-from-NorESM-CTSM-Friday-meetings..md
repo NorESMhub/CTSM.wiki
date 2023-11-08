@@ -8,7 +8,7 @@ NorESM-3alpha is current development branch.
 
 2. Discussion with Betty on MIMICS+
 3. Next steps with FATES once restart bug is fixed. 
-- Wait until the radiation scheme and the bugfix for FATES restart are available to do performance tests. D these at nominal 1 degree resolution 
+- Wait until the radiation scheme and the bugfix for FATES restart are available to do performance tests. Do these with NOCOMP at nominal 1 degree resolution (also FV 2 degree). FATES performance should spin up in 20 years - also verify this.
   
 - Spin-up script sorted for FATES. Issue added to [project board](https://github.com/orgs/NorESMhub/projects/5/views/1)
 
