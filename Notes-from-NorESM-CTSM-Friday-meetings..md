@@ -1,5 +1,12 @@
 ## Agenda for next meeting. 
 
+## November 10 2023
+1. Performance Test for FATES. Use the current out of the box. 
+2. INES2
+2. 
+3. 
+
+
 ## Notes from 3 Nov 2023. 
 1. Issue with input data disk space. Do we want to be testing etc on Fram as well as Betsy? 
 Fram mostly used for offline land configurations. Do we need coupled model to be tested there? 
