@@ -2,7 +2,7 @@
 
 
 
-## November 10 2023
+## Notes from November 10 2023
 1. Performance Test for FATES. Use the current out of the box. Need to define the compset, tag resolution etc. Will wait for the restart bug to come into CTSM. Issue [here](https://github.com/NorESMhub/CTSM/issues/29) 
 2. INES2 - need to clearly state what will happen without more funding. 
 3. Need to decide whether FATES tags live inside the NorESM repo or the NGEET repo. 
