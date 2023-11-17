@@ -1,5 +1,7 @@
 ## Agenda for next meeting. 
 
+Project board for NorESM-FATES ives on the NorESM repo [here](https://github.com/orgs/NorESMhub/projects/5/views/1)
+
 
 
 ## Notes from November 10 2023
