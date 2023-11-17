@@ -1,6 +1,23 @@
 ## Agenda for next meeting. 
 
-Project board for NorESM-FATES ives on the NorESM repo [here](https://github.com/orgs/NorESMhub/projects/5/views/1)
+Project board for NorESM-FATES lives on the NorESM repo [here](https://github.com/orgs/NorESMhub/projects/5/views/1)
+
+## Notes from November 17th 2023
+
+1. Issue in `call t_start()`  in CNDriver
+2. Compset for use_fates_nocomp
+3. Output for performance testing: 
+   - Runs with standard output + PFS tests
+   - [Fates hist PR](https://github.com/NGEET/fates/pull/1119)
+   - Output for spinup: FATES_VEGC, LAI +??? 
+4. [CTSM5.2 project](https://github.com/ESCOMP/CTSM/projects/36) [CTSM5.2 branch](https://github.com/ESCOMP/CTSM/tree/ctsm5.2.mksurfdata)
+5. Timeline for CTSM6.0 and CESM3: 
+   - Preliminary: Winter 2024: includes CTSM5.2, Matrix CN, Dust emissions, Tillage ...
+   - Code freeze: Summer 2024
+   - Tunning: Winter - pre-tunning, Summer: actual tunning.
+6. ILAMB and diagnostics, PPE diagnostics. NorESM tunning: which diagnostic package to use? 
+7. [Landuse and preproc tools for mksruf_*](https://github.com/ESCOMP/CTSM/discussions/2206)
+
 
 
 
