@@ -2,6 +2,11 @@
 
 Project board for NorESM-FATES lives on the NorESM repo [here](https://github.com/orgs/NorESMhub/projects/5/views/1)
 
+## Notes from 24th November 2023. 
+CLM-FATES is three times slower than CLM51 after 35 years. 
+Mariana to make the FBG true for the timing test. This should improve timing.
+We discuss the setup for NOCOMP mode.  
+
 ## Notes from November 17th 2023
 
 1. Issue in `call t_start()`  in CNDriver
