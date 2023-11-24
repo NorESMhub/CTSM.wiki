@@ -7,6 +7,7 @@ CLM-FATES is three times slower than CLM51 after 35 years.
 Mariana to make the FBG true for the timing test. This should improve timing.
 We discusses the sunderlying setup for NOCOMP mode in light of the potential to improve the speed with fewer cohorts etc.
 [link to charlie's slide deck here](https://docs.google.com/presentation/d/1R9bTNjlN6jiFLHD4dR8uFW6dGPp3Y0z0vDyXXTB9G48/edit#slide=id.p)
+<img width="308" alt="image" src="https://github.com/NorESMhub/CTSM/assets/12954691/f7f043ee-8c1a-442d-a6c3-1a8988b04c11">
 
 ## Notes from November 17th 2023
 
