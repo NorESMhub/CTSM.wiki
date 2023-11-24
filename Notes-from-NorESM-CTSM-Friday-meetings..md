@@ -5,7 +5,8 @@ Project board for NorESM-FATES lives on the NorESM repo [here](https://github.co
 ## Notes from 24th November 2023. 
 CLM-FATES is three times slower than CLM51 after 35 years. 
 Mariana to make the FBG true for the timing test. This should improve timing.
-We discuss the setup for NOCOMP mode.  
+We discusses the sunderlying setup for NOCOMP mode in light of the potential to improve the speed with fewer cohorts etc.
+[link to charlie's slide deck here](https://docs.google.com/presentation/d/1R9bTNjlN6jiFLHD4dR8uFW6dGPp3Y0z0vDyXXTB9G48/edit#slide=id.p)
 
 ## Notes from November 17th 2023
 
