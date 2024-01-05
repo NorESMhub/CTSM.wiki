@@ -1,7 +1,7 @@
 ## Agenda for next meeting. 
 
 ## Notes from Jan 4th meeting
-Issues to make FATES operational for NorESM5.2
+Issues to make FATES operational for NorESM2.5
 
 - Init_interp issues. Will NorESM spin-up different resolutions independantly? 
 - Ways to visualize spectral element (ask Keith). 
