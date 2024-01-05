@@ -2,8 +2,7 @@
 
 
 ## Notes from Jan 4th meeting
-[FATES gantt chart]
-(https://docs.google.com/presentation/d/18zroN_251jpzrxZ12PM8Vx54eS4A4KBEdnS5qwtXJKY/edit#slide=id.g29c54678d5b_0_0)
+[FATES gantt chart](https://docs.google.com/presentation/d/18zroN_251jpzrxZ12PM8Vx54eS4A4KBEdnS5qwtXJKY/edit#slide=id.g29c54678d5b_0_0)
 
 Project board for NorESM-FATES lives on the NorESM repo [here](https://github.com/orgs/NorESMhub/projects/5/views/1)
 
