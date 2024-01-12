@@ -1,5 +1,13 @@
 ## Agenda for next meeting. 
 
+As soon as two stream tag is in at ESCOMP.
+ - Mariana will do 2deg 10-20-year FateNoComp and BgcCrop degree runs with NorESM2.5-dev CAM on the finite volume grid on the piControl. 
+ - First, offline spinup with CPL history from CMIP6. Namelist to run both ???? 
+ - Rosie will provide the parameter file tag. Make a tag on NorESM-tage for checking out the new parameter file.
+ - Make a CTSM tag that corresponding to the two-stream tag at ESCOMP. 
+ - Make another tag of the one above which points to fates tag Rosie will provide.
+ - Make a NorESM tag to point to CTSM tag above.
+
 ## Notes from Jan 4th meeting
 Issues to make FATES operational for NorESM2.5
 
