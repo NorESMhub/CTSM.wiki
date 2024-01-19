@@ -11,6 +11,7 @@
    - Run on different grids for the atmosphere and land.
       - More runtime
       - Changing coupling variables when regriding. ATMxLND will not be as straightforward as in 1to1
+   - Make a package out of CAM package for CLM. 
 
 
 
