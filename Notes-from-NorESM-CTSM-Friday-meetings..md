@@ -1,5 +1,20 @@
 ## Agenda for next meeting. 
 
+## Notes 19th January 2024
+
+ - NorESM AMIP run with SE NorESM
+ - Same but with FATES
+ - Diagnostics for SE. CAM diagnostic package with xESMF by Jessie (but it's slow). 
+   - Use Keith NCL scripts
+   - Output at 1 degree at run-time
+      - Loose relationships within a gridcell for land variables
+   - Run on different grids for the atmosphere and land.
+      - More runtime
+      - Changing coupling variables when regriding. ATMxLND will not be as straightforward as in 1to1
+
+
+
+## Notes from 12th January 2024. 
 As soon as two stream tag is in at ESCOMP.
  - Mariana will do 2deg 10-20-year FateNoComp and BgcCrop degree runs with NorESM2.5-dev CAM on the finite volume grid on the piControl. 
  - First, offline spinup with CPL history from CMIP6. Namelist to run both ???? 
@@ -8,7 +23,7 @@ As soon as two stream tag is in at ESCOMP.
  - Make another tag of the one above which points to fates tag Rosie will provide.
  - Make a NorESM tag to point to CTSM tag above.
 
-## Notes from Jan 4th meeting
+## Notes from 4th January 2024 meeting
 Issues to make FATES operational for NorESM2.5
 
 - Init_interp issues. Will NorESM spin-up different resolutions independantly? 
