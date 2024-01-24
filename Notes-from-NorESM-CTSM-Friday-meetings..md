@@ -1,5 +1,11 @@
 ## Agenda for next meeting. 
 
+## Notes 26th January 2024
+### Agenda
+ - CTSM/FATES tags woth TwoStream tests
+ - Frost hardening mortality PR.
+
+
 ## Notes 19th January 2024
 
  - NorESM AMIP run with SE NorESM
