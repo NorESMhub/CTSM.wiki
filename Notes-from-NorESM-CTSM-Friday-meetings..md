@@ -4,7 +4,7 @@
 ### Agenda
  - CTSM/FATES tags woth TwoStream tests
  - Frost hardening mortality PR.
--  FATES-SP calibration update here: FATES calibration updates here 
+-  FATES-SP calibration update here: FATES calibration updates 
 [here](https://webext.cgd.ucar.edu/I2000/FATES_global_4x5/lnd/_build_FATES/index.html)
 
 
