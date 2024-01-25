@@ -11,14 +11,14 @@
 - Defining configuration for the first tests of NorESM2.5. Waiting for some OsloAERO tunings from NCAR. Mariana has some issues with restarts in 1850. 
 - We need to define a configuration in FATES for testing. Steps that this might include. 
 
-Hierarchy of FATES complexity runs. 
+#### Hierarchy of FATES complexity runs. 
 1. FATES-SP default configuration
 2. FATES-SP new configuration/parameters (Rosie and Adrianna)
 3. FATES-NOCOMP existing parameterization from Jessie (with or without the modifications to leaf layers). Needs to be spun up (1850, transient etc.) 
 4. FATES-NOCOMP/CN.
 5. FATES-NOCOMP/CN with land use. 
 
-Summary of Spectral Element diagnostics
+####  Summary of Spectral Element diagnostics
 - SE runs do not work in the normal diagnostics package. 
 - xESMF can be used in python to plot data, but isn`t part of a running diagnostics package yet. 
 - Tri-grid capacity can in principle run atmosphere on SE and land on FV but this is scientifically wierd. 
