@@ -13,7 +13,7 @@
 
 Hierarchy of FATES complexity runs. 
 1. FATES-SP default configuration
-2. FATES-SP new confuguration/parameters (Rosie and Adrianna)
+2. FATES-SP new configuration/parameters (Rosie and Adrianna)
 3. FATES-NOCOMP existing parameterization from Jessie (with or without the modifications to leaf layers). Needs to be spun up (1850, transient etc.) 
 4. FATES-NOCOMP/CN.
 5. FATES-NOCOMP/CN with land use. 
