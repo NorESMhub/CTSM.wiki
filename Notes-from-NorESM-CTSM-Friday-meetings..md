@@ -18,11 +18,12 @@ Hierarchy of FATES complexity runs.
 4. FATES-NOCOMP/CN.
 5. FATES-NOCOMP/CN with land use. 
 
-Spectral element diagnostics
+Summary of Spectral Element diagnostics
 - SE runs do not work in the normal diagnostics package. 
 - xESMF can be used in python to plot data, but isn`t part of a running diagnostics package yet. 
 - Tri-grid capacity can in principle run atmosphere on SE and land on FV but this is scientifically wierd. 
-- 
+- Keith O is using an old NCL diagnostics package with FV coupled versions to debug the CLM5.1 coupled issues (effort is mostly around snow and albedo and shrubs). 
+
 
 ## Notes 19th January 2024
 
