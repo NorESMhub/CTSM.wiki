@@ -25,6 +25,7 @@
 - Keith O is using an old NCL diagnostics package with FV coupled versions to debug the CLM5.1 coupled issues (effort is mostly around snow and albedo and shrubs). 
 - The existing diagnostics package is actually a bit hard to integrate into an efficient workflow as it needs to be moved outside the HPC firewall to view the results and that can be clunky. 
 - Adrianna Foster (NCAR) and Jessie Needham (LBL) have been running ILAMB on ensembles of FATES. This does not as far as I know run with SE grids, but is useful in terms of hitting the available benchmark data. 
+- Best approach might be to 1) operationalize the ILAMB approach and 2) test whether it can run with SE output and 3) discuss SE diagnostics with NCAR and 4) create nimble skeleton plotting tool for FATES output to assess the realistic workflow requirements. 
 
 
 ## Notes 19th January 2024
