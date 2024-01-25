@@ -11,7 +11,7 @@
 - Defining configuration for the first tests of NorESM2.5. Waiting for some OsloAERO tunings from NCAR. Mariana has some issues with restarts in 1850. 
 - We need to define a configuration in FATES for testing. 
 #### Hierarchy of FATES complexity runs. 
-1. FATES-SP default configuration
+1. FATES-SP twostream with default parameters. 
 2. FATES-SP new configuration/parameters (Rosie and Adrianna)
 3. FATES-NOCOMP existing parameterization from Jessie (with or without the modifications to leaf layers). Needs to be spun up (1850, transient etc.) 
 4. FATES-NOCOMP/CN.
