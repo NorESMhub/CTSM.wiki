@@ -23,6 +23,8 @@ Summary of Spectral Element diagnostics
 - xESMF can be used in python to plot data, but isn`t part of a running diagnostics package yet. 
 - Tri-grid capacity can in principle run atmosphere on SE and land on FV but this is scientifically wierd. 
 - Keith O is using an old NCL diagnostics package with FV coupled versions to debug the CLM5.1 coupled issues (effort is mostly around snow and albedo and shrubs). 
+- The existing diagnostics package is actually a bit hard to integrate into an efficient workflow as it needs to be moved outside the HPC firewall to view the results and that can be clunky. 
+- Adrianna Foster (NCAR) and Jessie Needham (LBL) have been running ILAMB on ensembles of FATES. This does not as far as I know run with SE grids, but is useful in terms of hitting the available benchmark data. 
 
 
 ## Notes 19th January 2024
