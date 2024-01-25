@@ -6,6 +6,18 @@
  - Frost hardening mortality PR.
 
 
+
+## Notes from the NorESM meeting (25 jan 24)
+- Defining configuration for the first tests of NorESM2.5. Waiting for some OsloAERO tunings from NCAR. Mariana has some issues with restarts in 1850. 
+- We need to define a configuration in FATES for testing. Steps that this might include. 
+
+Hierarchy of FATES complexity runs. 
+1. FATES-SP default configuration
+2. FATES-SP new confuguration/parameters (Rosie and Adrianna)
+3. FATES-NOCOMP existing parameterization from Jessie (with or without the modifications to leaf layers). This has not been tested for 1850 spinup yet. We need to do this. 
+4. FATES-NOCOMP/CN.
+5. FATES-NOCOMP/CN with land use. 
+
 ## Notes 19th January 2024
 
  - NorESM AMIP run with SE NorESM
