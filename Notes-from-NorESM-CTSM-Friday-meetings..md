@@ -18,6 +18,12 @@ Hierarchy of FATES complexity runs.
 4. FATES-NOCOMP/CN.
 5. FATES-NOCOMP/CN with land use. 
 
+Spectral element diagnostics
+- SE runs do not work in the normal diagnostics package. 
+- xESMF can be used in python to plot data, but isn`t part of a running diagnostics package yet. 
+- Tri-grid capacity can in principle run atmosphere on SE and land on FV but this is scientifically wierd. 
+- 
+
 ## Notes 19th January 2024
 
  - NorESM AMIP run with SE NorESM
