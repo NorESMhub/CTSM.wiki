@@ -9,8 +9,7 @@
 
 ## Notes from the NorESM meeting (25 jan 24)
 - Defining configuration for the first tests of NorESM2.5. Waiting for some OsloAERO tunings from NCAR. Mariana has some issues with restarts in 1850. 
-- We need to define a configuration in FATES for testing. Steps that this might include. 
-
+- We need to define a configuration in FATES for testing. 
 #### Hierarchy of FATES complexity runs. 
 1. FATES-SP default configuration
 2. FATES-SP new configuration/parameters (Rosie and Adrianna)
