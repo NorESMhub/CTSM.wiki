@@ -66,8 +66,8 @@ Suggested compsets and parameter files for coupled simulations (to be filled in,
 
 ## Notes from 12th January 2024. 
 As soon as two stream tag is in at ESCOMP.
- - Mariana will do 2deg 10-20-year FateNoComp and BgcCrop degree runs with NorESM2.5-dev CAM on the finite volume grid on the piControl. 
- - First, offline spinup with CPL history from CMIP6. Namelist to run both ???? 
+ - Mariana will do 2deg 10-20-year FateNoComp and BgcCrop degree runs with NorESM2.5-dev - CAM on the finite volume grid on the piControl. 
+ - First, offline spinup with CPL history from CMIP6. 2deg FV resolution. Use DATM forcing from CMIP6 and run 100 years forcing CLM/FATES nocomp with the DATM forcing. Will see how well the plants are evolving. Need to ask Dirk for location of forcing files for piControl.
  - Rosie will provide the parameter file tag. Make a tag on NorESM-tage for checking out the new parameter file.
  - Make a CTSM tag that corresponding to the two-stream tag at ESCOMP. 
  - Make another tag of the one above which points to fates tag Rosie will provide.
