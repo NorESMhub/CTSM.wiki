@@ -23,7 +23,7 @@ Suggested compsets and parameter files for coupled simulations (to be filled in,
 - Defining configuration for the first tests of NorESM2.5. Waiting for some OsloAERO tunings from NCAR. Mariana has some issues with restarts in 1850. 
 - We need to define a configuration in FATES for testing. 
 #### Hierarchy of FATES complexity runs. 
-1. FATES-SP twostream with default parameters. 
+1. FATES-SP twostream with default parameters. The twstream model is turned on in the parameter file by changing the _fates_rad_model_ variable to "2"
 2. FATES-SP new configuration/parameters (Rosie and Adrianna)
 3. FATES-NOCOMP existing parameterization from Jessie (with or without the modifications to leaf layers). Needs to be spun up (1850, transient etc.) 
 4. FATES-NOCOMP/CN.
