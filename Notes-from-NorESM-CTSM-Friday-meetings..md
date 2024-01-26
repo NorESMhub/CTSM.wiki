@@ -1,6 +1,15 @@
 ## Agenda for next meeting. 
 
 ## Notes 26th January 2024
+Suggested compsets and parameter files for coupled simulations (to be filled in, pointing to separate tags in NorESMhub/FATES):
+- FATES-SP twostream with default parameters.
+
+- FATES-SP new configuration/parameters (Rosie and Adrianna)
+- FATES-NOCOMP existing parameterization from Jessie (with or without the modifications to leaf layers). Needs to be spun up (1850, transient etc.)
+- FATES-NOCOMP/CN.
+- FATES-NOCOMP/CN with land use.
+
+
 ### Agenda
  - CTSM/FATES tags woth TwoStream tests
  - Frost hardening mortality PR.
