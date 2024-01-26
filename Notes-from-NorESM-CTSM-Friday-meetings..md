@@ -8,6 +8,8 @@ Suggested compsets and parameter files for coupled simulations (to be filled in,
 - FATES-NOCOMP existing parameterization from Jessie (with or without the modifications to leaf layers). Needs to be spun up (1850, transient etc.)
 - FATES-NOCOMP/CN.
 - FATES-NOCOMP/CN with land use.
+- FATES with nutrient coupling goals for NGEE/FATES and NorESM (timeline, demand ...)
+
 
 
 ### Agenda
