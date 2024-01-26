@@ -4,6 +4,8 @@
 
 - FATES and Nutrients moved to norESM3?
 - Outcome of frost mortality discussion. 
+- Update on coupled FATES-SP testing strategy. 
+- Update on Adriannas parameters. 
 
 ## Notes 26th January 2024
 Suggested compsets and parameter files for coupled simulations (to be filled in, pointing to separate tags in NorESMhub/FATES):
