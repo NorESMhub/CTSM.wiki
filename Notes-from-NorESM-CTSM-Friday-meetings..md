@@ -4,9 +4,12 @@
 
  - NorESM2.5 vs NorESM3: Fire emissions, bvoc's, nitrogen in FATES. Hackathon for fixing these issues before September?
    - [Fire emissions](https://github.com/NorESMhub/CTSM/issues/35) plumbing next week (every two weeks friday 9:30-11:30)?
+   - NorESMhub/fates branch and NorESMhub/CTSM branch for fire emissions development. Give Rossie/Kjetil rights to these.
  - NorESMhub/CTSM tag with FATES-two-stream parameter file: feature/two-stream. [rosie's branch with two-stream on](https://github.com/rosiealice/fates/tree/twostream_parameter_change)
  - INES interim meeting in September. 
  - Frost mortality: low prior, no plant hydro for now.
+
+
 
 
 ## Agenda for the Feb 2nd meeting
