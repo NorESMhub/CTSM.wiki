@@ -3,6 +3,7 @@
 ## Notes Meeting Feb 5th 2023
 
  - NorESM2.5 vs NorESM3: Fire emissions, bvoc's, nitrogen in FATES. Hackathon for fixing these issues before September?
+   - [Fire emissions](https://github.com/NorESMhub/CTSM/issues/35) plumbing next week (every two weeks friday 9:30-11:30)?
  - NorESMhub/CTSM tag with FATES-two-stream parameter file: feature/two-stream. [rosie's branch with two-stream on](https://github.com/rosiealice/fates/tree/twostream_parameter_change)
  - INES interim meeting in September. 
 
@@ -11,7 +12,7 @@
 - FATES and Nutrients moved to norESM3?
 - Outcome of frost mortality discussion. 
 - Update on coupled FATES-SP testing strategy. 
-- Update on Adriannas parameters. 
+- Update on Adrianna's parameters. 
 
 ## Notes 26th January 2024
 Suggested compsets and parameter files for coupled simulations (to be filled in, pointing to separate tags in NorESMhub/FATES):
