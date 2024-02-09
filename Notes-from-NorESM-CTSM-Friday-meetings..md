@@ -6,6 +6,9 @@
    - [Fire emissions](https://github.com/NorESMhub/CTSM/issues/35) plumbing next week (every two weeks friday 9:30-11:30)?
  - NorESMhub/CTSM tag with FATES-two-stream parameter file: feature/two-stream. [rosie's branch with two-stream on](https://github.com/rosiealice/fates/tree/twostream_parameter_change)
  - INES interim meeting in September. 
+ - Frost mortality: low prior. 
+ - 
+
 
 ## Agenda for the Feb 2nd meeting
 
