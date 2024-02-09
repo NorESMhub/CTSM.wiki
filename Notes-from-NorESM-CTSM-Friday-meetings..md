@@ -7,7 +7,6 @@
  - NorESMhub/CTSM tag with FATES-two-stream parameter file: feature/two-stream. [rosie's branch with two-stream on](https://github.com/rosiealice/fates/tree/twostream_parameter_change)
  - INES interim meeting in September. 
  - Frost mortality: low prior, no plant hydro for now.
- - Adrianna's parameters: timeline? 
 
 
 ## Agenda for the Feb 2nd meeting
