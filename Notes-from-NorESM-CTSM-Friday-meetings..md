@@ -1,13 +1,13 @@
 ## Agenda for next meeting. 
 
-## Notes Meeting Feb 5th 2023
+## Notes Meeting Feb 7th 2023
 
  - NorESM2.5 vs NorESM3: Fire emissions, bvoc's, nitrogen in FATES. Hackathon for fixing these issues before September?
    - [Fire emissions](https://github.com/NorESMhub/CTSM/issues/35) plumbing next week (every two weeks friday 9:30-11:30)?
  - NorESMhub/CTSM tag with FATES-two-stream parameter file: feature/two-stream. [rosie's branch with two-stream on](https://github.com/rosiealice/fates/tree/twostream_parameter_change)
  - INES interim meeting in September. 
- - Frost mortality: low prior. 
- - 
+ - Frost mortality: low prior, no plant hydro for now.
+ - Adrianna's parameters:
 
 
 ## Agenda for the Feb 2nd meeting
