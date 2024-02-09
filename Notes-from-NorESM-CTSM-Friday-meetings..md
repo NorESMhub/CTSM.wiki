@@ -2,8 +2,9 @@
 
 ## Notes Meeting Feb 5th 2023
 
- - NorESM2.5 vs NorESM3: Fire emissions, bvoc's, nutrients.
- - NorESMhub/CTSM tag with FATES-twostream parameter file: feature/two-stream. [rosie's branch with two stream on](https://github.com/rosiealice/fates/tree/twostream_parameter_change)
+ - NorESM2.5 vs NorESM3: Fire emissions, bvoc's, nitrogen in FATES. Hackathon for fixing these issues before September?
+ - NorESMhub/CTSM tag with FATES-two-stream parameter file: feature/two-stream. [rosie's branch with two-stream on](https://github.com/rosiealice/fates/tree/twostream_parameter_change)
+ - INES interim meeting in September. 
 
 ## Agenda for the Feb 2nd meeting
 
