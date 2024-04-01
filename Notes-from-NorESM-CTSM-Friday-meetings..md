@@ -1,6 +1,7 @@
 ## Agenda for next meeting. 
 
-## Meetings in March 2024, including 2 day hackathon,  were dedicated to fire emissions coding.
+## March 2024
+Meetings in March 2024, including 2 day hackathon,  were dedicated to fire emissions coding.
 [Project board link](https://github.com/orgs/NorESMhub/projects/6)
 
 ## Notes Meeting Feb 7th 2023
