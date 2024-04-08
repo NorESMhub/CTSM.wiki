@@ -1,5 +1,12 @@
 ## Agenda for next meeting. 
 
+## 12 April
+Agenda items
+- report from the CMCC-NorESM meeting and follow-up items. 
+- status of fire emissions coupling
+- status of megan coupling, per https://github.com/NorESMhub/CTSM/issues/36
+- 
+
 ## March 2024
 Meetings in March 2024, including 2 day hackathon,  were dedicated to fire emissions coding.
 [Project board link](https://github.com/orgs/NorESMhub/projects/6)
