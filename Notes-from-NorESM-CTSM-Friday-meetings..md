@@ -3,9 +3,13 @@
 ## 12 April
 Agenda items
 - Report from the CMCC-NorESM meeting and follow-up items. 
-- Status of **fire emissions** coupling
-- Status of **megan coupling**, per https://github.com/NorESMhub/CTSM/issues/36
+- Status of **fire emissions** coupling. Made PRs to both NorESM/ctsm and NorESM/fates branches. 
+- Status of **MEGAN coupling**, per https://github.com/NorESMhub/CTSM/issues/36 
+- For the PRs to the FATES and CTSM main repositories, we should 1) wait for PRs to be accepted into the main FATES forks. 2) rebase onto the main FATES/CTSM repos. 3) Make new PR from branch into those repos. 
+
 - **CH4** NorESM doesn't have emission driven methane. But the reasons why seem to be that CH4 does not come out of the land, despite being calculated there.   Mariana does not think that moving CH4 fluxes to the atmosphere might not be too difficult.  Dirk might be doing interactive CH4 in NorESM as part of CN-coESM project. There are no hooks in mediator to accept it from the land, and no hooks in CAM to do with it so that would need fixing. In CLM5.2, wetland extent is going to be lower (from Will). Action is to email Dirk (Rosie). Zosia (CICERO) is potentially interested medium-term in using a fully coupled emissions-driven methane model and greater emission driven capacity is desirable. A coupled of people on the CLM side are also potentially interested in this. 
+
+- Discussion of manage_externals change to git submodule.  Possibly Matvey and/or Mariana to push back to NCAR on the need for community engagement on change tp basic workflow and dependency on external organizations system python settings. 
 
 ## March 2024
 Meetings in March 2024, including 2 day hackathon,  were dedicated to fire emissions coding.
