@@ -1,9 +1,11 @@
 ## Agenda for next meeting. 
 
 ## 12 April
-Agenda items
+- Matvey wiorking on the ex cess ice in CTSM. The new lower (frozen) initial soil temperature breaks a FATES-hydro test which was previously passing but liekly would have failed in a longer test and exposes the inability of FATES-HYDRO to deal with totaly frozen soils, which we should probably fix independently. We can discuss this in the FATES SE meeting on Monday.  
+
 - Report from the CMCC-NorESM meeting and follow-up items. 
-- Status of **fire emissions** coupling. Made PRs to both NorESM/ctsm and NorESM/fates branches. 
+- Status of **fire emissions** coupling. Made PRs to both NorESM/ctsm and NorESM/fates branches. Still missing the part to deal with the emission species. Matvey will work on this potentially next week. 
+
 - Status of **MEGAN coupling**, per https://github.com/NorESMhub/CTSM/issues/36 
 - For the PRs to the FATES and CTSM main repositories, we should 1) wait for PRs to be accepted into the main FATES forks. 2) rebase onto the main FATES/CTSM repos. 3) Make new PR from branch into those repos. 
 
