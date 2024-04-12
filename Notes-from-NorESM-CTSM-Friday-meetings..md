@@ -3,9 +3,9 @@
 ## 12 April
 Agenda items
 - report from the CMCC-NorESM meeting and follow-up items. 
-- status of fire emissions coupling
-- status of megan coupling, per https://github.com/NorESMhub/CTSM/issues/36
-- 
+- status of **fire emissions **coupling
+- status of **megan coupling**, per https://github.com/NorESMhub/CTSM/issues/36
+- **CH4** NorESM doesn't have emission driven methane. But the reasons why seem to be that CH4 does not come out of the land, despite being calculated there.   Mariana does not think that moving CH4 fluxes to the atmosphere might not be too difficult.  Dirk might be doing interactive CH4 in NorESM as part of CN-coESM project. There are no hooks in mediator to accept it from the land, and no hooks in CAM to do with it so that would need fixing. In CLM5.2, wetland extent is going to be lower (from Will). Action is to email Dirk (Rosie). 
 
 ## March 2024
 Meetings in March 2024, including 2 day hackathon,  were dedicated to fire emissions coding.
