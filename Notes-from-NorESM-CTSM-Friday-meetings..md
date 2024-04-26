@@ -1,5 +1,14 @@
 ## Agenda for next meeting. 
 
+## 26 April
+Agenda
+
+- Model calibration update
+- Discussion of ensemble diagnostics conversation with NCAR. 
+- Update on to do list for NorESM. 
+- a.o.b. 
+
+
 ## 12 April
 - Matvey working on the ex cess ice in CTSM. The new lower (frozen) initial soil temperature breaks a FATES-hydro test which was previously passing but liekly would have failed in a longer test and exposes the inability of FATES-HYDRO to deal with totaly frozen soils, which we should probably fix independently. We can discuss this in the FATES SE meeting on Monday.  
 
