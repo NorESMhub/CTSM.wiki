@@ -1,12 +1,16 @@
 ## Agenda for next meeting. 
 
+## May 3rd. 
+Agenda
+
 ## 26 April
 Agenda
 
 - Model calibration update
 - Discussion of ensemble diagnostics conversation with NCAR. 
 - Update on to do list for NorESM. 
-- a.o.b. 
+
+Action- Rosie to arrange discussion on SE diagnostics package with Will, Daneiele, Mariana...
 
 
 ## 12 April
