@@ -7,6 +7,17 @@ Agenda
 - Calibration update https://docs.google.com/presentation/d/13MZ4SKOA_viBf86DLF7h1VCLZcmrUyGOhtgPoI431XM/edit?usp=sharing
 - Diagnostics brief update.  
 
+Action: 
+- Explore trigrid in CMEPS. Make sure it works
+- Test trigrid:
+  - F compset, 2deg atm, 1deg land. Both FV
+  - F compset, 1deg atm, 1deg land. Atm SE, land FV
+  - F compset, 1deg atm, 1deg land. Both SE
+  - B compset, 1deg atm, 1deg. SE/FV (atm/land). Check conservation
+
+
+
+
 ## 26 April
 Agenda
 
