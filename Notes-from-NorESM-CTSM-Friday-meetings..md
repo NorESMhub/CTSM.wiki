@@ -2,7 +2,8 @@
 
 ## May 3rd. 
 Agenda
-- Discussion/continuation of fire emissions and MEGAN updates.
+- Discussion/continuation of fire emissions. Who will do the last bit of code. 
+- MEGAN/BVOCs.
 - Calibration update https://docs.google.com/presentation/d/13MZ4SKOA_viBf86DLF7h1VCLZcmrUyGOhtgPoI431XM/edit?usp=sharing
 - Diagnostics brief update.  
 
