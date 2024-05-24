@@ -8,6 +8,7 @@ Agenda
 - Calibration updates
 - BECCS
 - Tri-grid and diagnostics. 
+-- Mariana and Bill have done loads of work dealing with the complexities of the mapping, building on some previous work in E3SM. 
 
 ## May 3rd. 
 Agenda
