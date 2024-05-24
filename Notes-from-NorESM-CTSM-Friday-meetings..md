@@ -1,5 +1,14 @@
 ## Agenda for next meeting. 
 
+## May 24th
+
+Agenda
+
+- Fire and BVOC code 
+- Calibration updates
+- BECCS
+- Tri-grid and diagnostics. 
+
 ## May 3rd. 
 Agenda
 - Discussion/continuation of fire emissions. Who will do the last bit of code. 
