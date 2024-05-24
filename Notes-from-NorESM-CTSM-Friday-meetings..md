@@ -6,9 +6,11 @@ Agenda
 
 - Fire and BVOC code 
 - Calibration updates
-- BECCS
-- Tri-grid and diagnostics. 
+- Matvey doing coldstart temperature initialization for CTSM. Needed to make excess ice the default option. 
+- BECCS v0 implementatioh. Does not pass balance check yet.  https://github.com/rosiealice/ctsm/tree/BECCS_v0
+- Meeting with Charlie (and Ryan) on Wed at 5pm CET to talk about land-use spinup (& nutrients). 
 -- Mariana, Ada and Mats gave talk to the CESM co-chairs meeting on Tuesday on NorESM plans.
+- Tri-grid and diagnostics. 
 -- Mariana and Bill have done loads of work dealing with the complexities of the mapping, building on some previous work in E3SM. 
 
 ## May 3rd. 
