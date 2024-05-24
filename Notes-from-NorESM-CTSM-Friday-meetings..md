@@ -8,6 +8,7 @@ Agenda
 - Calibration updates
 - BECCS
 - Tri-grid and diagnostics. 
+-- Mariana, Ada and Mats gave talk to the CESM co-chairs meeting on Tuesday on NorESM plans.
 -- Mariana and Bill have done loads of work dealing with the complexities of the mapping, building on some previous work in E3SM. 
 
 ## May 3rd. 
