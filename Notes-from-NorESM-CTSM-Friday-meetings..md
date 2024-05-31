@@ -9,7 +9,11 @@
     * land use discussion
     * N cycle plans
 * Compsets discussion
-* AOB?
+* Need to crate a protocol for NorESM3 coupled spinup. Both for :
+    * the standard coupled model spinup
+    * Emission-driven spinup
+    * FATES spinup (with land use change) 
+
 
 ## May 24th
 
