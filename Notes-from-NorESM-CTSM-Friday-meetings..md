@@ -3,6 +3,7 @@
 ## May 31st 
  Agenda
 * Updates
+    * CICERO 'NextGenCarbon' project funded :) 
     * calibration
     * trigrid
     * land use discussion
