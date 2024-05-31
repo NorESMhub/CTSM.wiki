@@ -1,12 +1,22 @@
 ## Agenda for next meeting. 
 
+## May 31st 
+ Agenda
+* Updates
+    * calibration
+    * trigrid
+    * land use discussion
+    * N cycle plans
+* Compsets discussion
+* 
+
 ## May 24th
 
 Agenda
 
-- Fire and BVOC code 
-- Calibration updates
-- Matvey doing coldstart temperature initialization for CTSM. Needed to make excess ice the default option. 
+- Fire and BVOC code (Matvey doing coldstart temperature initialization for CTSM. Needed to make excess ice the default option.) 
+- Calibration updates  
+-  
 - BECCS v0 implementatioh. Does not pass balance check yet.  https://github.com/rosiealice/ctsm/tree/BECCS_v0
 - Meeting with Charlie (and Ryan) on Wed at 5pm CET to talk about land-use spinup (& nutrients). 
 -- Mariana, Ada and Mats gave talk to the CESM co-chairs meeting on Tuesday on NorESM plans.
