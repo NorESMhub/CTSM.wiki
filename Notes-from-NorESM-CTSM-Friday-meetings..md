@@ -6,6 +6,22 @@
     * Calibration
     * Trigrid update
     * Ada discussion r.e. august runs
+Configuration notes:
+noresm2_5_alpha03_v1 in my fork
+git clone  https://github.com/mvertens/NorESM.git
+cd NorESM
+git checkout feature/noresm2_5_alpha03_v1
+
+TRIGRID case: 
+./create_newcase --case /cluster/home/mvertens/noresm/test_nf1850oslo_trigrid --compset NF1850oslo --res a%ne30np4.pg3
+_l%0.9x1.25_oi%ne30np4.pg3_r%r05_w%null_z%null_g%null_m%tnx1v4 --project nn9039k --run-unsupported
+
+SE grid case: 
+./create_newcase --case /cluster/home/mvertens/noresm/test_nf1850oslo_trigrid --compset NF1850oslo --res a%ne30np4.pg3
+_l%ne30np4.pg3_oi%ne30np4.pg3_r%r05_w%null_z%null_g%null_m%tnx1v4 --project nn9039k --run-unsupported
+
+Status of the FATES code on the CTSM repo? 
+
 * Discussion of Betty's PhD project. 
 
 
