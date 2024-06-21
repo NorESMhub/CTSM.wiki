@@ -2,11 +2,11 @@
 
 ## June 21st 
 
-Updates
+* Updates
     * Calibration
     * Trigrid update
     * Ada discussion r.e. august runs
-Discussion of Betty's PhD project. 
+* Discussion of Betty's PhD project. 
 
 
 ## May 31st 
