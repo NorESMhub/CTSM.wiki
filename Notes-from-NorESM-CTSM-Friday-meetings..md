@@ -4,7 +4,11 @@
 * Allocation - current and requested. 
 * Workflow on Sigma2 
 * Calibration status. 
-* trigrid status 
+* trigrid status: is working promisingly, with the possible exception of dust: 
+https://ns2345k.web.sigma2.no/datalake/oyvinds/diag_run/test_nf1850oslo_trigrid/CAM_DIAG/
+and
+https://ns2345k.web.sigma2.no/datalake/oyvinds/diag_run/test_nf1850oslo/
+
 
 
 ## June 21st 
