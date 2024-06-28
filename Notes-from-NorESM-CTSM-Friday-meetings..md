@@ -1,5 +1,11 @@
 ## Agenda for next meeting. 
 
+## June 28th 
+* Allocation - current and requested. 
+* Workflow on Sigma2 
+* Calibration status. 
+
+
 ## June 21st 
 
 * Updates
