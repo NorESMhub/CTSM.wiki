@@ -4,6 +4,7 @@
 * Allocation - current and requested. 
 * Workflow on Sigma2 
 * Calibration status. 
+* trigrid status 
 
 
 ## June 21st 
