@@ -1,4 +1,16 @@
+
+
+
 ## Agenda for next meeting. 
+## August 16th 
+* Status of code after Betzy module debacle. 
+* Status of FATES calibration and spin-up. 
+* Recap of discussion of diagnostics package. 
+* FATES Initial condition interpolation for SE grid 
+
+## August 9th 
+* Discussion of options for the diagnostics package. 
+https://docs.google.com/document/d/1oHEAzWj4yBi2n5DJLXjw180K_cGixBnaTRBcB5zuIpY/edit
 
 ## June 28th 
 * Allocation - current and requested. 
