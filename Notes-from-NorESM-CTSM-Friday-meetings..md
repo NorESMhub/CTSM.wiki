@@ -3,7 +3,7 @@
 
 ## Agenda for next meeting. 
 
-## Sept 4th
+## Sept 6th
 Action items and updates from NorESm2.5 meeting
 - NorESM2.5 code 'chill' at the end of the year. 
 - means we need to prioritize outstanding chemistry coupling issues and nitrogen coupling. 
