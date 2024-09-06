@@ -5,9 +5,9 @@
 
 ## Sept 6th
 Action items and updates from NorESm2.5 meeting
-- NorESM2.5 code 'chill' at the end of the year. 
-- means we need to prioritize outstanding chemistry coupling issues and nitrogen coupling. 
-- There will be a spinup and calibration 'task team' lead by Jerry. Need to think about the 'equilibrium' state of FATES wrt LULUC. 
+    * NorESM2.5 code 'chill' at the end of the year. 
+    *  means we need to prioritize outstanding chemistry coupling issues and nitrogen coupling. 
+    * There will be a spinup and calibration 'task team' lead by Jerry. Need to think about the 'equilibrium' state of FATES wrt LULUC. 
 * Is it a good idea to run a simulation which has FATES-SP and compare with the CLM51-SP simulations Oyvind has done (to check the impact of moving to FATES physics...) This should use the current calibration to avoid large biases in fluxes. 
     * Alok will run this and Mariana will write an issue with instructions in it.  
     * This will be 'out of the box' FATES per the latest NorESM-CTSM tag 
@@ -16,7 +16,6 @@ Action items and updates from NorESm2.5 meeting
  
 * Discussion of dry deposition issue. 
 * Status of fire and VOC PRs. 
-* anything else
 * Dust emissions and surface file in SE vs FV
     * Marit to make issue on ESCOMP about the strange PCT_CLAY strangeness. 
 
