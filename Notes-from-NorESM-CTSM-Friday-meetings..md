@@ -17,7 +17,7 @@
 * Discussion of dry deposition issue. 
 * Status of fire and VOC PRs. 
 * Dust emissions and surface file in SE vs FV
-    **Marit** to make issue on ESCOMP about the strange PCT_CLAY strangeness. 
+    * **Marit** to make issue on ESCOMP about the strange PCT_CLAY strangeness. 
 
 ## August 16th 
 * Status of code after Betzy module debacle. 
