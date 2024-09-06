@@ -18,7 +18,7 @@ Rosie to add details of parameter file and necessary tag. Need to do a new spinu
 * Status of fire and VOC PRs. 
 * anything else
 * Dust emissions and surface file in SE vs FV
-
+    * Marit to make issue on ESCOMP about the strange PCT_CLAY strangeness. 
 
 ## August 16th 
 * Status of code after Betzy module debacle. 
