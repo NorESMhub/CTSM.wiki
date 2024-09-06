@@ -15,6 +15,8 @@
     * AFTER that, we will check that we have all the most up to date snow schemes etc. 
  
 * Discussion of dry deposition issue. 
+    * Next friday 13th we will do 9.30-11.30ish mini hackathon on this. 
+
 * Status of fire and VOC PRs. 
 * Dust emissions and surface file in SE vs FV
     * **Marit** to make issue on ESCOMP about the strange PCT_CLAY strangeness. 
