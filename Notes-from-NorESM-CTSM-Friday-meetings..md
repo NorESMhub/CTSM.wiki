@@ -9,15 +9,15 @@
     *  means we need to prioritize outstanding chemistry coupling issues and nitrogen coupling. 
     * There will be a spinup and calibration 'task team' lead by Jerry. Need to think about the 'equilibrium' state of FATES wrt LULUC. 
 * Next step is to run a simulation which has FATES-SP and compare with the CLM51-SP simulations. 
-    * Alok will run this and Mariana will write an issue with instructions in it.  
+    * **Alok** will run this and **Mariana** will write an issue with instructions in it.  
     * This will be 'out of the box' FATES per the latest NorESM-CTSM tag 
-    * AFTER that, we will change to the new FATES parameter file, assuming that nothing goes wrong. 
+    * AFTER that, **Rosie** to point to new FATES parameter file, assuming that nothing goes wrong. 
     * AFTER that, we will check that we have all the most up to date snow schemes etc. 
  
 * Discussion of dry deposition issue. 
 * Status of fire and VOC PRs. 
 * Dust emissions and surface file in SE vs FV
-    * *Marit* to make issue on ESCOMP about the strange PCT_CLAY strangeness. 
+    **Marit** to make issue on ESCOMP about the strange PCT_CLAY strangeness. 
 
 ## August 16th 
 * Status of code after Betzy module debacle. 
