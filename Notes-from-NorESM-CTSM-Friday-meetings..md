@@ -11,6 +11,7 @@ Action items and updates from NorESm2.5 meeting
 - Is it a good idea to run a simulation which has FATES-SP and compare with the CLM51-SP simulations Oyvind has done (to check the impact of moving to FATES physics...) This should use the current calibration to avoid large biases in fluxes. 
 * Discussion of dry deposition issue. 
 * Status of fire and VOC PRs. 
+* anything else
 * Dust emissions and surface file in SE vs FV
 
 
