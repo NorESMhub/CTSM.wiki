@@ -8,9 +8,10 @@ Action items and updates from NorESm2.5 meeting
 - NorESM2.5 code 'chill' at the end of the year. 
 - means we need to prioritize outstanding chemistry coupling issues and nitrogen coupling. 
 - There will be a spinup and calibration 'task team' lead by Jerry. Need to think about the 'equilibrium' state of FATES wrt LULUC. 
-- Is it a good idea to run a simulation which has FATES-SP and compare with the CLM51-SP simulations Oyvind has done (to check the impact of moving to FATES physics...) This should use the current calibration to avoid large biases in fluxes. 
-Alok will run this and Mariana will write an issue with instructions in it.  This will be 'out of the box' FATES per the latest NorESM-CTSM tag 
-AFTER that, we will change to the new FATES parameter file, assuming that nothing goes wrong. 
+* Is it a good idea to run a simulation which has FATES-SP and compare with the CLM51-SP simulations Oyvind has done (to check the impact of moving to FATES physics...) This should use the current calibration to avoid large biases in fluxes. 
+    * Alok will run this and Mariana will write an issue with instructions in it.  
+    * This will be 'out of the box' FATES per the latest NorESM-CTSM tag 
+    * AFTER that, we will change to the new FATES parameter file, assuming that nothing goes wrong. 
 
 Rosie to add details of parameter file and necessary tag. Need to do a new spinup (marit). Need to check the snow scheme. 
 * Discussion of dry deposition issue. 
