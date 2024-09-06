@@ -4,7 +4,7 @@
 ## Agenda for next meeting. 
 
 ## Sept 6th
-Action items and updates from NorESm2.5 meeting
+* Action items and updates from NorESm2.5 meeting
     * NorESM2.5 code 'chill' at the end of the year. 
     *  means we need to prioritize outstanding chemistry coupling issues and nitrogen coupling. 
     * There will be a spinup and calibration 'task team' lead by Jerry. Need to think about the 'equilibrium' state of FATES wrt LULUC. 
