@@ -12,8 +12,8 @@ Action items and updates from NorESm2.5 meeting
     * Alok will run this and Mariana will write an issue with instructions in it.  
     * This will be 'out of the box' FATES per the latest NorESM-CTSM tag 
     * AFTER that, we will change to the new FATES parameter file, assuming that nothing goes wrong. 
-
-Rosie to add details of parameter file and necessary tag. Need to do a new spinup (marit). Need to check the snow scheme. 
+    * AFTER that, we will check that we have all the most up to date snow schemes etc. 
+ 
 * Discussion of dry deposition issue. 
 * Status of fire and VOC PRs. 
 * anything else
