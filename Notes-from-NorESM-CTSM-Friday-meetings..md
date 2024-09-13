@@ -20,8 +20,10 @@
     * https://github.com/NorESMhub/fates/pull/8
     * FATES-SP mode produces VOC values presumably using ghost pft indices. 
     * It is plausble that FATES NOCOMP mode will do the same thing, and produce the same erroneouosly mapped VOC emissions, in the absence of getting the MEGAN FATES code working. 
-* Drydep
-
+* Dry deposition
+    * Drydep scheme needs 1) wesley vegetation type and 2) season index. 
+    * 1) Wesley vegetation type can be created by FATES 
+    * 2) Season is a strange beast. Need to look at the original paper to figure out how to calculate it. Potentially send the season index from FATES
 
 ## Sept 6th
 * Action items and updates from NorESm2.5 meeting
