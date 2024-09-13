@@ -5,6 +5,7 @@
 
 ## Sept 13th 
 * System updates
+    * Matvey will test new modules on betzy on Monday. 
 * Dust
 * Spinup
 * Drydep
