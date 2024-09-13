@@ -3,6 +3,13 @@
 
 ## Agenda for next meeting. 
 
+## Sept 13th 
+* System updates
+* Dust
+* Spinup
+* Drydep
+* MEGAN
+
 ## Sept 6th
 * Action items and updates from NorESm2.5 meeting
     * NorESM2.5 code 'chill' at the end of the year. 
