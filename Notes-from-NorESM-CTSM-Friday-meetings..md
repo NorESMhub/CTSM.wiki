@@ -8,7 +8,8 @@
     * Matvey will test new modules on betzy on Monday. 
 * Dust
     * New initial condition files (for CLM53) and surface datasets being made at NCAR with the new non broken surface datasets. 
-* Spinup
+* Spinup: 
+    * Alok made a FATES-SP run which ran at https://github.com/NorESMhub/noresm_simulations/issues/37
 * Drydep
 * MEGAN
 
