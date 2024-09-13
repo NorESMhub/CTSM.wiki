@@ -15,6 +15,7 @@
 * Fire code: need to write last part of fire emissions code. Maybe not required to make FATES NOCOMP work in coupled mode. 
 * MEGAN
     * https://github.com/NorESMhub/fates/pull/8
+    * FATES-SP mode produces VOC values presumably using ghost pft indices. 
 
 * Drydep
 
