@@ -13,6 +13,8 @@
     * We could run a FATES-SP run with the new surface datasets to see the impact of dust... 
 
 * MEGAN
+    * https://github.com/NorESMhub/fates/pull/8
+
 * Drydep
 
 
