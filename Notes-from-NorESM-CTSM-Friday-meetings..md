@@ -3,6 +3,9 @@
 
 ## Agenda for next meeting. 
 
+## Sept 20th 
+* Think about what happens in FATES with 78pft surface dataset. 
+
 ## Sept 13th 
 * System updates
     * Matvey will test new modules on betzy on Monday. 
