@@ -7,7 +7,7 @@
 * System updates
     * Matvey will test new modules on betzy on Monday. 
 * Dust
-    * New initial condition files being made at NCAR with the new non broken surface datasets. 
+    * New initial condition files (for CLM53) and surface datasets being made at NCAR with the new non broken surface datasets. 
 * Spinup
 * Drydep
 * MEGAN
