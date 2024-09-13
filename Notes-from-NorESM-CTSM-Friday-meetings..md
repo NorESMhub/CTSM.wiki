@@ -10,8 +10,9 @@
     * New initial condition files (for CLM53) and surface datasets being made at NCAR with the new non broken surface datasets. 
 * Spinup: 
     * Alok made a FATES-SP run which ran at https://github.com/NorESMhub/noresm_simulations/issues/37
-* Drydep
 * MEGAN
+* Drydep
+
 
 ## Sept 6th
 * Action items and updates from NorESm2.5 meeting
