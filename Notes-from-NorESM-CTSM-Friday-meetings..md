@@ -19,7 +19,7 @@
 * MEGAN
     * https://github.com/NorESMhub/fates/pull/8
     * FATES-SP mode produces VOC values presumably using ghost pft indices. 
-
+    * It is plausble that FATES NOCOMP mode will do the same thing, and produce the same erroneouosly mapped VOC emissions, in the absence of getting the MEGAN FATES code working. 
 * Drydep
 
 
