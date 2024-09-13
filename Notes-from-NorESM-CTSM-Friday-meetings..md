@@ -12,6 +12,7 @@
     * Alok made a FATES-SP run which ran at https://github.com/NorESMhub/noresm_simulations/issues/37
     * We could run a FATES-SP run with the new surface datasets to see the impact of dust... 
 * NorESM meetings will shift to being development meetings. 
+* Fire code: need to write last part of fire emissions code. Maybe not required to make FATES NOCOMP work in coupled mode. 
 * MEGAN
     * https://github.com/NorESMhub/fates/pull/8
 
