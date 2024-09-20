@@ -11,6 +11,7 @@ Priorities
 * Think about what happens in FATES with 78pft surface dataset. 
 * Thinking about FATES-SP runs. Ok?
 * Status of drydep issue
+    * Rosie have made a draft version. Need to look up Wesely 1989 to understand how the season indexes should work, to correctly calculate this in Fates.
 * Regridding and plotting
     * See: https://github.com/NorESMhub/noresm_simulations/discussions/40#discussioncomment-10695049
 * Mariana have written info on: :
