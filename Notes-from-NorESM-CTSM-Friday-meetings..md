@@ -14,7 +14,8 @@
 * Timeline (hopefully):
     * New CTSM5.2 SE dataset (with corrected soil properties) available:
     * CTSM5.3 hopefully ready around end of next week
-    * For now, we could do a short 
+    * For now, we could do a short spin-up with fixed 5.2 surface data, to run coupled NorESM. (CAM-Nor people might want to look at this).
+    * We probably need a couple of weeks before we can do i) CTSM5.3 simulations and ii) NorESM-FATES-Nocomp simulations. (Need to keep in mind that NorESM-FATES-SP probably also have problems with drydep)
 
 ## Sept 13th 
 * System updates
