@@ -2,6 +2,10 @@
 
 
 ## Agenda for next meeting. 
+Priorities 
+* 16pft dataset
+* megan PR
+* drydep code
 
 ## Sept 20th 
 * Think about what happens in FATES with 78pft surface dataset. 
