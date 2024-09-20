@@ -12,6 +12,7 @@ Priorities
 * Thinking about FATES-SP runs. Ok?
 * Status of drydep issue
 * Regridding and plotting
+    * See: https://github.com/NorESMhub/noresm_simulations/discussions/40#discussioncomment-10695049
 * Mariana have written info on: :
     * MEGAN: https://github.com/NorESMhub/CTSM/discussions/86
     * drv_fields_in: https://github.com/NorESMhub/CTSM/discussions/85 
