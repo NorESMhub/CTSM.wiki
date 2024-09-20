@@ -8,9 +8,9 @@
 * Thinking about FATES-SP runs. Ok?
 * Status of drydep issue
 * Regridding and plotting
-* Mariana have written info on MEGAN and drv_fields_in:
-    * link:
-    * link2: 
+* Mariana have written info on: :
+    * MEGAN: https://github.com/NorESMhub/CTSM/discussions/86
+    * drv_fields_in: https://github.com/NorESMhub/CTSM/discussions/85 
 * Timeline (hopefully):
     * New CTSM5.2 SE dataset (with corrected soil properties) available:
     * CTSM5.3 hopefully ready around end of next week
