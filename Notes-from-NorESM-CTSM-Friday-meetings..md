@@ -5,6 +5,16 @@
 
 ## Sept 20th 
 * Think about what happens in FATES with 78pft surface dataset. 
+* Thinking about FATES-SP runs. Ok?
+* Status of drydep issue
+* Regridding and plotting
+* Mariana have written info on MEGAN and drv_fields_in:
+    * link:
+    * link2: 
+* Timeline (hopefully):
+    * New CTSM5.2 SE dataset (with corrected soil properties) available:
+    * CTSM5.3 hopefully ready around end of next week
+    * For now, we could do a short 
 
 ## Sept 13th 
 * System updates
