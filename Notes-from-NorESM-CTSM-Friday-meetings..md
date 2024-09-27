@@ -6,6 +6,19 @@ Priorities
 * 16pft dataset
 * megan PR
 * drydep code
+* simulations
+
+## Sept 20th 
+* Wins: lots of projects funded, including NorESM4CMIP7 and INES2. 
+* drydep code
+    * Rosie made a PR: https://github.com/NorESMhub/CTSM/pull/87 ¨
+    * Does run in offline (NOCOMP) mode. Needs to be tested in coupled NorESM mode. Mariana will test. 
+* New fire parameters in the making based on a fire PPE (Rosie)
+* Matvey testing and making NorESM working on Betzy after updates on nodes. 
+* CTSM5.3 brought in (including new surface datasets and dust parameterization). Required updates to CIME ++. Should be ready by next Thursday (when new simulations will be started). 
+    * Marit will run CTSM5.3-FATES-SP spin-up with default setup. Needed before next Thursday (Oct 3.). 
+    * Rosie will update FATES parameter file. Potentially rerun spin-up again with this if time (good to do, but not critical)
+    * Mariana will verify functionality in coupled NorESM2.5. 
 
 ## Sept 20th 
 * Think about what happens in FATES with 78pft surface dataset. 
