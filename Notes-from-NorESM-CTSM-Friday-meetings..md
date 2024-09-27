@@ -8,7 +8,7 @@ Priorities
 * drydep code
 * simulations
 
-## Sept 20th 
+## Sept 27th 
 * Wins: lots of projects funded, including NorESM4CMIP7 and INES2. 
 * drydep code
     * Rosie made a PR: https://github.com/NorESMhub/CTSM/pull/87 ¨
