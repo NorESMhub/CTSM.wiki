@@ -4,9 +4,9 @@
 * **Improved formatting of notes :)** 
 * **Update on simulations**: Status of new surface dataset testing. FWIW the calibrated parameter file to use for additional simulations is [here](https://github.com/rosiealice/fates-global-cal/blob/main/rosie_ppe/gaussian_emulator/parameter_outputs/manual_nocomp_calibration__16july.nc). Alpha06 tag. Points to new surface dataset without the SE grid error.
 *. Where to put the CLM53-BGC initial condition data? In a 'do not use' folder in main inputdata directory? 
-* **Drydep and megan PRs**: Testing of drydep code. If and how to submit to CTSM/NGEE repos. 
-* **Mats' issue** with runoff discussion. Mariana's idea to run CLM-BGC and FATES-SP to compare runoff into labrador sea.  Maybe invite Mats and Ada to discuss tuning strategy for this. 
-* **Fire OAAT ensemble**: Ran over the weekend. Need to analyse. 
+* **Drydep and megan PRs**: Testing of drydep code. If and how to submit to CTSM/NGEE repos. Mariana will send instructions on how to run coupled mode. Rosie will try and run. Copy branch and merge the main repo into it should fix this...  
+* **Mats' issue** with runoff discussion. Mariana's idea to run CLM-BGC and FATES-SP to compare runoff into labrador sea.  Maybe invite Mats and Ada to discuss tuning strategy for this.  
+* **FATES SPITFIRE OAAT ensemble**: Ran over the weekend. Need to analyse. 
 * **16pft surface dataset**: still need this for the SE grids AFAIK. 
 
 ## Sept 27th 2024 
