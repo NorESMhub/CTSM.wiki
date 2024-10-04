@@ -2,7 +2,7 @@
 ## Oct 4th 2024
 * CTSM modules - matvey has a branch, update_login3. Needs to be turned on and turned off... (only login3 is working on Betzy right now). 
 * **Improved formatting of notes :)** 
-* **Update on simulations**: Status of new surface dataset testing. FWIW the calibrated parameter file to use for additional simulations is here: [here](https://github.com/rosiealice/fates-global-cal/blob/main/rosie_ppe/gaussian_emulator/parameter_outputs/manual_nocomp_calibration__16july.nc)
+* **Update on simulations**: Status of new surface dataset testing. FWIW the calibrated parameter file to use for additional simulations is [here](https://github.com/rosiealice/fates-global-cal/blob/main/rosie_ppe/gaussian_emulator/parameter_outputs/manual_nocomp_calibration__16july.nc)
 * **Drydep and megan PRs**: Testing of drydep code. If and how to submit to CTSM/NGEE repos. 
 * **Mats' issue** with runoff discussion. Mariana's idea to run CLM-BGC and FATES-SP to compare runoff into labrador sea.  
 * **Fire OAAT ensemble**: Ran over the weekend. Need to analyse. 
