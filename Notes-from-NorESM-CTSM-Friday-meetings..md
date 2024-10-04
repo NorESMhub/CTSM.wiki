@@ -2,11 +2,13 @@
 
 
 ## Agenda for next meeting. 
-Priorities 
+
+## Oct 4th
+* Update on simulations with new surface datasets. The calibrated parameter file to use for additional simulations is here: [here](https://github.com/rosiealice/fates-global-cal/blob/main/rosie_ppe/gaussian_emulator/parameter_outputs/manual_nocomp_calibration__16july.nc)
+* Drydep and megan PRs. If and how to submit to CTSM/NGEE repos. Testing of drydep code. 
+* Mats' issue with runoff discussion. 
+* Fire OAAT ensemble 
 * 16pft dataset
-* megan PR
-* drydep code
-* simulations
 
 ## Sept 27th 
 * Wins: lots of projects funded, including NorESM4CMIP7 and INES2. 
