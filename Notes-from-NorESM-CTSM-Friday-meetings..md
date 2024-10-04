@@ -215,7 +215,7 @@ Suggested compsets and parameter files for coupled simulations (to be filled in,
 - FATES-NOCOMP/CN with land use.
 - FATES with nutrient coupling goals for NGEE/FATES and NorESM (timeline, demand ...)
 
-## Jan 25th 24
+## Jan 25th 2024
 - Defining configuration for the first tests of NorESM2.5. Waiting for some OsloAERO tunings from NCAR. Mariana has some issues with restarts in 1850. 
 - We need to define a configuration in FATES for testing. 
 
