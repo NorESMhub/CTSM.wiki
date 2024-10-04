@@ -1,8 +1,4 @@
 
-
-
-## Agenda for next meeting. 
-
 ## Oct 4th 2024
 * **Update on simulations**: Status of new surface dataset testing. FWIW the calibrated parameter file to use for additional simulations is here: [here](https://github.com/rosiealice/fates-global-cal/blob/main/rosie_ppe/gaussian_emulator/parameter_outputs/manual_nocomp_calibration__16july.nc)
 * **Drydep and megan PRs**: Testing of drydep code. If and how to submit to CTSM/NGEE repos. 
@@ -208,7 +204,7 @@ Meetings in March 2024, including 2 day hackathon,  were dedicated to fire emiss
 - Update on coupled FATES-SP testing strategy. 
 - Update on Adrianna's parameters. 
 
-## 26th January 2024
+## Jan 26th 2024
 Suggested compsets and parameter files for coupled simulations (to be filled in, pointing to separate tags in NorESMhub/FATES):
 - FATES-SP twostream with default parameters.
 
@@ -240,7 +236,7 @@ Summary of Spectral Element diagnostics
 - Best approach might be to 1) operationalize the ILAMB approach and 2) test whether it can run with SE output and 3) discuss SE diagnostics with NCAR and 4) create nimble skeleton plotting tool for FATES output to assess the realistic workflow requirements. 
 
 
-## January 19th 2024
+## Jan 19th 2024
 
  - NorESM AMIP run with SE NorESM
  - Same but with FATES
@@ -253,7 +249,7 @@ Summary of Spectral Element diagnostics
       - Changing coupling variables when regriding. ATMxLND will not be as straightforward as in 1to1
    - Make a package out of CAM package for CLM. 
 
-## January 12th 2024. 
+## Jan 12th 2024. 
 As soon as two stream tag is in at ESCOMP.
  - Mariana will do 2deg 10-20-year FateNoComp and BgcCrop degree runs with NorESM2.5-dev - CAM on the finite volume grid on the piControl. 
  - First, offline spinup with CPL history from CMIP6. 2deg FV resolution. Use DATM forcing from CMIP6 and run 100 years forcing CLM/FATES nocomp with the DATM forcing. Will see how well the plants are evolving. Need to ask Dirk for location of forcing files for piControl.
@@ -275,7 +271,7 @@ Issues to make FATES operational for NorESM2.5
 
 Project board for NorESM-FATES lives on the NorESM repo [here](https://github.com/orgs/NorESMhub/projects/5/views/1)
 
-## Notes from 24th November 2023. 
+## Nov 24th 2023. 
 CLM-FATES is three times slower than CLM51 after 35 years. 
 Mariana to make the FBG true for the timing test. This should improve timing.
 We discusses the sunderlying setup for NOCOMP mode in light of the potential to improve the speed with fewer cohorts etc.
