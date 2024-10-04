@@ -7,7 +7,7 @@
 * **Drydep and megan PRs**: Testing of drydep code. If and how to submit to CTSM/NGEE repos. Mariana will send instructions on how to run coupled mode. Rosie will try and run. Copy branch and merge the main repo into it should fix this...  
 * **Mats' issue** with runoff discussion. Mariana's idea to run CLM-BGC and FATES-SP to compare runoff into labrador sea.  Maybe invite Mats and Ada to discuss tuning strategy for this.  
 * **FATES SPITFIRE OAAT ensemble**: Ran over the weekend. Need to analyse. 
-* **16pft surface dataset**: still need this for the SE grids AFAIK. 
+* **16pft surface dataset**: still need this for the SE grids AFAIK. There is an issue to make 4x5 degree dataset, and so we should also ask them to make an Se grid https://github.com/ESCOMP/CTSM/issues/2810
 
 ## Sept 27th 2024 
 * Wins: lots of projects funded, including NorESM4CMIP7 and INES2. 
