@@ -71,13 +71,13 @@
 * Dust emissions and surface file in SE vs FV
     * **Marit** to make issue on ESCOMP about the strange PCT_CLAY strangeness. 
 
-## August 16th 2024 
+## Aug 16th 2024 
 * Status of code after Betzy module debacle. 
 * Status of FATES calibration and spin-up. 
 * Recap of discussion of diagnostics package. 
 * FATES Initial condition interpolation for SE grid 
 
-## August 9th 2024 
+## Aug 9th 2024 
 * Discussion of options for the diagnostics package. 
 https://docs.google.com/document/d/1oHEAzWj4yBi2n5DJLXjw180K_cGixBnaTRBcB5zuIpY/edit
 
