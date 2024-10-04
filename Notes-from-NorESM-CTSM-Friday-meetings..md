@@ -258,7 +258,7 @@ As soon as two stream tag is in at ESCOMP.
  - Make another tag of the one above which points to fates tag Rosie will provide.
  - Make a NorESM tag to point to CTSM tag above.
 
-## Notes from 4th January 2024 meeting
+## Jan 4th 2024 
 Issues to make FATES operational for NorESM2.5
 
 - Init_interp issues. Will NorESM spin-up different resolutions independantly? 
@@ -278,7 +278,7 @@ We discusses the sunderlying setup for NOCOMP mode in light of the potential to 
 [link to charlie's slide deck here](https://docs.google.com/presentation/d/1R9bTNjlN6jiFLHD4dR8uFW6dGPp3Y0z0vDyXXTB9G48/edit#slide=id.p)
 <img width="308" alt="image" src="https://github.com/NorESMhub/CTSM/assets/12954691/f7f043ee-8c1a-442d-a6c3-1a8988b04c11">
 
-## November 17th 2023
+## Nov 17th 2023
 
 1. Issue in `call t_start()`  in CNDriver
 2. Compset for use_fates_nocomp
@@ -294,7 +294,7 @@ We discusses the sunderlying setup for NOCOMP mode in light of the potential to 
 6. ILAMB and diagnostics, PPE diagnostics. NorESM tunning: which diagnostic package to use? 
 7. [Landuse and preproc tools for mksruf_*](https://github.com/ESCOMP/CTSM/discussions/2206)
 
-## November 10th 2023
+## Nov 10th 2023
 1. Performance Test for FATES. Use the current out of the box. Need to define the compset, tag resolution etc. Will wait for the restart bug to come into CTSM. Issue [here](https://github.com/NorESMhub/CTSM/issues/29) 
 2. INES2 - need to clearly state what will happen without more funding. 
 3. Need to decide whether FATES tags live inside the NorESM repo or the NGEET repo. 
