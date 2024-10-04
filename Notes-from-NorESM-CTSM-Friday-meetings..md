@@ -165,7 +165,7 @@ Action:
   - B compset, 1deg atm, 1deg. SE/FV (atm/land). Check conservation
 
 
-## 26th April 2024
+## April 26th 2024
 Agenda
 
 - Model calibration update
@@ -174,7 +174,7 @@ Agenda
 
 Action- Rosie to arrange discussion on SE diagnostics package with Will, Daneiele, Mariana...
 
-## 12th April 2024
+## April 12th 2024
 - Matvey working on the ex cess ice in CTSM. The new lower (frozen) initial soil temperature breaks a FATES-hydro test which was previously passing but liekly would have failed in a longer test and exposes the inability of FATES-HYDRO to deal with totaly frozen soils, which we should probably fix independently. We can discuss this in the FATES SE meeting on Monday.  
 
 - Report from the CMCC-NorESM meeting and follow-up items. (we didnt talk about this but the meeting was great and CMCC are still using CLM4.5/5 and so there are not any real imminent land related collaboration).  There was discussion of how to have common github repos (ongoing), and how to do CMIP7 spinup, and how to do SE diagnostics. 
@@ -192,7 +192,7 @@ Action- Rosie to arrange discussion on SE diagnostics package with Will, Daneiel
 Meetings in March 2024, including 2 day hackathon,  were dedicated to fire emissions coding.
 [Project board link](https://github.com/orgs/NorESMhub/projects/6)
 
-## 7th Feb 2024
+## Feb 7th 2024
 
  - NorESM2.5 vs NorESM3: Fire emissions, bvoc's, nitrogen in FATES. Hackathon for fixing these issues before September?
    - [Fire emissions](https://github.com/NorESMhub/CTSM/issues/35) plumbing next week (every two weeks friday 9:30-11:30)?
@@ -201,7 +201,7 @@ Meetings in March 2024, including 2 day hackathon,  were dedicated to fire emiss
  - INES interim meeting in September. 
  - Frost mortality: low prior, no plant hydro for now.
 
-## 2nd Feb 2024
+## Feb 2nd 2024
 
 - FATES and Nutrients moved to norESM3?
 - Outcome of frost mortality discussion. 
@@ -218,7 +218,7 @@ Suggested compsets and parameter files for coupled simulations (to be filled in,
 - FATES-NOCOMP/CN with land use.
 - FATES with nutrient coupling goals for NGEE/FATES and NorESM (timeline, demand ...)
 
-## 25 jan 24
+## Jan 25th 24
 - Defining configuration for the first tests of NorESM2.5. Waiting for some OsloAERO tunings from NCAR. Mariana has some issues with restarts in 1850. 
 - We need to define a configuration in FATES for testing. 
 #### Hierarchy of FATES complexity runs. 
@@ -239,7 +239,7 @@ Suggested compsets and parameter files for coupled simulations (to be filled in,
 - Best approach might be to 1) operationalize the ILAMB approach and 2) test whether it can run with SE output and 3) discuss SE diagnostics with NCAR and 4) create nimble skeleton plotting tool for FATES output to assess the realistic workflow requirements. 
 
 
-## 19th January 2024
+## January 19th 2024
 
  - NorESM AMIP run with SE NorESM
  - Same but with FATES
@@ -252,7 +252,7 @@ Suggested compsets and parameter files for coupled simulations (to be filled in,
       - Changing coupling variables when regriding. ATMxLND will not be as straightforward as in 1to1
    - Make a package out of CAM package for CLM. 
 
-## 12th January 2024. 
+## January 12th 2024. 
 As soon as two stream tag is in at ESCOMP.
  - Mariana will do 2deg 10-20-year FateNoComp and BgcCrop degree runs with NorESM2.5-dev - CAM on the finite volume grid on the piControl. 
  - First, offline spinup with CPL history from CMIP6. 2deg FV resolution. Use DATM forcing from CMIP6 and run 100 years forcing CLM/FATES nocomp with the DATM forcing. Will see how well the plants are evolving. Need to ask Dirk for location of forcing files for piControl.
@@ -297,12 +297,12 @@ We discusses the sunderlying setup for NOCOMP mode in light of the potential to 
 6. ILAMB and diagnostics, PPE diagnostics. NorESM tunning: which diagnostic package to use? 
 7. [Landuse and preproc tools for mksruf_*](https://github.com/ESCOMP/CTSM/discussions/2206)
 
-## 10th November 2023
+## November 10th 2023
 1. Performance Test for FATES. Use the current out of the box. Need to define the compset, tag resolution etc. Will wait for the restart bug to come into CTSM. Issue [here](https://github.com/NorESMhub/CTSM/issues/29) 
 2. INES2 - need to clearly state what will happen without more funding. 
 3. Need to decide whether FATES tags live inside the NorESM repo or the NGEET repo. 
 
-## 3 Nov 2023. 
+## Nov 3rd 2023. 
 1. Issue with input data disk space. Do we want to be testing etc on Fram as well as Betsy? 
 Fram mostly used for offline land configurations. Do we need coupled model to be tested there? 
 Mat and Mariana to discuss Betsy vs Fram usage. UiO people mostly using Betsy with release tags. Other developers using Fram. 
@@ -316,14 +316,14 @@ NorESM-3alpha is current development branch.
 
 - Need for N cycle to be linked from FATES to CTSM. Plan to do the CTSM side changes on the NorESM branch, .
 
-## Oct 27 2023
+## Oct 27th 2023
 
 1. Discussion of Fram CESM compilation issues. Discussion [here](https://github.com/NorESMhub/CTSM/discussions/37)
 2. Restart bug for FATES.
 3. NES2 proposal  
 
 
-## 29 Sept 2023
+## Sept 29nd 2023
 
 Discussion of FRAM: 
 1. Discussion with Greg and Ryan on FATES NOCOMP bug will happen on friday at 5pm 
@@ -333,7 +333,7 @@ Discussion of FRAM:
 5. New progress on calibration of tree allometry and respiration in FATES (Jessie Needham and Adrianna Foster). Much healthier boreal forest! (was a big bias in last weeks calibration). 
 6. Need to decide on he CTSM version for NorESM2.1. The current tag is v5.0.14 
 
-## 22 Sept 2023
+## Sept 22nd 2023
 
 1. We have created [this board](https://github.com/orgs/NorESMhub/projects/5) to track issues with FATES that need to be completed for the sake of the coupled NorESM FATES_NOCOMP 
 
