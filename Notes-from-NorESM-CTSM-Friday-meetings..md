@@ -221,7 +221,8 @@ Suggested compsets and parameter files for coupled simulations (to be filled in,
 ## Jan 25th 24
 - Defining configuration for the first tests of NorESM2.5. Waiting for some OsloAERO tunings from NCAR. Mariana has some issues with restarts in 1850. 
 - We need to define a configuration in FATES for testing. 
-#### Hierarchy of FATES complexity runs. 
+
+Hierarchy of FATES complexity runs. 
 1. FATES-SP twostream with default parameters. 
     The twstream model is turned on in the parameter file by changing the _fates_rad_model_ variable to "2"
 2. FATES-SP new configuration/parameters (Rosie and Adrianna)
@@ -229,7 +230,7 @@ Suggested compsets and parameter files for coupled simulations (to be filled in,
 4. FATES-NOCOMP/CN. CAN WE MAKE THIS PART OF NORESM3? 
 5. FATES-NOCOMP/CN with land use. 
 
-####  Summary of Spectral Element diagnostics
+Summary of Spectral Element diagnostics
 - SE runs do not work in the normal diagnostics package. 
 - xESMF can be used in python to plot data, but isn`t part of a running diagnostics package yet. 
 - Tri-grid capacity can in principle run atmosphere on SE and land on FV but this is scientifically wierd. 
