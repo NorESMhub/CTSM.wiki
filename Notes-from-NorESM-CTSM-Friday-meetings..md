@@ -4,11 +4,11 @@
 ## Agenda for next meeting. 
 
 ## Oct 4th
-* Update on simulations with new surface datasets. The calibrated parameter file to use for additional simulations is here: [here](https://github.com/rosiealice/fates-global-cal/blob/main/rosie_ppe/gaussian_emulator/parameter_outputs/manual_nocomp_calibration__16july.nc)
-* Drydep and megan PRs. If and how to submit to CTSM/NGEE repos. Testing of drydep code. 
-* Mats' issue with runoff discussion. 
-* Fire OAAT ensemble 
-* 16pft dataset
+* Update on simulations: Status of new surface dataset testing. FWIW the calibrated parameter file to use for additional simulations is here: [here](https://github.com/rosiealice/fates-global-cal/blob/main/rosie_ppe/gaussian_emulator/parameter_outputs/manual_nocomp_calibration__16july.nc)
+* Drydep and megan PRs: Testing of drydep code. If and how to submit to CTSM/NGEE repos. 
+* Mats' issue with runoff discussion. Mariana's idea to run CLM-BGC and FATES-SP to compare runoff into labrador sea.  
+* Fire OAAT ensemble: Ran over the weekend. Need to analyse. 
+* 16pft dataset: still need this for the SE grids AFAIK. 
 
 ## Sept 27th 
 * Wins: lots of projects funded, including NorESM4CMIP7 and INES2. 
