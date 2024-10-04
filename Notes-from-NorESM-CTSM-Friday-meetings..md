@@ -184,7 +184,7 @@ Action- Rosie to arrange discussion on SE diagnostics package with Will, Daneiel
 
 - Discussion of manage_externals change to git submodule.  Possibly Matvey and/or Mariana to push back to NCAR on the need for community engagement on change tp basic workflow and dependency on external organizations system python settings. 
 
-## 14th March 2024
+## March 14th 2024
 Meetings in March 2024, including 2 day hackathon,  were dedicated to fire emissions coding.
 [Project board link](https://github.com/orgs/NorESMhub/projects/6)
 
