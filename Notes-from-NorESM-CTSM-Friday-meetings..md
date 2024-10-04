@@ -1,6 +1,6 @@
 
 ## Oct 4th 2024
-* ** Improved formating of notes :) ** 
+* **Improved formating of notes :)** 
 * **Update on simulations**: Status of new surface dataset testing. FWIW the calibrated parameter file to use for additional simulations is here: [here](https://github.com/rosiealice/fates-global-cal/blob/main/rosie_ppe/gaussian_emulator/parameter_outputs/manual_nocomp_calibration__16july.nc)
 * **Drydep and megan PRs**: Testing of drydep code. If and how to submit to CTSM/NGEE repos. 
 * **Mats' issue** with runoff discussion. Mariana's idea to run CLM-BGC and FATES-SP to compare runoff into labrador sea.  
