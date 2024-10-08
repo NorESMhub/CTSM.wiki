@@ -1,4 +1,7 @@
 
+## Oct 11th 2024
+* Mini surfzce dataset tutorial? 
+
 ## Oct 4th 2024
 * CTSM modules - matvey has a branch, update_login3. Needs to be turned on and turned off... (only login3 is working on Betzy right now). 
 * **Improved formatting of notes :)** 
