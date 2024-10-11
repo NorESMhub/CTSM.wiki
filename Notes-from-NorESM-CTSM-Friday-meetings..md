@@ -1,5 +1,12 @@
 
 ## Oct 11th 2024
+* ACTIONS.
+* Make noresm branch of FATES. 
+* Rosie: make changes to config to allow runs to crash on Betzy. 
+* Add changes to externals.cfg to point to rosie's drydep branch. 
+* Make the drydep code work!
+
+
 * Update on dry deposition PR status/testing.
 * Strategy for PR for FATES-side changes. 
 * Strategy for debug-testing? Do we need a less expensive case? 
