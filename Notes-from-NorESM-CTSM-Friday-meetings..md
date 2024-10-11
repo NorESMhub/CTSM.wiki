@@ -5,6 +5,7 @@
     *  Rosie: make changes to config to allow runs to crash on Betzy. 
     *  Rosie: Add changes to externals.cfg to point to rosie's drydep branch. 
     *  Rosie: Make the drydep code work!
+    *  Rosie: read system testing in noresm documentatation 
 
 * Update on dry deposition PR status/testing.
 * Strategy for PR for FATES-side changes. 
