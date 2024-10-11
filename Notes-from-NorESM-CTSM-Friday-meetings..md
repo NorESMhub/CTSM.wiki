@@ -1,6 +1,8 @@
 
 ## Oct 11th 2024
-* Mini surfzce dataset tutorial? 
+* Update on dry deposition PR status/testing.
+* Strategy for PR for FATES-side changes. 
+* Strategy for debug-testing? Do we need a less expensive case? 
 
 ## Oct 4th 2024
 * CTSM modules - matvey has a branch, update_login3. Needs to be turned on and turned off... (only login3 is working on Betzy right now). 
