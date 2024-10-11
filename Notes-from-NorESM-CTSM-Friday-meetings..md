@@ -3,8 +3,8 @@
 * ACTIONS.
     *  Make noresm branch of FATES. 
     *  Rosie: make changes to config to allow runs to crash on Betzy. 
-    *  Add changes to externals.cfg to point to rosie's drydep branch. 
-    *  Make the drydep code work!
+    *  Rosie: Add changes to externals.cfg to point to rosie's drydep branch. 
+    *  Rosie: Make the drydep code work!
 
 * Update on dry deposition PR status/testing.
 * Strategy for PR for FATES-side changes. 
