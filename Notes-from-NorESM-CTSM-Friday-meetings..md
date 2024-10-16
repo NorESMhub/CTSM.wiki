@@ -1,5 +1,6 @@
 ## Oct 18th 2024
-* Questino about accounts for debugging NorESM runs. 
+* Discuss labrador sea?
+* Question about accounts for debugging NorESM runs. 
 
 ## Oct 11th 2024
 * ACTIONS.
