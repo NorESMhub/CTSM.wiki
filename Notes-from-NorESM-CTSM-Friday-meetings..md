@@ -1,10 +1,12 @@
+## Oct 18th 2024
+* Questino about accounts for debugging NorESM runs. 
 
 ## Oct 11th 2024
 * ACTIONS.
-    *  Make noresm branch of FATES. 
+    *  Make noresm branch of FATES. done
     *  Rosie: make changes to config to allow runs to crash on Betzy. 
-    *  Rosie: Add changes to externals.cfg to point to rosie's drydep branch. 
-    *  Rosie: Make the drydep code work!
+    *  Rosie: Add changes to externals.cfg to point to rosie's drydep branch. done
+    *  Rosie: Make the drydep code work! done
     *  Rosie: read system testing in noresm documentatation 
 
 * Update on dry deposition PR status/testing.
