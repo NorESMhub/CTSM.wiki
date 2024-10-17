@@ -1,7 +1,9 @@
 ## Oct 18th 2024
-* Discuss labrador sea?
-* Question about accounts for debugging NorESM runs. 
-* Land diagnostics discussion? 
+* Discuss alpha tags plan. 
+* Question about accounts for debugging NorESM runs and Betzy queues. 
+* Megan PR
+* Drydep PR
+* Land diagnostics? 
 
 ## Oct 11th 2024
 * ACTIONS.
