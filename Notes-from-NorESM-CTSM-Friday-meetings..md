@@ -1,6 +1,7 @@
 ## Oct 18th 2024
 * Discuss labrador sea?
 * Question about accounts for debugging NorESM runs. 
+* Land diagnostics discussion? 
 
 ## Oct 11th 2024
 * ACTIONS.
