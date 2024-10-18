@@ -5,6 +5,16 @@
 * Drydep PR
 * Land diagnostics? 
 
+Notes on testlist commands. 
+./query_testlists --list categories 
+
+The simulations go here
+https://github.com/NorESMhub/noresm3_dev_simulations
+
+The discussion of tags is here:
+https://github.com/NorESMhub/NorESM/discussions/575
+
+
 ## Oct 11th 2024
 * ACTIONS.
     *  Make noresm branch of FATES. done
