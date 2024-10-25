@@ -1,8 +1,11 @@
 ## Oct 25th 2024
 
-* alpha tag/betzy updates. 07 is done. 08 is in progress. 09 is FATES updates. 
+* alpha tag/betzy updates. 07 is done. 08 is in progress. 09 is FATES updates.
+   * We will have a full-day hackaton Nov 1. 
 * CTSM FATES board (this is a thing, that will be discussed at the SE meeting). https://github.com/orgs/ESCOMP/projects/10/views/1
+    * Rosie will try to join escomp/ctsm SE meeting in two weeks.
 * Diagnostics
+    * https://github.com/NorESMhub/noresm3_dev_simulations/discussions/48#discussioncomment-11049703 
 * Megan outputs. 
 
 
