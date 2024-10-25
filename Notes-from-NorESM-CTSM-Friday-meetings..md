@@ -5,8 +5,10 @@
 * CTSM FATES board (this is a thing, that will be discussed at the SE meeting). https://github.com/orgs/ESCOMP/projects/10/views/1
     * Rosie will try to join escomp/ctsm SE meeting in two weeks.
 * Diagnostics
-    * https://github.com/NorESMhub/noresm3_dev_simulations/discussions/48#discussioncomment-11049703 
+    * Land diagnostics [plots](https://github.com/NorESMhub/noresm3_dev_simulations/discussions/48) look weird.
 * Megan outputs. 
+* Megan and Fire updates after alpha08.
+
 
 
 ## Oct 18th 2024
