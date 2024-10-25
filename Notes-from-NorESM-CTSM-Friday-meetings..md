@@ -1,3 +1,11 @@
+## Oct 25th 2024
+
+* alpha tag/betzy updates.
+* CTSM FATES board (this is a thing, that will be discussed at the SE meeting). https://github.com/orgs/ESCOMP/projects/10/views/1
+* Diagnostics
+* Megan outputs. 
+
+
 ## Oct 18th 2024
 * Discuss alpha tags plan. 
 * Question about accounts for debugging NorESM runs and Betzy queues. 
