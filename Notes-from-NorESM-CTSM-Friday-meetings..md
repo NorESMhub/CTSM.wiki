@@ -1,6 +1,6 @@
 ## Oct 25th 2024
 
-* alpha tag/betzy updates.
+* alpha tag/betzy updates. 07 is done. 08 is in progress. 09 is FATES updates. 
 * CTSM FATES board (this is a thing, that will be discussed at the SE meeting). https://github.com/orgs/ESCOMP/projects/10/views/1
 * Diagnostics
 * Megan outputs. 
