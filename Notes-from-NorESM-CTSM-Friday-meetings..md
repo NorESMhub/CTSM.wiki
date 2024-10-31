@@ -1,3 +1,8 @@
+## Nov 1st 
+
+## First meeting of tuning task force. 
+https://github.com/NorESMhub/CTSM/wiki/Useful-NorESM-github-links
+
 ## Oct 25th 2024
 
 * alpha tag/betzy updates. 07 is done. 08 is in progress. 09 is FATES updates.
