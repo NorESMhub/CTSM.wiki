@@ -1,7 +1,22 @@
-## Nov 1st 
+## Nov 1st (Hackathon Planning.)
 
 ## First meeting of tuning task force. 
 https://github.com/NorESMhub/CTSM/wiki/Useful-NorESM-github-links
+
+## Stuff to work on in hackathon
+- Rosie : Report on status of MEGAN and drydep PRs. 
+- ALL : Discussion of diagnostic strategy. 
+- ALL : Discussion of how to document offline simulations
+- ALL : Figure out how to run diagnostics package(s) (to socialize this skillset). 
+
+Here is a possible suggestion for division of labour in things that need to go into alpha09.
+- @marit : diagnostics. Add MEGAN and DRYDEP fields. 
+- @matvey : testing or PRs. 
+variables, setup, analysis, etc. 
+- @kjetil : code review? 
+- @rosie : query dry deposition differences (why are they almost 0?). Document the SP cases. Alter the parameter file to include crop PFT area in hlm_pft_map. 
+- @mariana : Make issues to create coupled simulations with drydrp and megan branches (and CLM-SP for comparison)? (from rosie's documentation above) :) 
+- @alok : Run test coupled simulations with drydrp and megan branches? 
 
 ## Oct 25th 2024
 
