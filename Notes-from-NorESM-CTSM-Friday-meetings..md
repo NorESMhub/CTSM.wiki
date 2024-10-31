@@ -1,9 +1,9 @@
 ## Nov 1st (Hackathon Planning.)
 
-## First meeting of tuning task force. 
+#### First meeting of tuning task force. 
 https://github.com/NorESMhub/CTSM/wiki/Useful-NorESM-github-links
 
-## Stuff to work on in hackathon
+#### Stuff to work on in hackathon
 - Rosie : Report on status of MEGAN and drydep PRs. 
 - ALL : Discussion of diagnostic strategy. 
 - ALL : Discussion of how to document offline simulations
