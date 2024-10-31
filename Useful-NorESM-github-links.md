@@ -1,0 +1,8 @@
+### Overview links. 
+https://github.com/NorESMhub/noresm3_dev_simulations/wiki
+
+### Land diagnostics
+https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Running-CLM-diagnostics 
+
+### Project page
+https://github.com/orgs/NorESMhub/projects/8
