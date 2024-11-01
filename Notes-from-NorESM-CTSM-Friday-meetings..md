@@ -15,7 +15,9 @@ Here is a possible suggestion for division of labour in things that need to go i
 variables, setup, analysis, etc. 
 - @kjetil : code review? 
 - @rosie : query dry deposition differences (why are they almost 0? maybe cpl.hist velocity is right variable). Document the SP cases. Alter the parameter file to include crop PFT area in hlm_pft_map. 
-- @mariana : Finidat issues. Make issues to create coupled simulations with drydrp and megan branches (and CLM-SP for comparison)? (from rosie's documentation above) :) 
+- @mariana : Finidat issues. 
+Make issues to create coupled simulations with drydrp and megan branches (and CLM-SP for comparison)? 
+Testlist & testmods. 
 - @alok : Run test coupled simulations with drydrp and megan branches? 
 - @ane : learn how to do testing from mariana. 
 
