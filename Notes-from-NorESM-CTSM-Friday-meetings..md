@@ -4,7 +4,7 @@
 https://github.com/NorESMhub/CTSM/wiki/Useful-NorESM-github-links
 
 #### Stuff to work on in hackathon
-- Rosie : Report on status of MEGAN and drydep PRs.  Sort out 2FA!
+- Rosie : Report on status of MEGAN and drydep PRs.  
 - ALL : Discussion of diagnostic strategy. 
 - ALL : Discussion of how to document offline simulations
 - ALL : Figure out how to run diagnostics package(s) (to socialize this skillset). 
@@ -14,7 +14,7 @@ Here is a possible suggestion for division of labour in things that need to go i
 - @matvey : testing or PRs. 
 variables, setup, analysis, etc. 
 - @kjetil : code review? 
-- @rosie : query dry deposition differences (why are they almost 0? maybe cpl.hist velocity is right variable). Document the SP cases. Alter the parameter file to include crop PFT area in hlm_pft_map. 
+- @rosie : query dry deposition differences (why are they almost 0? maybe cpl.hist velocity is right variable). Document the SP cases. Alter the parameter file to include crop PFT area in hlm_pft_map.  Sort out 2FA!
 - @mariana : Finidat issues. 
 Make issues to create coupled simulations with drydrp and megan branches (and CLM-SP for comparison)? 
 Testlist & testmods. 
