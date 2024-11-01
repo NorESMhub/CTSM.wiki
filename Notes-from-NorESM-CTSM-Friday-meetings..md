@@ -4,7 +4,7 @@
 https://github.com/NorESMhub/CTSM/wiki/Useful-NorESM-github-links
 
 #### Stuff to work on in hackathon
-- Rosie : Report on status of MEGAN and drydep PRs. 
+- Rosie : Report on status of MEGAN and drydep PRs.  Sort out 2FA!
 - ALL : Discussion of diagnostic strategy. 
 - ALL : Discussion of how to document offline simulations
 - ALL : Figure out how to run diagnostics package(s) (to socialize this skillset). 
