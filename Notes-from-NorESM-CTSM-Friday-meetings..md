@@ -17,6 +17,7 @@ variables, setup, analysis, etc.
 - @rosie : query dry deposition differences (why are they almost 0?). Document the SP cases. Alter the parameter file to include crop PFT area in hlm_pft_map. 
 - @mariana : Make issues to create coupled simulations with drydrp and megan branches (and CLM-SP for comparison)? (from rosie's documentation above) :) 
 - @alok : Run test coupled simulations with drydrp and megan branches? 
+- @ane : learn how to do testing from mariana. 
 
 ## Oct 25th 2024
 
