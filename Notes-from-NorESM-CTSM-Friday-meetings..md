@@ -1,9 +1,14 @@
 ## Nov 15th 2024
 - Status of MEGAN testing
+   - Mariana have done quite a bit of testing. Conclusion: NorESM2.5_alpha08 will need to have Rosie's PR on MEGAN. 
+   - TODO: Mariana has made a PR to Rosie's branch. Will need to be accepted (by Rosie). Mariana will then be merged into NorESMhub. 
+- Heiko's request for CLM fields (available with FATES?)
 - Discuss any issues with testing protocol 
 - Albedo issue solved in tuning task force. 
 - little bit of work in drydep PR still tbd. 
 - Status of marit’s disgnostics. If/how to integrate into the NorESM workflow. 
+- CMIP7 data request, which variables can we provide.
+- CMIP6+ forcing data are available (I think). Should we test these. 
 
 
 
