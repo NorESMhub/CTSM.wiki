@@ -1,9 +1,9 @@
 ## Nov 15th 2024
-- status of MEGAN testing
-- discuss any issues with testing protocol 
+- Status of MEGAN testing
+- Discuss any issues with testing protocol 
 - Albedo issue solved in tuning task force. 
-- little bit of work in Drydep PR still tbd. 
-- status of marit’s disgnostics. If/how to integrate into the NorESM workflow. 
+- little bit of work in drydep PR still tbd. 
+- Status of marit’s disgnostics. If/how to integrate into the NorESM workflow. 
 
 
 
