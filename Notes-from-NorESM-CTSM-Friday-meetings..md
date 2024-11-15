@@ -1,4 +1,13 @@
-## Nov 1st (Hackathon Planning.)
+## Nov 15th 2024
+- status of MEGAN testing
+- discuss any issues with testing protocol 
+- Albedo issue solved in tuning task force. 
+- little bit of work in Drydep PR still tbd. 
+- status of marit’s disgnostics. If/how to integrate into the NorESM workflow. 
+
+
+
+## Nov 1st 2024
 
 #### First meeting of tuning task force. 
 https://github.com/NorESMhub/CTSM/wiki/Useful-NorESM-github-links
