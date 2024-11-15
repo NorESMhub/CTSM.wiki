@@ -3,12 +3,22 @@
    - Mariana have done quite a bit of testing. Conclusion: NorESM2.5_alpha08 will need to have Rosie's PR on MEGAN. 
    - TODO: Mariana has made a PR to Rosie's branch. Will need to be accepted (by Rosie). Mariana will then be merged into NorESMhub. 
 - Heiko's request for CLM fields (available with FATES?)
+   - https://github.com/NorESMhub/noresm3_dev_simulations/discussions/50 
+   - Rosie will have to look into this. (We will not provide all of these now, but that is probably fine.) 
 - Discuss any issues with testing protocol 
-- Albedo issue solved in tuning task force. 
+   - MEGAN PR also includes the new test suite. 24 test. 20 are currently passing, two don't pass because of we don't have numpy, needed for fixedBiogeography. Not sure about the last two. But take home is that this is quite good (we test much more now than earlier). We run with updated CIME (in NorESM2.5). Mariana have changed the tests that used months to use days.    
+- Albedo issue solved in tuning task force.
+   - Win!!! 
 - little bit of work in drydep PR still tbd. 
+   - Season indexing needs to be finished. Should be ready by next Friday. (This will go into alpha09).
 - Status of marit’s disgnostics. If/how to integrate into the NorESM workflow. 
+   - We will come back to this next week when Marit is available. 
 - CMIP7 data request, which variables can we provide.
-- CMIP6+ forcing data are available (I think). Should we test these. 
+   - https://github.com/NorESMhub/noresm3_dev_simulations/discussions/53 
+   - Kjetil will follow up, together with Rosie. 
+- CMIP6+ forcing data are available (I think). Should we test these.
+   - https://github.com/NorESMhub/noresm3_dev_simulations/discussions/49  
+   - Kjetil will follow up, together with Rosie. 
 
 
 
