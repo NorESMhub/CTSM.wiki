@@ -1,3 +1,13 @@
+## Nov 22nd 2024
+
+- News: Durin postdoc interviews. FATES upcoming projects board. 
+https://github.com/orgs/NGEET/projects/15/views/1 
+- MEGAN PR status. 
+- Diagnostics 
+    -  Marit's DP
+    - How to run NorESM diagnostics?
+- 
+
 ## Nov 15th 2024
 - Status of MEGAN testing
    - Mariana have done quite a bit of testing. Conclusion: NorESM2.5_alpha08 will need to have Rosie's PR on MEGAN. 
@@ -24,10 +34,10 @@
 
 ## Nov 1st 2024
 
-#### First meeting of tuning task force. 
+-  First meeting of tuning task force. 
 https://github.com/NorESMhub/CTSM/wiki/Useful-NorESM-github-links
 
-#### Stuff to work on in hackathon
+-  Stuff to work on in hackathon
 - Rosie : Report on status of MEGAN and drydep PRs.  DONE
 - ALL : Discussion of diagnostic strategy. 
 - ALL : Discussion of how to document offline simulations DONE
