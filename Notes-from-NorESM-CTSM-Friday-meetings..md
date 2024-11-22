@@ -1,3 +1,8 @@
+## Nov 29nd 2024
+- Plan for PR acceptance and modifications. 
+to do: 
+- Submit PR on MEGAN back to main CTSM and FATES repos. 
+
 ## Nov 22nd 2024
 
 - News: Durin postdoc interviews. FATES upcoming projects board. 
@@ -8,6 +13,8 @@ https://github.com/orgs/NGEET/projects/15/views/1
 
 - MEGAN PR status. 
 - rosie to make a new param file with MEGAN changes AND twostream model. And add to the notes for the new run. 
+- Matvey to make changes to the way leaf C_i (internal co2 concentration in the mesophyll)  is moved between FATES and CTSM. 
+
 https://github.com/NorESMhub/noresm3_dev_simulations/issues/61
 <fates_paramfile>lnd/clm2/paramdata/fates_params_api.36.1.0_14pft_c241003_megan.nc</fates_paramfile>
 - Diagnostics 
