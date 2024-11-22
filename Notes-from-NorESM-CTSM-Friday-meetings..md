@@ -6,6 +6,7 @@ https://github.com/orgs/NGEET/projects/15/views/1
 - Diagnostics 
     -  Marit's DP
     - How to run NorESM diagnostics?
+    - Add diagnostics for MEGAN to NCL package? 
 - 
 
 ## Nov 15th 2024
