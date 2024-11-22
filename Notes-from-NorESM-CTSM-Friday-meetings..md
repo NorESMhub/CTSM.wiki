@@ -2,7 +2,14 @@
 
 - News: Durin postdoc interviews. FATES upcoming projects board. 
 https://github.com/orgs/NGEET/projects/15/views/1 
+- Standaline CTSM has externals consistant with alpha08. For standalone testing. 
+
+- upcoming run. 
+
 - MEGAN PR status. 
+- rosie to make a new param file with MEGAN changes AND twostream model. And add to the notes for the new run. 
+https://github.com/NorESMhub/noresm3_dev_simulations/issues/61
+<fates_paramfile>lnd/clm2/paramdata/fates_params_api.36.1.0_14pft_c241003_megan.nc</fates_paramfile>
 - Diagnostics 
     -  Marit's DP
     - How to run NorESM diagnostics?
