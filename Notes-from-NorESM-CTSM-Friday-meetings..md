@@ -20,6 +20,8 @@ https://github.com/NorESMhub/noresm3_dev_simulations/issues/61
 <fates_paramfile>lnd/clm2/paramdata/fates_params_api.36.1.0_14pft_c241003_megan.nc</fates_paramfile>
 - Diagnostics 
     -  Marit's DP
+https://github.com/maritsandstad/xesmf_clm_fates_diagnostic
+
     - How to run NorESM diagnostics?
     - Add diagnostics for MEGAN to NCL package? 
 - 
