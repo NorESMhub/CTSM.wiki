@@ -5,16 +5,30 @@ WINS
 - MEGAN running and sending non-absurd isoprene to NorESM (which sends back v odd climate but...) 
 
 AGENDA
+- Issue with git clone. Is v slow. Maybe to do with 12k references? Or stale branches?
+- Matvey trying to get rid of python dependencies in testing routines, which means that we would not do FATES tests of things that are turined on by the parameter file? FATES needs NumPy and SciPy. 
+The parameter file in FATES is gneerated by a python script. 
+- Plan for PR acceptance and modifications. (if Matvey & Mariana are both here)
+   - HYPOTHETICAL CASE
+   - Rosie makes PR and runs test suite.
 
-- Plan for PR acceptance and modifications. (if Matvey & Mariana are both here) 
+   - Matvey has changes to make to make code nicer from code review - does he:
+   - a) add changes to existing PR and go back through testing cycle or 
+   - b) make a new subsequent PR? 
+
+   - Matvey has changes to make to make THAT ARE CRITICAL 
+   - a) add changes to existing PR and go back through testing cycle or 
+ 
 - Think about how to run Marit's diagnostics on megan and dry dep testig runs. 
 - Update on dry deposition code status. 
+   - Need to think about benchmarks (maybe in OsloAero if it behaves itself.) 
 - 78 PFT surface dataset changes to parameter file.  How to handle NorESM default parameter file? (i.e. for drydep, megan, twostream, crops, calibration).  Make xmlchange scripts to patch onto changing FATES defaults? 
 
 TO DO FROM LAST MEETING
 - rosie to make a new param file with MEGAN changes AND twostream model. And add to the notes for the new run. DONE
-- Submit PR on MEGAN back to main CTSM and FATES repos. NOT DONE YET
+
 - Matvey to make changes to the way leaf C_i (internal co2 concentration in the mesophyll)  is moved between FATES and CTSM.  NOT DONE YET. 
+- AFTER THAT Submit PR on MEGAN back to main CTSM and FATES repos. NOT DONE YET
 
 MEGAN global totals. 
 ![image](https://github.com/user-attachments/assets/feadb952-007d-4b0f-9560-d5b7d01d5019)
