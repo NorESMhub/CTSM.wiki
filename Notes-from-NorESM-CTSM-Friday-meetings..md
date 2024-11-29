@@ -1,9 +1,26 @@
 ## Nov 29nd 2024
-- Plan for PR acceptance and modifications. 
-to do: 
-- Submit PR on MEGAN back to main CTSM and FATES repos. 
-- rosie to make a new param file with MEGAN changes AND twostream model. And add to the notes for the new run. 
-- Matvey to make changes to the way leaf C_i (internal co2 concentration in the mesophyll)  is moved between FATES and CTSM. 
+
+WINS
+- INES2 budget news
+- MEGAN running and sending non-absurd isoprene to NorESM (which sends back v odd climate but...) 
+
+AGENDA
+
+- Plan for PR acceptance and modifications. (if Matvey & Mariana are both here) 
+- Think about how to run Marit's diagnostics on megan and dry dep testig runs. 
+- Update on dry deposition code status. 
+- 78 PFT surface dataset changes to parameter file.  How to handle NorESM default parameter file? (i.e. for drydep, megan, twostream, crops, calibration).  Make xmlchange scripts to patch onto changing FATES defaults? 
+
+TO DO FROM LAST MEETING
+- rosie to make a new param file with MEGAN changes AND twostream model. And add to the notes for the new run. DONE
+- Submit PR on MEGAN back to main CTSM and FATES repos. NOT DONE YET
+- Matvey to make changes to the way leaf C_i (internal co2 concentration in the mesophyll)  is moved between FATES and CTSM.  NOT DONE YET. 
+
+MEGAN global totals. 
+![image](https://github.com/user-attachments/assets/feadb952-007d-4b0f-9560-d5b7d01d5019)
+DRYDEP
+![image](https://github.com/user-attachments/assets/0983ead6-c0ac-4080-9f67-f70e5c81e9bc)
+
 
 
 ## Nov 22nd 2024
