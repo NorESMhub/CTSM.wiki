@@ -1,5 +1,6 @@
 ## Dec 6th 2024
 WINS
+
 https://github.com/NGEET/fates/issues/1295
 Greg has madeand issue and wil work on a PR that moves the FATES parameters that are switches into the namelist variables. 
 
@@ -10,7 +11,9 @@ Lasse Keetze is starting his postdoc with Norbert and Kris and is keen to contin
 
 AGENDA
 - Getting to the bottom of the Ci passing confusion. 
-- 
+- Q&A on diagnostics incl. 
+   - How to move data onto NIRD and figures on to the visible datalake. 
+   - other things I will think about. 
 
 ## Nov 29nd 2024
 
