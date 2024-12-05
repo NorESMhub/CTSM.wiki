@@ -15,6 +15,16 @@ AGENDA
    - How to move data onto NIRD and figures on to the visible datalake. 
    - other things I will think about. 
 
+TO DO FROM LAST MEETING
+
+Matvey to make changes to the way leaf C_i (internal co2 concentration in the mesophyll) is moved between FATES and CTSM. DONE, PR in progress. 
+
+AFTER THAT Submit PR on MEGAN back to main CTSM and FATES repos. NOT DONE YET
+
+- 78 PFT surface dataset changes to parameter file.   ToDo 
+Make xmlchange scripts to patch onto changing FATES defaults. ToDo 
+
+
 ## Nov 29nd 2024
 
 WINS
