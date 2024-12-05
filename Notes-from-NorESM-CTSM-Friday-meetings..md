@@ -1,12 +1,14 @@
 ## Dec 6th 2024
 WINS
-- Update on puthon dependencies in FATES tests:  we discussed this at the software meeting and Greg is going to make a PR that moves the FATES parameters that are switches into the namelist variables. 
+https://github.com/NGEET/fates/issues/1295
+Greg has madeand issue and wil work on a PR that moves the FATES parameters that are switches into the namelist variables. 
 
+Marit's diagnostics package can now be seen on the internet!
+https://ns9560k.web.sigma2.no/datalake/diagnostics/noresm/masan/
 
- trying to get rid of python dependencies in testing routines, which means that we would not do FATES tests of things that are turined on by the parameter file? FATES needs NumPy and SciPy. 
-The parameter file in FATES is gneerated by a python script. 
-
-
+AGENDA
+- Getting to the bottom of the Ci passing confusion. 
+- 
 
 ## Nov 29nd 2024
 
