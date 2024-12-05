@@ -13,9 +13,8 @@ AGENDA
 - Getting to the bottom of the Ci passing confusion. 
 - Q&A on diagnostics incl. 
    - How to move data onto NIRD and figures on to the visible datalake. 
+   - How to ge the 'compare' option to work. (I tried it and it said my argument was invalid) 
    - Should we integrate this into the NorESM workflow
-   - Any benchmarking strategy?
-   - other things I will think about. 
 
 TO DO FROM LAST MEETING
 
