@@ -6,6 +6,8 @@ Greg has madeand issue and wil work on a PR that moves the FATES parameters that
 Marit's diagnostics package can now be seen on the internet!
 https://ns9560k.web.sigma2.no/datalake/diagnostics/noresm/masan/
 
+Lasse is starting his postdoc with Norbert and Kris and is keen to continue CLM-FATES calibration and to join our meetings at least some of the time (this is a win as his is a SE and ML wizard). 
+
 AGENDA
 - Getting to the bottom of the Ci passing confusion. 
 - 
