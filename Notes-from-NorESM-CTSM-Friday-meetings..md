@@ -14,6 +14,8 @@ AGENDA
   - If possible, update to alpha08e, and kick off a test sim. 
 - Q&A on diagnostics incl. 
    - How to move data onto NIRD and figures on to the visible datalake.  
+      - Documentation: https://noresm-docs.readthedocs.io/en/noresm2/output/archive_output.html 
+      - Also, see the issues on noresm_dev_simulations, where you can see where raw data is stored, e.g. https://github.com/NorESMhub/noresm3_dev_simulations/issues/65  
 
    - How to ge the 'compare' option to work. (I tried it and it said my argument was invalid) 
    - Timestamp stuff will affect upcoming tags. 
