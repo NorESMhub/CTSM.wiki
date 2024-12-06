@@ -18,6 +18,7 @@ AGENDA
    - Should we integrate this into the NorESM workflow
 - Status on drydep
 - If time: clean up project boards
+
 TO DO FROM LAST MEETING
 
 Matvey to make changes to the way leaf C_i (internal co2 concentration in the mesophyll) is moved between FATES and CTSM. DONE, PR in progress. 
