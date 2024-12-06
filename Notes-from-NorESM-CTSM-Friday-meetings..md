@@ -11,10 +11,12 @@ Lasse Keetze is starting his postdoc with Norbert and Kris and is keen to contin
 
 AGENDA
 - Getting to the bottom of the Ci passing confusion. 
+  - If possible, update to alpha08e, and kick off a test sim. 
 - Q&A on diagnostics incl. 
    - How to move data onto NIRD and figures on to the visible datalake. 
    - How to ge the 'compare' option to work. (I tried it and it said my argument was invalid) 
    - Should we integrate this into the NorESM workflow
+- Status on drydep
 
 TO DO FROM LAST MEETING
 
