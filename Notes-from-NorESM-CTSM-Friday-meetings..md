@@ -13,11 +13,17 @@ AGENDA
 - Getting to the bottom of the Ci passing confusion. 
   - If possible, update to alpha08e, and kick off a test sim. 
 - Q&A on diagnostics incl. 
-   - How to move data onto NIRD and figures on to the visible datalake. 
+   - How to move data onto NIRD and figures on to the visible datalake.  
+
    - How to ge the 'compare' option to work. (I tried it and it said my argument was invalid) 
+   - Timestamp stuff will affect upcoming tags. 
    - Should we 
       - Integrate this into the NorESM workflow
       - Put in NorESM repo? 
+   - Benchmarking - look at the NCL package and decide which of them to keep. 
+   - Ada's meeting on broader strategy next Friday (13th) 2pm.  
+   - 
+
 
 - Status on drydep
 - If time: clean up project boards
