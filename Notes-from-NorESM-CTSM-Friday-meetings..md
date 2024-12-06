@@ -15,7 +15,10 @@ AGENDA
 - Q&A on diagnostics incl. 
    - How to move data onto NIRD and figures on to the visible datalake. 
    - How to ge the 'compare' option to work. (I tried it and it said my argument was invalid) 
-   - Should we integrate this into the NorESM workflow
+   - Should we 
+      - Integrate this into the NorESM workflow
+      - Put in NorESM repo? 
+
 - Status on drydep
 - If time: clean up project boards
 
