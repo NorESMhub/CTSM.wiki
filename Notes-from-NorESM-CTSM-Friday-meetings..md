@@ -8,11 +8,10 @@ Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
 ## Dec 13th 2024
-Diagnostics questions
-MEGAN status
-Plan for new coupled simulations 
-   - 
-Plan for new offline simulations 
+Diagnostics questions - also to be addressed later. 
+MEGAN status. 
+Plan for new coupled simulations - ideally to have dry dep and megan in alpha 09. 
+Plan for new offline simulations  - Rosie to make all the aspirational simulations into issues. 
 
 ## Dec 6th 2024
 WINS
