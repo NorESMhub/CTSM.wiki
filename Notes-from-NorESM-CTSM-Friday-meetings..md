@@ -15,7 +15,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 - Friday timeslot conflicts.
 - Plan for CLM-Norway meeting 
 - NOCOMP spinup planning
-- 
+- New simulations?
 
 ## Dec 20th 2024
 - SP mode & Adrianna's calibration & Ryan's branch. 
