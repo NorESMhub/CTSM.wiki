@@ -7,6 +7,16 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+
+## Jan 23rd 2025
+- ILAMB
+- Drydep PR. 
+- Dust issue
+- Friday timeslot conflicts.
+- Plan for CLM-Norway meeting 
+- NOCOMP spinup planning
+- 
+
 ## Dec 20th 2024
 - SP mode & Adrianna's calibration & Ryan's branch. 
 - NOCOMP spinup 
