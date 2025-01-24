@@ -9,7 +9,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 
 ## Jan 23rd 2025
-- ILAMB
+- ILAMB: rosie to email ILAMB people. 
 - Drydep PR. 
 - Dust issue
 - Friday timeslot conflicts.
