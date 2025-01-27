@@ -11,10 +11,24 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 ## Jan 23rd 2025
 - ILAMB: rosie to email ILAMB people. 
 - Drydep PR. 
-- Dust issue
+- Dust issue. Might be:
+   - drydep related rather than all emissions-driven. Plot out the difference in drydep of dust. 
+   - difference in emissions need investigation. Might be due to the soil moisture. 
+   - zetamax
+   - remove create_crop_landunit from CLM-SP  run?
+   - maybe start the CLM-SP run from coldstart? 
+   - use_bedrock = .false.
+   - biomass heat storage. 
+   - zender vs leung. 
+
 - Friday timeslot conflicts.
+  - move next meeting to thursday. 
 - Plan for CLM-Norway meeting 
+   - Rosie to do some 
+   - Rosie to put Jeanne in touch with Alok. 
 - NOCOMP spinup planning
+   - Run each new land tag (roughly) 
+   - 
 - Diagnostics axes limits. 
 
 ## Dec 20th 2024
