@@ -7,6 +7,10 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+## Jan 29th 2025 
+- Discussion of calibration tool design. 
+- Continuation of ILAMB saga
+- Anything required on drydep PR. 
 
 ## Jan 23rd 2025
 - ILAMB: rosie to email ILAMB people. 
@@ -24,11 +28,11 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 - Friday timeslot conflicts.
   - move next meeting to thursday. 
 - Plan for CLM-Norway meeting 
-   - Rosie to do some 
+   - Rosie to do some slides on projects. 
    - Rosie to put Jeanne in touch with Alok. 
 - NOCOMP spinup planning
    - Run each new land tag (roughly) 
-   - 
+   - Kjetil to get in touch with Charlie. 
 - Diagnostics axes limits. 
 
 ## Dec 20th 2024
