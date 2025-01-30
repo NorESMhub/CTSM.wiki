@@ -18,6 +18,11 @@ Here are the post-AD diagnostics.
 
 https://ns9560k.web.sigma2.no/datalake/diagnostics/noresm/kjetisaa/n1850.FATES-NOCOMP-postAD.ne30pg3_tn14.alpha08d.20250129_fixFincl1/clim_maps/
 
+Comparison with the online simulation shows that some parts of the Amazon are dead in NOCOMP mode which are not in SP mode: 
+https://ns9560k.web.sigma2.no/datalake/diagnostics/noresm/kjetisaa/n1850.ne30_tn14.hybrid_fatessp.20241219/clim_maps/ANN/n1850.ne30_tn14.hybrid_fatessp.20241219_ANN_TLAI_0053-0063.png
+
+
+
 - Strategy to move to the new photosynthesis code.
 
 
