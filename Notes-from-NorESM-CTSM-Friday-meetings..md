@@ -13,6 +13,8 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 - Continuation of ILAMB saga
 - NOCOMP Spinup and equilibration tool. 
+   - Kjetil has run 100 years AD, branched post-AD from year 60 
+
 - Strategy to move to the new photosynthesis code.
 
 
