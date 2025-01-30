@@ -9,6 +9,8 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 ## Jan 29th 2025 
 - Drydep PR update 
+   - Rosie to change parameter file, make new file, put in right place, give the right name and then change in the defaults to point to this file. 
+
 - Continuation of ILAMB saga
 - NOCOMP Spinup and equilibration tool. 
 - Strategy to move to the new photosynthesis code.
