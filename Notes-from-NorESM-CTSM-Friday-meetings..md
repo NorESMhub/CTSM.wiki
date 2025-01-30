@@ -8,9 +8,11 @@ Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
 ## Jan 29th 2025 
-- Discussion of calibration tool design. 
+- Drydep PR update 
 - Continuation of ILAMB saga
-- Anything required on drydep PR. 
+- NOCOMP Spinup and equilibration tool. 
+- Strategy to move to the new photosynthesis code.
+
 
 ## Jan 23rd 2025
 - ILAMB: rosie to email ILAMB people. 
