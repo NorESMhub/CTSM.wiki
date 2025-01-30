@@ -14,6 +14,9 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 - Continuation of ILAMB saga
 - NOCOMP Spinup and equilibration tool. 
    - Kjetil has run 100 years AD, branched post-AD from year 60 
+Here are the post-AD diagnostics. 
+
+https://ns9560k.web.sigma2.no/datalake/diagnostics/noresm/kjetisaa/n1850.FATES-NOCOMP-postAD.ne30pg3_tn14.alpha08d.20250129_fixFincl1/clim_maps/
 
 - Strategy to move to the new photosynthesis code.
 
