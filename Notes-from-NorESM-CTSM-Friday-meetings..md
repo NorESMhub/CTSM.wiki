@@ -8,11 +8,12 @@ Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
 ## Feb 6th 2025
-- ILAMB - running (I think) on Derecho for non CMOR output. 
+- ILAMB - running on Derecho for non CMOR output. Moving same CMOR output to NIRD does not work. 
 - Land use spin-up: critical path? 
 - Equilibration of NOCOMP run. 
 - Moving to the new photosynthesis scheme. 
 https://github.com/NorESMhub/CTSM/issues/116
+- DUST. Do we have an issue or discussion for this? 
 
 ## Jan 29th 2025 
 - Drydep PR update 
