@@ -7,6 +7,15 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+## Feb 6th 2025
+ILAMB - running (I think) on Derecho for non CMOR output. 
+Land use spin-up: critical path? 
+Equilibration of NOCOMP run. 
+Moving to the new photosynthesis scheme. This branch from Adrianna has the new photosynthesis scheme, which is stable, 
+
+https://github.com/adrifoster/fates/tree/leaf_photo_update
+
+
 ## Jan 29th 2025 
 - Drydep PR update 
    - Rosie to change parameter file, with changes to z0mr and BET fluxes,  make new file, put in right place, give the right name and then change in the defaults to point to this file. 
@@ -15,7 +24,6 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 - NOCOMP Spinup and equilibration tool. 
    - Kjetil has run 100 years AD, branched post-AD from year 60 
 Here are the post-AD diagnostics. 
-
 https://ns9560k.web.sigma2.no/datalake/diagnostics/noresm/kjetisaa/n1850.FATES-NOCOMP-postAD.ne30pg3_tn14.alpha08d.20250129_fixFincl1/clim_maps/
 
 Comparison with the online simulation shows that some parts of the Amazon are dead in NOCOMP mode which are not in SP mode: 
