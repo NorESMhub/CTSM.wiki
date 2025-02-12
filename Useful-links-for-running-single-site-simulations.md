@@ -9,3 +9,22 @@ https://ncar.github.io/ncar-neon-books/notebooks/NEON_Simulation_Tutorial.html#
 ### Lasse's single point driver data
 https://github.com/lasseke/fates-ces/tree/main/data/case_input_data/HYY
 
+
+###In Lasse’s workflow. 
+This script:
+https://github.com/lasseke/fates-ces/blob/main/data/sites/hyy/forcing_data_creation/hyy_job_script.sh
+
+Calls this script:
+https://github.com/NorESMhub/ctsm-api/blob/main/data/create_data.py
+
+Which then calls:
+https://github.com/NorESMhub/CTSM/blob/noresm/tools/site_and_regional/subset_data
+
+Which then calls
+https://github.com/ESCOMP/CTSM/blob/master/python/ctsm/subset_data.py
+
+###In the CTSM workflow:
+https://github.com/NorESMhub/CTSM/blob/noresm/tools/site_and_regional/subset_data
+
+Which then calls
+https://github.com/ESCOMP/CTSM/blob/master/python/ctsm/subset_data.py
