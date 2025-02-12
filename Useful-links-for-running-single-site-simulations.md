@@ -30,6 +30,8 @@ Which then calls
 https://github.com/ESCOMP/CTSM/blob/master/python/ctsm/subset_data.py
 
 ####  Notes on running Lasse's method.
+Running on Fram. Where you can use: 
+module load Anaconda3/2023.07-2
 
 Changed line 38 of  ~/fates-ces/data/sites/finse/forcing_data_creation/create_data.py to be: 
 default_data_2000.cfg
