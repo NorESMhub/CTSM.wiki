@@ -14,6 +14,9 @@ https://github.com/lasseke/fates-ces/tree/main/data/case_input_data/HYY
 This script:
 https://github.com/lasseke/fates-ces/blob/main/data/sites/hyy/forcing_data_creation/hyy_job_script.sh
 
+This script does not appear in the fates-ces repo, and we have assumed that is needs to be moved there... 
+https://github.com/NorESMhub/ctsm-api/blob/main/data/create_data.py
+
 Calls this script:
 https://github.com/NorESMhub/ctsm-api/blob/main/data/create_data.py
 
