@@ -23,7 +23,7 @@ https://github.com/NorESMhub/CTSM/blob/noresm/tools/site_and_regional/subset_dat
 Which then calls
 https://github.com/ESCOMP/CTSM/blob/master/python/ctsm/subset_data.py
 
-###In the CTSM workflow:
+### In the CTSM workflow:
 https://github.com/NorESMhub/CTSM/blob/noresm/tools/site_and_regional/subset_data
 
 Which then calls
