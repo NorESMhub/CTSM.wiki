@@ -31,5 +31,5 @@ https://github.com/ESCOMP/CTSM/blob/master/python/ctsm/subset_data.py
 
 ####  Notes on running Lasse's method.
 
-Changed line 38 of  ~/gt/fates-ces/data/sites/finse/forcing_data_creation/create_data.py to be: 
+Changed line 38 of  ~/fates-ces/data/sites/finse/forcing_data_creation/create_data.py to be: 
 default_data_2000.cfg
