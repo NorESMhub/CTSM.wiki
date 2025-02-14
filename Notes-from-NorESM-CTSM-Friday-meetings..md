@@ -7,6 +7,12 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+
+## Feb 14th 2025
+- look through project board
+- visit from jeanne. 
+
+
 ## Feb 6th 2025
 - Look through 'in progress' and 'to do' tasks on https://github.com/orgs/NorESMhub/projects/5
 - DUST. Do we have an issue or discussion for this? 
