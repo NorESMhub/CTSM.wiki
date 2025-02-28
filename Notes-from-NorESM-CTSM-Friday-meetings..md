@@ -16,12 +16,16 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
    - Higher dimensional output handling. 
    - Kjetils single point scripts. 
    - Introduction of basic benchmarks. 
+       - Marit will work on all of this next week. Rosie and Kjetil will join on Tuesday. 
 - CUPID and CMOR discussions with NCAR & NorESM - who to include? 
+   - Rosie and Marit will join NorESM/NCAR meeting. Potentially together with Yanchun and/or Ada? 
 - Drydep status. 
    - Matvey is testing this. Tests are failing that shouldn't. Rosie will check switches. 
 - Planning for remaining necessary code updates 
    - Fire emissions 
-   - NBP calcs. 
+      - might need another hackathon to finish. Currently need CTSM changes. Might have to be an internal CICERO (Rosie, Marit, Kjetil) thing to get this moving in parallel with the drydep work. 
+   - NBP calcs.
+      - Rosie will discuss this with FATES group on Monday. Clarify if this is downstream of bringing in fire emiss.  
 - Photosynthesis update. How to bring in?
    - We will not bring this in now, but work with the old code (Ball-Berry based) for now, and do the hand tuning with that for now (see next point).
 - NOCOMP hand tuning status.
