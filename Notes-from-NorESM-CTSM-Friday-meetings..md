@@ -8,6 +8,18 @@ Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
 
+## Feb 27th 2025
+- Say hi to Helene :) 
+- Diagnostics issues and strategy. 
+   - 4x5 resolutions. 
+   - Colorbars for comparison plots
+   - Higher dimensional output handling. 
+   - Kjetils single point scripts. 
+   - Introduction of basic benchmarks. 
+- Drydep. 
+- NOCOMP hand tuning status. 
+- Land use spinup status? 
+
 ## Feb 14th 2025
 - look through project board
 - visit from jeanne. 
