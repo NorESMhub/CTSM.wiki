@@ -18,12 +18,16 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
    - Introduction of basic benchmarks. 
 - CUPID and CMOR discussions with NCAR & NorESM - who to include? 
 - Drydep status. 
+   - Matvey is testing this. Tests are failing that shouldn't. Rosie will check switches. 
 - Planning for remaining necessary code updates 
    - Fire emissions 
    - NBP calcs. 
 - Photosynthesis update. How to bring in?
-- NOCOMP hand tuning status. 
+   - We will not bring this in now, but work with the old code (Ball-Berry based) for now, and do the hand tuning with that for now (see next point).
+- NOCOMP hand tuning status.
+   - Rosie working on this. Will not spend too much time on this now, but we need a parameter set that does not have major (continental scale) biases, when we start using NOCOMP in NorESM3 testing.  
 - Land use spinup status? 
+   - No updates
 
 ## Feb 14th 2025
 - look through project board
