@@ -21,6 +21,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 - Planning for remaining necessary code updates 
    - Fire emissions 
    - NBP calcs. 
+- Photosynthesis update. How to bring in?
 - NOCOMP hand tuning status. 
 - Land use spinup status? 
 
