@@ -16,6 +16,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
    - Higher dimensional output handling. 
    - Kjetils single point scripts. 
    - Introduction of basic benchmarks. 
+- CUPID and CMOR discussions with NCAR & NorESM - who to include? 
 - Drydep status. 
 - Planning for remaining necessary code updates 
    - Fire emissions 
