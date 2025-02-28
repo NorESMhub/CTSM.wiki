@@ -16,7 +16,10 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
    - Higher dimensional output handling. 
    - Kjetils single point scripts. 
    - Introduction of basic benchmarks. 
-- Drydep. 
+- Drydep status. 
+- Planning for remaining necessary code updates 
+   - Fire emissions 
+   - NBP calcs. 
 - NOCOMP hand tuning status. 
 - Land use spinup status? 
 
