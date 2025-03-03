@@ -10,6 +10,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 ## Agenda for hackaathon 
 - Dignostics issues (see below) 
 - Discuss this: https://github.com/ESCOMP/CTSM/discussions/2977#discussioncomment-12357559
+- And this: https://github.com/ESCOMP/CTSM/discussions/2206#discussioncomment-12355094
 - Fire emissions code
 
 
