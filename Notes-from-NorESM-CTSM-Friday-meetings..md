@@ -7,6 +7,11 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+## Agenda for hackaathon 
+- Dignostics issues (see below) 
+- Discuss this: https://github.com/ESCOMP/CTSM/discussions/2977#discussioncomment-12357559
+- Fire emissions code
+
 
 ## Feb 27th 2025
 - Say hi to Helene :) 
