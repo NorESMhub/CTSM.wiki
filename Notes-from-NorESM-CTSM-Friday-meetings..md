@@ -8,7 +8,7 @@ Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
 
-## Feb 27th 2025 (maybe short?) 
+## March 7th 2025 (maybe short?) 
 - Drydep PR
 - Low output mode strategy 
 - Brainstorming benchmarking (and triaging of other capabilities) in diagnostics. 
