@@ -7,12 +7,19 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
-## Agenda for hackaathon 
+
+## Feb 27th 2025 (maybe short?) 
+- Drydep PR
+- Low output mode strategy 
+- Brainstorming benchmarking in diagnostics. 
+- Plan for when to work on fire emissions code
+
+
+## Agenda for hackathon 
 - Dignostics issues (see below) 
 - Discuss this: https://github.com/ESCOMP/CTSM/discussions/2977#discussioncomment-12357559
 - And this: https://github.com/ESCOMP/CTSM/discussions/2206#discussioncomment-12355094
 - And this: https://github.com/NorESMhub/noresm3_dev_simulations/discussions/88
-- Fire emissions code
 
 
 ## Feb 27th 2025
