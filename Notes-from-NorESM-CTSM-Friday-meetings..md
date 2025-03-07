@@ -10,7 +10,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 ## March 7th 2025 (maybe short?) 
 - Drydep PR
-- Low output mode strategy 
+- Low output mode strategy - rosie to add list of fexcl variables to PR.
 - Brainstorming benchmarking (and triaging of other capabilities) in diagnostics. 
 - Plan for when to work on fire emissions code
 
