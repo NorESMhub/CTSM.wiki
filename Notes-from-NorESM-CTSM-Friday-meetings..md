@@ -7,8 +7,12 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+## March 14th 2025
+- Hackathon on drydep PR
+- Kjetil getting landuse spinup to work
+- Rosie to sort out the land simulations page (link above)
 
-## March 7th 2025 (maybe short?) 
+## March 7th 2025
 - Drydep PR
 - Low output mode strategy - rosie to add list of fexcl variables to PR.
 The new PR brings this into a usermods file which is applied in the case of low output. 
