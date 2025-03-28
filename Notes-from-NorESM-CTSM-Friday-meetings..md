@@ -10,14 +10,13 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 ## March 28th 2025
 - WINS: drydep PR, FATES in CLM
-- Compset handling
+- Compset handling /parameter files
 - Potential vegetation/luh2 spinups
 - Plan for fire emissions code
 - Project boards/milestones cleanup
 - Make a bias board 
 - Diagnostics: 3D variables. Kjetil's script
 - Planning for Geilo meeting. 
-- Potential vegetation/luh2
 
 ## March 14th 2025
 - Hackathon on drydep PR
