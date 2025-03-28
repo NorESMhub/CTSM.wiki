@@ -7,6 +7,14 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+
+## March 28th 2025
+-WINS: drydep PR, FATES in CLM
+- Plan for fire emissions code
+- Make a bias board 
+- Diagnostics: 3D variables. Kjetil's script
+- Planning for Geilo meeting. 
+
 ## March 14th 2025
 - Hackathon on drydep PR
 - Kjetil getting landuse spinup to work
