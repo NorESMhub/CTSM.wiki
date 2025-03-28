@@ -12,6 +12,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 - WINS: FATES in CLM
 - Drydep: need to put parameter file modifications in the new tag. 
 - Spinup - need to run model with couple dmodel output for spinup.  
+- https://github.com/NorESMhub/noresm3_dev_simulations/discussions/58
 - Compset handling /parameter files
 - Potential vegetation/luh2 spinups
  - https://github.com/NGEET/fates/discussions/1318
