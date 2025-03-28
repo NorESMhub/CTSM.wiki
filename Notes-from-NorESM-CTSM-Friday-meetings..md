@@ -12,6 +12,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 - WINS: FATES in CLM
 - Compset handling /parameter files
 - Potential vegetation/luh2 spinups
+ - https://github.com/NGEET/fates/discussions/1318
 - Plan for fire emissions code
 - Project boards/milestones cleanup
 - Make a bias board 
