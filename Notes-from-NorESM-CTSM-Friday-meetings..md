@@ -9,6 +9,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 
 ## April 7th 2025
+- Radiation issue. 
 - Memory Issue. 
    - Does coupled SP mode have a memory issue?
    - Try without high dimensional output?  
