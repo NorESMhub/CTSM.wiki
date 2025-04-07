@@ -8,6 +8,18 @@ Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
 
+## April 7th 2025
+- Memory Issue. 
+   - Does coupled SP mode have a memory issue?
+   - Try without high dimensional output?  
+- Experiments with CO2 fertilization.
+- Output of coupled simulation. 
+   - Does the Amazon die? 
+   - Need to look at seasonal cycle. 
+- Code upgrades that are needed from now on. 
+
+
+
 ## March 28th 2025
 - WINS: FATES in CLM
 - Drydep: need to put parameter file modifications in the new tag. 
