@@ -10,14 +10,34 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 ## April 7th 2025
 - Radiation issue. 
-- Memory Issue. 
+   - DATM doesn't work (radiation balance) with the same settings that are used in CAM
+   - We need this to work to spin up with coupler history. 
+   - Matvey, Bill S, Ryan and Keith are all working on this. 
+- Memory Issue.
+   - Maybe in OsloAero.  
    - Does coupled SP mode have a memory issue?
-   - Try without high dimensional output?  
+   - Try without high dimensional output?  Kjetil is testing.
+   - FATES will increase in memory in NOCOMP until it is in cohort number equilibrium, in principle. 
+- 2 degree model. 
+   - Need to make 2 degree land use files (as well constant LU for 1 degree). 
+   - FATES has its own land use files. Seperate from land-use timeseries. These are created direct from LUH2 and Peter's PFT maps. 
+- Code upgrades that are needed from now on.
+   - Coupled model has 3 max 4 tags from now on (i.e. 3 weeks apart).  
+   - Reduction of complexity in LU drivers. 
+   - Crops: what are the major errors we can fix on short timeline?
+   - Nitrogen: decide for now to leave until NorESM3.5.
+   - CTSM developments? Mostly not affecting FATES. Matvey will still try to pull from ESCOMP. 
+   - FATES developments: drivers for SP mode. 
+   - COMPSETS for CESM3 - maybe make these for NorESM3 after that.  
+   - bug fixes before June. 
+   - CTSM5.4 with CMIP7 datasets. ozone, Ndep, lightening? 
+
 - Experiments with CO2 fertilization.
 - Output of coupled simulation. 
    - Does the Amazon die? 
    - Need to look at seasonal cycle. 
-- Code upgrades that are needed from now on. 
+
+
 
 
 
