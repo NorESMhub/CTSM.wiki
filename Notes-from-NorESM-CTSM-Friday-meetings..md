@@ -12,10 +12,25 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 - Go through project board https://github.com/orgs/NorESMhub/projects/5/views/1 
  (Matvey will migrate the project board to https://github.com/orgs/NorESMhub/projects/4 )
 
+
+## April 11th 2025
+- CMORization : where does the regridding happen? Before output? After output? What are NCAR doing? 
+- Go through project board
+https://github.com/orgs/NorESMhub/projects/5/views/1
+- PRIORITIES FROM PROJECT BOARD
+   - Crops v1. 
+   - Calibration v2
+      - Larches
+      - C4 grass
+      - Evergreen forest LAI 
+   - Produce land use files @kjetil. 
+   - CO2 coupling
+   - Dust in alpha05 (May 9th) @Rosie 
+
 - Add code update plans to future tags list? 
 - Strategy for minor FATES changes (. Put in NorESM/FATES or NGEET/FATES? 
 - Diagnostics priorities. 
-
+   - Making benchmarks work with fixed bias plot axis limits 
 
 ## April 7th 2025
 - Radiation issue. 
