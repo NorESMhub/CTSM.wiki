@@ -9,8 +9,9 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 ## April 11th 2025
 - CMORization : where does the regridding happen? Before output? After output? What are NCAR doing? 
-- Go through project board (Matvey will migrate the project board to https://github.com/orgs/NorESMhub/projects/4 )
-https://github.com/orgs/NorESMhub/projects/5/views/1
+- Go through project board https://github.com/orgs/NorESMhub/projects/5/views/1 
+ (Matvey will migrate the project board to https://github.com/orgs/NorESMhub/projects/4 )
+
 - Add code update plans to future tags list? 
 - Strategy for minor FATES changes (. Put in NorESM/FATES or NGEET/FATES? 
 - Diagnostics priorities. 
