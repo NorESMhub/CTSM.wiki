@@ -7,6 +7,14 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+## April 11th 2025
+
+- Go through project board
+https://github.com/orgs/NorESMhub/projects/5/views/1
+- Add code update plans to future tags list? 
+- Strategy for minor FATES changes (. Put in NorESM/FATES or NGEET/FATES? 
+- Diagnostics priorities. 
+
 
 ## April 7th 2025
 - Radiation issue. 
