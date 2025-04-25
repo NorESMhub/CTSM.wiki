@@ -12,6 +12,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 Agenda: 
 - Land CO2 to atmosphere, see Jerry's initial NorESM3-esm test: https://github.com/NorESMhub/noresm3_dev_simulations/issues/115 
 - NHIST compset, Kjetil needs to create LU forcing files
+- Diagnostics brainstorming
 
 
 ## April 11th 2025
