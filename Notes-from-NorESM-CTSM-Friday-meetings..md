@@ -10,9 +10,23 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 ## April 25th 2025
 Agenda: 
-- Land CO2 to atmosphere, see Jerry's initial NorESM3-esm test: https://github.com/NorESMhub/noresm3_dev_simulations/issues/115 
+- Land CO2 to atmosphere, see Jerry's initial NorESM3-esm test. Rosie to focus on this:
+   - 
+   - Cherry pick charlie's commits from his branch 
+ https://github.com/NorESMhub/noresm3_dev_simulations/issues/115 
+/nird/datalake/NS9560K/noresm3/cases/n1850esm.ne30_tn14.hybrid.3.0a01.20250410
+
 - NHIST compset, Kjetil needs to create LU forcing files
+   - NCAR have made LUH3 forcing files on glade. But don't know what they look like yet. 
+   - We could do either:
+      - 1. Full workflow with LUH2 & FATES & ne30. 
+      - 2. Test LUH3 drivers in CLM6 (NCAR will do this) 
+      - 3. Process LUH3 and run with FATES in regular grid
+      - 4. Process LUH3 and run with FATES in ne30. (Kjetil will try and do this and go back to regular grid/LUH2/CLM-BGC if there are issues) 
+
 - Diagnostics brainstorming
+
+- FATES memory: adding FATES uses more memory, which accentuates the problems related to the memory leak. We should 1) check whether the reduced output affects this problem substntially. 2) Ask the FATES team whether memory can be reduced, esp in the restart files. 
 
 
 ## April 11th 2025
