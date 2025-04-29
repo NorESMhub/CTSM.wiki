@@ -12,9 +12,11 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 Agenda: 
 - Land CO2 to atmosphere
    - see Jerry's initial NorESM3-esm test. Rosie to focus on this:
-   - Cherry picked charlie's commits from his branch on to https://github.com/rosiealice/fates/tree/nbp_outputs
- https://github.com/NorESMhub/noresm3_dev_simulations/issues/115 
+   - Cherry picked charlie's commits from his branch on to this branch: https://github.com/rosiealice/fates/tree/nbp_outputs
+   - Jerrys issue: https://github.com/NorESMhub/noresm3_dev_simulations/issues/115 
 /nird/datalake/NS9560K/noresm3/cases/n1850esm.ne30_tn14.hybrid.3.0a01.20250410
+
+   - Charlie's issue: https://github.com/NGEET/fates/issues/1320
 
 - NHIST compset, Kjetil needs to create LU forcing files
    - NCAR have made LUH3 forcing files on glade. But don't know what they look like yet. 
