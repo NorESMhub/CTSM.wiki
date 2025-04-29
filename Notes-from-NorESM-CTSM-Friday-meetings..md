@@ -10,9 +10,9 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 ## April 25th 2025
 Agenda: 
-- Land CO2 to atmosphere, see Jerry's initial NorESM3-esm test. Rosie to focus on this:
-   - 
-   - Cherry pick charlie's commits from his branch 
+- Land CO2 to atmosphere
+   - see Jerry's initial NorESM3-esm test. Rosie to focus on this:
+   - Cherry picked charlie's commits from his branch on to https://github.com/rosiealice/fates/tree/nbp_outputs
  https://github.com/NorESMhub/noresm3_dev_simulations/issues/115 
 /nird/datalake/NS9560K/noresm3/cases/n1850esm.ne30_tn14.hybrid.3.0a01.20250410
 
