@@ -12,6 +12,8 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 Wins: 
 - Kjetil ran FATES over Scandinavia at the results were pretty good...
 - Jessie Needham will join us in September from LBNL. 
+https://climatesciences.lbl.gov/profile/jfneedham/
+
 - NorSink KO meeting yesterday. UiO will hire a PD to work on CLM-FATES across calibration & MIMICS. 
 - We had a useful meeting on CLM6-FATES release 
 
