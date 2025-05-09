@@ -13,6 +13,7 @@ Wins:
 - Kjetil ran FATES over Scandinavia at the results were pretty good...
 - Jessie Needham will join us in September from LBNL. 
 - NorSink KO meeting yesterday. UiO will hire a PD to work on CLM-FATES across calibration & MIMICS. 
+- We had a useful meeting on CLM6-FATES SE priorities.
 
 Agenda: 
 - Photosynthesis/kb_leaf bug
