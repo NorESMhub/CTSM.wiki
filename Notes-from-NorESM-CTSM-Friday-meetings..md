@@ -15,11 +15,10 @@ Wins:
 https://climatesciences.lbl.gov/profile/jfneedham/
 
 - NorSink KO meeting yesterday. UiO will hire a PD to work on CLM-FATES across calibration & MIMICS. 
-- We had a useful meeting on CLM6-FATES release 
+- We had a useful meeting on CLM6-FATES release priorities.
 
 https://docs.google.com/document/d/1G_aNLoV3OTHVFIdKb6KUQDaJA8z3K3-wxzFaHISHBfg/edit?tab=t.0
-
-priorities.\https://docs.google.com/spreadsheets/d/1aBk4Ye3DuPS8wtSCR9qLc9R9taCamXiWiuqkhw6-EeQ/edit?gid=0#gid=0
+\https://docs.google.com/spreadsheets/d/1aBk4Ye3DuPS8wtSCR9qLc9R9taCamXiWiuqkhw6-EeQ/edit?gid=0#gid=0
 
 
 Agenda: 
