@@ -9,7 +9,10 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 ## May 16th 2025
 - NBP fluxes
+https://github.com/NorESMhub/fates/compare/noresm...rosiealice:fates:nbp_outputs?expand=1
+
 - 2 degree crash
+https://github.com/NorESMhub/CTSM/issues/136
 
 ## May 9th 2025
 Wins: 
