@@ -7,6 +7,10 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+## Next meeting? 
+-Add Charlie's parameter changes.  https://github.com/ckoven/fates/commit/6ab5305d1ebb10335564669cce1bf5a1d64ca1fb
+
+
 ## May 16th 2025
 - NBP fluxes
 https://github.com/NorESMhub/fates/compare/noresm...rosiealice:fates:nbp_outputs?expand=1
