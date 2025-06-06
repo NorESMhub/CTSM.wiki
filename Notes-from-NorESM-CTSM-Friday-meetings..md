@@ -15,10 +15,24 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 - NBP fluxes
 - Land use. 
    - Kjetil will check with Charlie r.e. the step that are happening. 
- Crops.  #122 
+- Crops.  #122 
    - Changes to the parameter file.
    - Rosie to find a parameter file that has crops and send to Matvey. 
- 
+- CTSM updates.
+   - There are new CTSM tags. 
+   - Changes to MEGAN factors. 
+      - Changes to MEGAN include modification to the factors AND the potential for new compounds. 
+      - Dirk and Øyvind need to know about these changes. This will come in with a beta tag. 
+      - Matvey will tell them when the change comes in. 
+   - NCAR will make some new parameterizations. We need to make sure that we don't change the size and shape of the restart file after the spinup starts. 
+   - If the other model components will do their tuning in the presence of a CTSM with large biases, so we do not want that to happen. 
+   
+Priority List
+1. NBP
+2. Crops
+3. Calibration & biases. Kjetil will create max diagnostics to check biases. 
+
+
 
 
 ## May 16th 2025
