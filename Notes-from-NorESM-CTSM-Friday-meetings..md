@@ -11,6 +11,16 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 -Add Charlie's parameter changes.  https://github.com/ckoven/fates/commit/6ab5305d1ebb10335564669cce1bf5a1d64ca1fb
 
 
+## June 6th 2025
+- NBP fluxes
+- Land use. 
+   - Kjetil will check with Charlie r.e. the step that are happening. 
+ Crops.  #122 
+   - Changes to the parameter file.
+   - Rosie to find a parameter file that has crops and send to Matvey. 
+ 
+
+
 ## May 16th 2025
 - NBP fluxes
 https://github.com/NorESMhub/fates/compare/noresm...rosiealice:fates:nbp_outputs?expand=1
