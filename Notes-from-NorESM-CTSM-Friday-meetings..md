@@ -10,6 +10,22 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 ## Next meeting? 
 -Add Charlie's parameter changes.  https://github.com/ckoven/fates/commit/6ab5305d1ebb10335564669cce1bf5a1d64ca1fb
 
+## June 13th 2025
+- status NBP flux PR 
+  - ctsm: https://github.com/NorESMhub/CTSM/pull/140
+  - fates: https://github.com/NorESMhub/fates/pull/20
+  - implementation can be simplified. Rosie make a PR to ngeet/fates.
+  - 
+- updates from escomp and ngeet repos. CTSM5.4 and FATES api40(?) needs to come in in August. 
+   - Are there other updates we need from this now? E.g. https://github.com/NGEET/fates/pull/1359
+- workflow after 15th (Mat on holidays)
+- status crops
+  - 
+- test/spinups 
+   - we now have cplhist output from noresm3a03c: https://github.com/NorESMhub/noresm3_dev_simulations/issues/143. Should we do a spinup with this? Or just a short test?
+   - we have run into several crashes due to minor stuff (roundoff error and patch fusing) when testing 4x5 LU workflow. Do we need a full test with ne30 LU files?
+   - 
+   
 
 ## June 6th 2025
 - NBP fluxes
