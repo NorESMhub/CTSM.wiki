@@ -18,6 +18,14 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
   - 
 - updates from escomp and ngeet repos. CTSM5.4 and FATES api40(?) needs to come in in August. 
    - Are there other updates we need from this now? E.g. https://github.com/NGEET/fates/pull/1359
+ 
+- Next few days:
+   - Merge Mariana's pr's for ROF and CTSM
+   - Update to ctms5.3.056 and fates to [sci.1.85.0_api.40.0.0](https://github.com/NGEET/fates/releases/tag/sci.1.85.0_api.40.0.0)
+   - Pull or rebase #140 and #20 branches on noresm:HEAD
+   - Make instructions for Jerry how to checkout NorESM with PR branches in the components.
+
+
 - workflow after 15th (Mat on holidays)
 - status crops
   - 
