@@ -7,6 +7,17 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+## June 27th
+
+* NBP code tagged and ready to go, but atmosphere is receiving 0 value FCO2 flux (FCO2 on land side is non-zero, but SF_CO2_LND in the atmosphere is 0)(doesn't work at NCAR also, so probably we can leave this for now). It might be related to the change of coupler since CESM2/NorESM2. @monsieuralok might have look, but for now, we will merge it in as is and leave the passing of values for later
+
+* Crash in IHIST case Nan values for pftareafrac. dumping site info. Can be circumvented by commenting out ENDRUN. This seems related to previous error of very small ffractional pftareas. We will just circumvent for now, but we should revisit this issue later.
+
+* Which parameter set to use for b01 (and workflow to get his in)
+Should we use 14 og 16 pfts? (Kjetil have produced 16pft param file, but currently it crashes when running it with ihist case). So probably we will run without the crops, but we still want an updated parameter file. Kjetil is working out which one from here (https://github.com/NorESMhub/noresm3_dev_simulations/discussions/168#discussioncomment-13584843), and we will try to make a final tag today.
+ 
+
+
 ## Next meeting? 
 -Add Charlie's parameter changes.  https://github.com/ckoven/fates/commit/6ab5305d1ebb10335564669cce1bf5a1d64ca1fb
 
