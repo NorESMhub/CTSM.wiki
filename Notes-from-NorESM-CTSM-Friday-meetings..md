@@ -7,6 +7,36 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+## August 15th 
+* Debrief from NorESM meeting
+   * Time limited for 1 deg
+   * Spinup should begin end of August. 
+   * Still some technical issues to resolve. 
+   * Need 2 degree FATES land use drivers. 
+   * Need CPLHIST offline spinup 
+* Code/tag dev needs. 
+   * Kjetil will make issues related to land spinup
+   * 1. Massive output from logging in the log file. 
+   * 2. Need to run coupled spinup with the land use on. 
+   * 3. Transition from 1850 to historical needs fixing. Transient lakes and urban (should ideally be on). Turned off because it needs interpinic. Is this possible and/or worthwhile? Matvey to determine what relative priority this has. 
+   * 4. Crops and land use? 
+   * 5. Methane bug - Matvey looking at where the methane bug arises. Likely only happens with FATES on AND dynamic glaciers. 
+* . CTSM code updates. 
+   * Reasons to **not** update before NorESM3 (code incompatibility): 
+   * Recent tags break our code for drydep, because of reading of SP drivers when NOCOMP is on. Flags need tidying up. 
+   * MEGAN code refactor breaks FATES updates. 
+   * Reasons **to** update before NorESM3: 
+   * Driver data for 5.4 - mostly historical drivers of land use and surface datasets. 
+
+* TRENDY
+* Biases to resolve: 
+   * Long-term boreal forest decline
+   * C4 grass a bit low. 
+   
+* Diagnostics
+
+
+
 ## June 27th
 
 * NBP code tagged and ready to go, but atmosphere is receiving 0 value FCO2 flux (FCO2 on land side is non-zero, but SF_CO2_LND in the atmosphere is 0)(doesn't work at NCAR also, so probably we can leave this for now). It might be related to the change of coupler since CESM2/NorESM2. @monsieuralok might have look, but for now, we will merge it in as is and leave the passing of values for later
