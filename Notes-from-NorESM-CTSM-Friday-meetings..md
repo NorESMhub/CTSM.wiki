@@ -14,13 +14,26 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
    * Still some technical issues to resolve. 
    * Need 2 degree FATES land use drivers. 
    * Need CPLHIST offline spinup 
-* Code/tag dev needs. 
-   * Kjetil will make issues related to land spinup
-   * 1. Massive output from logging in the log file. 
-   * 2. Need to run coupled spinup with the land use on. 
-   * 3. Transition from 1850 to historical needs fixing. Transient lakes and urban (should ideally be on). Turned off because it needs interpinic. Is this possible and/or worthwhile? Matvey to determine what relative priority this has. 
-   * 4. Crops and land use? 
-   * 5. Methane bug - Matvey looking at where the methane bug arises. Likely only happens with FATES on AND dynamic glaciers. 
+
+* Code/tag dev needs **in order of priority**.
+Matvey:
+   * Methane bug - Matvey looking at where the methane bug arises. Likely only happens with FATES on AND dynamic glaciers
+   * Transition from 1850 to historical needs fixing. Transient lakes and urban (should ideally be on). Turned off because it needs interpinic. Is this possible and/or worthwhile? Matvey to determine what relative priority this has. 
+   * Recent tags break our code for drydep, because of reading of SP drivers when NOCOMP is on. Flags need tidying up. 
+   * MEGAN code refactor breaks FATES updates. 
+
+Kjetil: 
+   * Run coupled spinup with the land use on including AD spinup. 
+   * Make PR for AD spinup changes. 
+   * Make issues related to land spin-up
+   * Eventually CPLHIST spinup but after some bias fixes. 
+
+Marit:
+   * Fix excessive logging of logging in the log file. 
+
+Rosie: 
+   * Check if there are necessary FATES updates. 
+
 * . CTSM code updates. 
    * Reasons to **not** update before NorESM3 (code incompatibility): 
    * Recent tags break our code for drydep, because of reading of SP drivers when NOCOMP is on. Flags need tidying up. 
@@ -28,16 +41,17 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
    * Reasons **to** update before NorESM3: 
    * Driver data for 5.4 - mostly historical drivers of land use and surface datasets. 
 
-
-
 * TRENDY
+   * Kjetil will be done with TRENDY probably by next Friday. Depending on the queue. 
+   * Rosie to email Stephen. 
+
 * Biases to resolve: 
-   * Long-term boreal forest decline
+   * Long-term boreal forest decline. 
    * C4 grass a bit low. 
    
 * Diagnostics
-
-
+   * Kjetil to make a point script to assess the long runs
+   * Marit to add RMSE (WHICH HAS CAVEATS) to plots, and/or some other metric of skill? 
 
 ## June 27th
 
