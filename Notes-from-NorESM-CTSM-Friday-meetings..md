@@ -7,6 +7,16 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+## August 22nd 
+   - NBP fluxes for TRENDY
+   - Glacier vs FATES dynamic area allocation issue. 
+   - Albedo bias
+   - Rosie to make PR for the HF mortality.  [DONE] (https://github.com/NorESMhub/fates/pull/28)
+   - LH bias (over land)
+   - runoff (are "we" to blame?)
+   - FCO2, how do we fix? The seed rain currently is not included... 
+   - other Trendy issues
+
 ## August 15th 
 * Debrief from NorESM meeting
    * Time limited for 1 deg
