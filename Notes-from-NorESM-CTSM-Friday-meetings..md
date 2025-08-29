@@ -7,15 +7,38 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
-## August 22nd 
-   - NBP fluxes for TRENDY
-   - Glacier vs FATES dynamic area allocation issue. 
+## August 28th
+last year's TRENDY
+https://gws-access.jasmin.ac.uk/public/landsurf_rdg/pmcguire/ILAMB_output/GCP_280924aM2/
+
+**Code**
+   - Drought mortality PR - will pull this in with a new parameter file that modifies the HF threshold... 
+   - AD spinup code change needed for NorESM FATES. Currently in CTSM. Kjetil to point Matvey to changes. 
+   - Small patch related crash? Rosie to ask FATES team if it is OK to turn off check.
+   - FCO2 issue : Rosie to add NBP as an output? 
+
+**Biases**
+   - Low NH LH bias: 
+      - Rosie to look at turbulence parameters. 
+      - Adrianna still investigating. 
+      - Will put off doing a test coupled simulation until we have a better candidate parameter file. 
+      - Do an SP run to see whether LH bias is derived from LAI bias or not. 
    - Albedo bias
+
+**Diagnositics**
+   - Fire.  Unit issues. Looks generally too low. 
+**TRENDY outputs**
+   - FLUC flux. We don't have a Fire_closs_landuse term, which appears in Charlie's scripts. We think it is OK to not use this in the output for FLUC as we think that only harvest is driving LUC. Rosie to ask Charlie, Kjetil to submit irrespective. 
+
+## August 22nd 
+   - Albedo bias Decided it's within the tolerance.
+   - NBP fluxes for TRENDY DONE 
+   - Glacier vs FATES dynamic area allocation issue. Done?   
    - Rosie to make PR for the HF mortality.  [DONE] (https://github.com/NorESMhub/fates/pull/28)
    - LH bias (over land)
    - runoff (are "we" to blame?)
-   - FCO2, how do we fix? The seed rain currently is not included... 
-   - other Trendy issues
+   - FCO2, how do we fix? 
+   - other Trendy issues DONE
 
 ## August 15th 
 * Debrief from NorESM meeting
