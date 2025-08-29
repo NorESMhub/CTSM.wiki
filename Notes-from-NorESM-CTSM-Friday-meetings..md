@@ -24,9 +24,14 @@ https://gws-access.jasmin.ac.uk/public/landsurf_rdg/pmcguire/ILAMB_output/GCP_28
       - Will put off doing a test coupled simulation until we have a better candidate parameter file. 
       - Do an SP run to see whether LH bias is derived from LAI bias or not. 
    - Albedo bias
+      - Now appears to be low. 
+      - Run CLM and FATES-SP to check these. 
+      - Run albedo diagnostics on modified snow parameters (and check run). 
+      - Rosie to ask Will about ADF albedo diagnostics. 
 
 **Diagnositics**
    - Fire.  Unit issues. Looks generally too low. 
+
 **TRENDY outputs**
    - FLUC flux. We don't have a Fire_closs_landuse term, which appears in Charlie's scripts. We think it is OK to not use this in the output for FLUC as we think that only harvest is driving LUC. Rosie to ask Charlie, Kjetil to submit irrespective. 
 
