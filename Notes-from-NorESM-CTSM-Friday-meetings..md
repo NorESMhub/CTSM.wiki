@@ -7,7 +7,20 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
-## August 28th
+## Sept 04 2025
+
+Code.
+   - FCO2 fix. 
+   - 
+Biases.
+   - Coupled model tuning: look at coupled diagnostics, make spinup strategy
+   - LH bias tuning update.
+   - Rosie to integrate Adtianna's new SP parameters. 
+
+Diaagnostics. 
+  - Random seasonal plot field ordering. 
+
+## August 28th 2025
 last year's TRENDY
 https://gws-access.jasmin.ac.uk/public/landsurf_rdg/pmcguire/ILAMB_output/GCP_280924aM2/
 
@@ -27,7 +40,7 @@ https://gws-access.jasmin.ac.uk/public/landsurf_rdg/pmcguire/ILAMB_output/GCP_28
       - Now appears to be low. 
       - Run CLM and FATES-SP to check these. 
       - Run albedo diagnostics on modified snow parameters (and check run). 
-      - Rosie to ask Will about ADF albedo diagnostics. 
+      - Rosie to ask Will about ADF albedo diagnostics. DONE
 
 **Diagnositics**
    - Fire.  Unit issues. Looks generally too low. 
