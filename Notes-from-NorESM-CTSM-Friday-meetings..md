@@ -9,6 +9,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 ## Sept 12 2025
 - Check setup in coupled simulations. (Fire, LU, parameter etc)
+  - plan simulation with all features on. Norman?
 - Diagnostics
 - Spinup 
 
