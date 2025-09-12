@@ -18,7 +18,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 
 
-## Sept 04 2025
+## Sept 05 2025
 
 Code.
    - FCO2 fix. 
