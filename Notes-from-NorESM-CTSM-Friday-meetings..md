@@ -7,6 +7,13 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+## Sept 12 2025
+- Check setup in coupled simulations. (Fire, LU, parameter etc)
+- Diagnostics
+- Spinup 
+
+
+
 ## Sept 04 2025
 
 Code.
