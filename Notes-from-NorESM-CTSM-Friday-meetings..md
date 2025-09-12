@@ -7,14 +7,37 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+
 ## Sept 12 2025
+
+
 - Check setup in coupled simulations. (Fire, LU, parameter etc)
+  - Make default user_nl_clm 
   - plan simulation with all features on. Norman?
 - Diagnostics
-- Spinup:
-  - ne30 ready: https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/65
+   - Fire PR? 
+- PR from Kjetil.
+- Spinup - longer spinup to equilibrate land ice and snow (perhaps not cause of salinity drift):
+  - ne30 ready:   https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/65
   - ne16 crashes: https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/66
+  - Land will run with ne30 forcing at ne16 but it is nonsense, probably to do with the nonsensical regridding in SE mode. 
+  - Maybe put an issue on the CTSM repo (ESCOMP) to report this (Kjetil/Matvey?) 
+  - Kjetil to make ne16 crashing situation into an actual issue. 
 
+- Tuning
+   Adrianna's new SP parameters. 
+
+- TO DO (spinup)  
+'Final((ish)' configuration:
+medlyn
+parameter file (26e)
+16pft surface file
+land use
+fire (spitfire = 1)
+
+   - Offline 1850 constant land use ne30 , fire, medlyn v26 parameters.  (Jessie) 
+   - Offline historical ne30 
+   - Coupled ne30 , fire, medlyn v26 parameters.  
 
 
 
