@@ -7,9 +7,22 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+## Sept 19 2025
+
+Notes for diagnostics workshop
+- Benchmarks to tweak 
+   - Composite fluxes (NEE, NEP, Reco) 
+   - Fire
+
+- Nice-to-have capabilities. 
+   - Maybe add capability to read and sum 4D variables along last dimension as a default behaviour? 
+   - Arbitrary x/y 
+
+Code 
+   - Need to initialize soil carbon as non-zero. 
+   - FCO2! 
 
 ## Sept 12 2025
-
 
 - Check setup in coupled simulations. (Fire, LU, parameter etc)
   - Make default user_nl_clm 
