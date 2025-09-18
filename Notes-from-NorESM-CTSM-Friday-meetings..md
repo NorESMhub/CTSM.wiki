@@ -1,4 +1,4 @@
-NorESM2.5-FATES project board. 
+NorESM3.0-FATES project board. 
 https://github.com/orgs/NorESMhub/projects/5
 
 Plans for simulations
@@ -21,6 +21,9 @@ Notes for diagnostics workshop
 Code 
    - Need to initialize soil carbon as non-zero. 
    - FCO2! 
+
+Datasets:
+  - CTSM5.4 comming soon: https://github.com/ESCOMP/CTSM/pull/3364
 
 ## Sept 12 2025
 
