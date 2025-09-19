@@ -18,12 +18,26 @@ Notes for diagnostics workshop
    - Maybe add capability to read and sum 4D variables along last dimension as a default behaviour? 
    - Arbitrary x/y 
 
+Tuning 
+   - 26h/i parameter file - include Adrianna's updates, altered btran implementation, tweaks on turnover. 
+   - TRENDY 
+
 Code 
    - Need to initialize soil carbon as non-zero. 
    - FCO2! 
+   - Hydraulic mortality PR. Will come in with new parameter file. 
+   - New parameter file. 
+   - ne16 spinup bug. CPLHIST bug. Jobs in queue. 
 
-Datasets:
+CTSM update:
   - CTSM5.4 comming soon: https://github.com/ESCOMP/CTSM/pull/3364
+  - Differences to 5.3: Instantaneous vs averaged fields. (maybe states instantanenous and fluxes averaged?) 
+  - BVOCs refactor?
+  - Surface datasets... Mostly transient. 
+  - Matvey will make a PR branch to test answer changes with CTSM5.4 
+  - Transient urban in 5.4, doesn't work with FATES. 
+  - Satellite phenology mode timeseries will change. 
+
 
 ## Sept 12 2025
 
