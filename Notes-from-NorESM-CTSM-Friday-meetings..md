@@ -23,8 +23,8 @@ Tuning
    - TRENDY 
 
 Code 
-   - Need to initialize soil carbon as non-zero. 
-   - FCO2! 
+   - Need to initialize soil carbon as non-zero.  Make and test a small/zero initi value with use_fates and N flags. 
+   - FCO2 Rosie & Kjetil to work on this Frday pm. 
    - Hydraulic mortality PR. Will come in with new parameter file. 
    - New parameter file. 
    - ne16 spinup bug. CPLHIST bug. Jobs in queue. 
