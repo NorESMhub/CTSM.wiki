@@ -7,19 +7,24 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
-## Sept 25 2025
+## Sept 26th 2025
 - Diagnostics
    - Follow-up workshop (Anna, Betty, Jeanne, Zosia?)
    - Minor issues
 
 - Code
-   - FCO2
+   - FCO2. Rosie to do ASAP and reach out to Jerry. CHECK UNITS OF FIRE AND GRAZING
+https://github.com/NorESMhub/CTSM/blob/2a770b428c75de93c7d0270dc2a4c6fa29aaa73b/src/utils/clmfates_interfaceMod.F90#L2942
+      - Make NBP variable. gC/m2/s 
    - Outstanding PRs on NorESM
+   - Parameter update strategy.  Beta04 next answer changing update.  We can test new parameterization in coupled mode. 
+   - Turning fire on. Matvey to add this to Kjetil's branch. Including for single point runs, but not in SP mode. 
    
 -Tuning
    - Fire tests 26l 
    - VegC output 26l  
-   - Kjetil's ongoing spinup. 
+   - Kjetil's ongoing spinup. 26i 
+   - Land use questions? 
 
 ## Sept 19 2025
 
