@@ -7,6 +7,20 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+## Sept 25 2025
+- Diagnostics
+   - Follow-up workshop (Anna, Betty, Jeanne, Zosia?)
+   - Minor issues
+
+- Code
+   - FCO2
+   - Outstanding PRs on NorESM
+   
+-Tuning
+   - Fire tests 26l 
+   - VegC output 26l  
+   - Kjetil's ongoing spinup. 
+
 ## Sept 19 2025
 
 Notes for diagnostics workshop
