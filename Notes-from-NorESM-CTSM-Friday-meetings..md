@@ -7,6 +7,9 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+## 3rd Oct 2025
+   - Discuss proper setup for offline simulations. 
+
 ## Sept 26th 2025
 - Diagnostics
    - Follow-up workshop (Anna, Betty, Jeanne, Zosia?)
