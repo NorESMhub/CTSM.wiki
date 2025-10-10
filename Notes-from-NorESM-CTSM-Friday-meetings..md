@@ -7,13 +7,29 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
-## Next meeting
-   - Discuss proper setup for offline simulations (Jessie) with e.g. ensembles of points. 
-   - Harvest bug update. 
-   - CPLHIST run diagnostics? 
-   - New coupled simulation with 26l? 
-   - strategy for seed rain. 
-   
+## Next meeting: 
+- Carbon mass conservation (email from Gang Tang)
+- Harvest bug
+- CPLHIST diagnostics (compare CRUJRA and CPLHIST simulations)
+- Diagnostics? (3D and point plots)
+
+## Oct 10th 2025
+- New PR:
+   - Update tuning /parameter files v26l (l=i+j)
+   - fix FCO2
+   - hydro mort update
+- Coupled sim with 26ij
+   - NorESM3b3a, with updated ctsm (see above)
+
+- Diagnostics?
+- Discuss proper setup for offline simulations (Jessie) with e.g. ensembles of points. 
+   - Jessie will test 2d. Probably don't need sparce grid. 
+- Harvest bug update. 
+   - Update next week
+- CPLHIST run diagnostics?
+   - next week. It is running, but we haven't plotted up yet. 
+- strategy for seed rain.
+   - Long, entertaining story from Rosie. Seems to be more or less solved now. Although we have lost some desert grass in the process.  
 
 ## Sept 26th 2025
 - Diagnostics
