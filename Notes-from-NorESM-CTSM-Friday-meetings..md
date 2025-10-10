@@ -9,9 +9,11 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 ## Next meeting
    - Discuss proper setup for offline simulations (Jessie) with e.g. ensembles of points. 
-   - Harvest bug. 
-   - Parameter updates. 
-   - Outstanding PRs (FCO2, hydraulic failure). 
+   - Harvest bug update. 
+   - CPLHIST run diagnostics? 
+   - New coupled simulation with 26l? 
+   - strategy for seed rain. 
+   
 
 ## Sept 26th 2025
 - Diagnostics
