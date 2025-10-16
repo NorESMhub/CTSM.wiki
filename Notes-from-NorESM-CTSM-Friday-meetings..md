@@ -8,10 +8,16 @@ Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
 ## Next meeting: 
+
+## Oct 17th 2025
 - Carbon mass conservation (email from Gang Tang)
 - Harvest bug
 - CPLHIST diagnostics (compare CRUJRA and CPLHIST simulations)
-- Diagnostics? (3D and point plots)
+- Diagnostics? (plot sizing, point plots)
+- LH bias in coupled simulations. 
+- Low VegC bias in offline. 
+?
+
 
 ## Oct 10th 2025
 - New PR:
