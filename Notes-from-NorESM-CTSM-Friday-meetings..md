@@ -18,7 +18,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
   - Example of output here: https://ns9560k.web.sigma2.no/datalake/diagnostics/noresm/kjetisaa/NorESM_Key_Simulations/n1850.ne16pg3_tn14.hybrid_fates-nocomp.noresm3_0_beta03a.2025-10-10/Point_Plots/
 - LH bias in coupled simulations. 
 - Low VegC bias in offline. 
-?
+
 
 
 ## Oct 10th 2025
