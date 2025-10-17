@@ -10,15 +10,24 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 ## Next meeting: 
 
 ## Oct 17th 2025
-- Carbon mass conservation (email from Gang Tang)
-- Harvest bug
-- CPLHIST diagnostics (compare CRUJRA and CPLHIST simulations)
-- Diagnostics? (plot sizing, point plots)
+-PRs
+   - Matvey testing Jessie's initial density PR. 
+   - need to make an issue about the lack of hydraulic failure in permafrost. 
+-Issues
+   - Harvest bug
+      - Kjetil testing with a lower age threshold for harvest. Didn't fix the issue, just pushed it back later in the simulation. Progress ongoing.   https://github.com/NGEET/fates/issues/1478 
+   - Stomatal Conductance issue: https://github.com/NGEET/fates/issues/1487 Rosie to investigate log files and make a branch if problem is persistant. 
+-Tuning and diagnostics
+   - LH bias in coupled simulations. 
+   - Low VegC bias in offline.
+   - CPLHIST diagnostics (compare CRUJRA and CPLHIST simulations)
   - Updated version of point script here: https://github.com/kjetilaas/Simple_Check_Spinup_Script/blob/main/Check_Fates_Points_NIRD_refactored.py
   - Example of output here: https://ns9560k.web.sigma2.no/datalake/diagnostics/noresm/kjetisaa/NorESM_Key_Simulations/n1850.ne16pg3_tn14.hybrid_fates-nocomp.noresm3_0_beta03a.2025-10-10/Point_Plots/
-- LH bias in coupled simulations. 
-- Low VegC bias in offline. 
-- Stomatal Conductance issue 
+-AOB 
+   - Carbon mass conservation (email from Gang Tang)
+
+ 
+
 
 
 
