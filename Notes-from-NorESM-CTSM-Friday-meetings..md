@@ -24,7 +24,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
   - Updated version of point script here: https://github.com/kjetilaas/Simple_Check_Spinup_Script/blob/main/Check_Fates_Points_NIRD_refactored.py
   - Example of output here: https://ns9560k.web.sigma2.no/datalake/diagnostics/noresm/kjetisaa/NorESM_Key_Simulations/n1850.ne16pg3_tn14.hybrid_fates-nocomp.noresm3_0_beta03a.2025-10-10/Point_Plots/
 -AOB 
-   - Carbon mass conservation (email from Gang Tang)
+   - Carbon mass conservation (email from Gang Tang). 
 
  
 
