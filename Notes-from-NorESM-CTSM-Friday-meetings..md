@@ -8,6 +8,54 @@ Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
 ## Next meeting: 
+TIMELINE 
+
+28th Nov: Need initial 1850 state 2deg spun up with CPLHIST
+21th Nov: Need to start LAST AD and post AD spin-up process of final version. 120y/d for 2deg. 
+- 14th Nov: Ideally have the CTSM5.4 code. Start test of current version with this codebase. 
+- 7th  Nov: 
+   - Start testing future scenarios with the landtest01 version.
+   -  Potentially start new landtest02 spinup based on results from landtest01. 
+- 31st Oct. Will have CPLHIST. Start a spinup (landtest01) with best current version. Do full spin-up & historical run. With constant harvest and fire etc.  
+Next week
+- Look at the pool and flux balance check. (jessie). Needs to use fco2 fix branch.  
+- Seed bank init code (Rosie & Matvey) 
+- Create maximal diagnostics json file (rosie) and point scale output (Kjetil & Marit)
+- Harvest bug : Kjetil & Jessie to meet to make fix and PR.
+- land use driver ready (Kjetil)  
+- canopy resistance bug (FATES-SE call?) 
+- Fire emissions! (mariana) https://github.com/orgs/NorESMhub/projects/6
+
+## Oct 24th 2025
+
+-PRs
+   - most things integrate except for the seed bank initialization :)  Matvey will try and lake this a PFT dimension parameter. Not on bare ground. 
+- Issues 
+   - Harvest bug: Kjetil found the place that the bug is happening, resulting from inconsistant logic between forest age and young forest fraction. Jessie has  Issue is here https://github.com/NGEET/fates/issues/1478
+   - 2deg land use files might be OK. 
+
+- Tuning & diagnostics
+   - 
+
+- Spin-up strategy. 
+   - People happy with this version. Will make CPLHIST next week. 
+   - Nov for offline spinups AND
+   - Testing all scenario machinery and spinup offline. 
+      - constant harvest
+      - accelerated spinup
+      - transition to historical & future scenarios. Noone has the CMIP7 scenarios yet so we can use the CMIP6 ones.  
+      - fix mass balance errors with land use
+      - stomatal resistance error check issue. https://github.com/NGEET/fates/issues/1487
+
+   - 1 Dec deadline.
+      - CTSM5.4  - has ripple effect to require new cdeps etc. etc. 
+      - Need all scenarios to be possible with the restart file that we create. 
+      - There will be fire but not aerosol emissions. 
+
+- AOB 
+   - parameter file change. issue https://github.com/NGEET/fates/pull/1493
+   - Betty & Terje visit. 
+   - HPC meeting today. WRF input datasets. 
 
 ## Oct 17th 2025
 -PRs
