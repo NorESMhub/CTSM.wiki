@@ -10,13 +10,14 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 ## Next meeting: 
 TIMELINE 
 
-28th Nov: Need initial 1850 state 2deg spun up with CPLHIST
-21th Nov: Need to start LAST AD and post AD spin-up process of final version. 120y/d for 2deg. 
+- 28th Nov: Need initial 1850 state 2deg spun up with CPLHIST
+- 21th Nov: Need to start LAST AD and post AD spin-up process of final version. 120y/d for 2deg. 
 - 14th Nov: Ideally have the CTSM5.4 code. Start test of current version with this codebase. 
 - 7th  Nov: 
    - Start testing future scenarios with the landtest01 version.
    -  Potentially start new landtest02 spinup based on results from landtest01. 
 - 31st Oct. Will have CPLHIST. Start a spinup (landtest01) with best current version. Do full spin-up & historical run. With constant harvest and fire etc.  
+
 Next week
 - Look at the pool and flux balance check. (jessie). Needs to use fco2 fix branch.  
 - Seed bank init code (Rosie & Matvey) 
