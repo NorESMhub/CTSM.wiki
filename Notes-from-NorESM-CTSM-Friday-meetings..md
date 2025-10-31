@@ -28,7 +28,8 @@ Next week
   - Harvest bug
   - seed back init code
   - new param file (Rosie making PR). Fates params plus d_max and frac_sat_soil_dsl_init in clm param file. 
-- 
+- CPLHIST spinup
+  - Start a run over the weekend with 20yr CPLHIST and the new PR. 
 - Look at the pool and flux balance check.    
   - Jessie working on this. Bigger task than we had hoped. 
 - Create maximal diagnostics json file (rosie) and point scale output (Kjetil & Marit)
@@ -36,9 +37,7 @@ Next week
 - land use driver ready  
   - Produced, but not yet tested. 
 - canopy resistance bug (FATES-SE call?) 
-  - 
 - Fire emissions! (mariana) https://github.com/orgs/NorESMhub/projects/6
-  - 
 - Suggested workflow for running NorESM:
   - Make issue, including version and namelist setup. 
   - Tag people from all components. 
