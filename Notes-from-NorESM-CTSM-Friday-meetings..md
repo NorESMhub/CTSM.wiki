@@ -19,13 +19,31 @@ TIMELINE
 - 31st Oct. Will have CPLHIST. Start a spinup (landtest01) with best current version. Do full spin-up & historical run. With constant harvest and fire etc.  
 
 Next week
-- Look at the pool and flux balance check. (jessie). Needs to use fco2 fix branch.  
-- Seed bank init code (Rosie & Matvey) 
+
+
+## Oct 31th 2025
+- Updates needed/wanted for coupled model (high pri):
+  - FCO2 as default output
+  - FCO2 fix
+  - Harvest bug
+  - seed back init code
+  - new param file (Rosie making PR). Fates params plus d_max and frac_sat_soil_dsl_init in clm param file. 
+- 
+- Look at the pool and flux balance check.    
+  - Jessie working on this. Bigger task than we had hoped. 
 - Create maximal diagnostics json file (rosie) and point scale output (Kjetil & Marit)
-- Harvest bug : Kjetil & Jessie to meet to make fix and PR.
-- land use driver ready (Kjetil)  
+  - point script updated: [script](https://github.com/kjetilaas/Simple_Check_Spinup_Script/blob/main/Check_Fates_Points_NIRD_refactored.py). Marit will attempt to include in main diagnostics. 
+- land use driver ready  
+  - Produced, but not yet tested. 
 - canopy resistance bug (FATES-SE call?) 
+  - 
 - Fire emissions! (mariana) https://github.com/orgs/NorESMhub/projects/6
+  - 
+- Suggested workflow for running NorESM:
+  - Make issue, including version and namelist setup. 
+  - Tag people from all components. 
+
+
 
 ## Oct 24th 2025
 
