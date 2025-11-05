@@ -20,6 +20,11 @@ TIMELINE
 
 Next week
 
+## Nov 7th 2025
+-PRs
+   - MEGAN resolution issue. 
+-Issues. 
+
 
 ## Oct 31th 2025
 - Updates needed/wanted for coupled model (high pri):
