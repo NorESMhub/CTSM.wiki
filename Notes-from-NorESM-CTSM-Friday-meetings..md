@@ -24,6 +24,7 @@ Next week
 -PRs
    - Medlyn  defaults.
    - Fire defaults 
+      - spitfire_mode=4 works if added to user_nl_clm but NOT if it is changed in the defaults. 
 
    - RS endrun. 
        - https://github.com/NGEET/fates/issues/1487
