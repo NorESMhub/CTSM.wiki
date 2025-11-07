@@ -23,6 +23,8 @@ Next week
 ## Nov 7th 2025
 -PRs
    - Medlyn  defaults.
+      - We need to make a PR to change the default to Medlyn. 
+
    - Fire defaults 
       - spitfire_mode=4 works if added to user_nl_clm but NOT if it is changed in the defaults. 
 
@@ -30,12 +32,12 @@ Next week
        - https://github.com/NGEET/fates/issues/1487
        - We will comment this endrun out in beta05a and try to fix the underlying issue. 
 
-
 -Issues. 
    - MEGAN resolution issue.
 - Tuniing and Diagnostics
 
 - Spinup Runs
+    - FATES_NOCOMP compset exists and we should be using its alias.  
 
 
 
