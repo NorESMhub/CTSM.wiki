@@ -22,10 +22,12 @@ Next week
 
 ## Nov 7th 2025
 -PRs
-   - MEGAN resolution issue. 
+   - Medlyn  defaults.
+   - Fire defaults 
+
 
 -Issues. 
-
+   - MEGAN resolution issue.
 - Tuniing and Diagnostics
 
 - Spinup Runs
