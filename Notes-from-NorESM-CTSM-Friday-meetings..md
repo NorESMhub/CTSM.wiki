@@ -23,7 +23,14 @@ Next week
 ## Nov 7th 2025
 -PRs
    - MEGAN resolution issue. 
+
 -Issues. 
+
+- Tuniing and Diagnostics
+
+- Spinup Runs
+
+
 
 
 ## Oct 31th 2025
