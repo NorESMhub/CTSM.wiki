@@ -14,11 +14,30 @@ TIMELINE
 - 21th Nov: Need to start LAST AD and post AD spin-up process of final version. 120y/d for 2deg. 
 - 14th Nov: Ideally have the CTSM5.4 code. Start test of current version with this codebase. 
 - 7th  Nov: 
-   - Start testing future scenarios with the landtest01 version.
-   -  Potentially start new landtest02 spinup based on results from landtest01. 
+   - Start testing future scenarios with the landtest01 version. DONE
+   -  Potentially start new landtest02 spinup based on results from landtest01. NOT DONE
 - 31st Oct. Will have CPLHIST. Start a spinup (landtest01) with best current version. Do full spin-up & historical run. With constant harvest and fire etc.  
 
 Next week
+## Nov 14th 2025
+
+- Misc science things. 
+   - Visit from Simone Stünzi next week. 
+   - WIE-MIP participation discussion.
+   - GCB excitement. 
+   - Next Monday UiO meeting? 
+
+- PRs
+
+- Issues
+
+-Tuning & diagnostics 
+
+- Look at diagnostics from historical transient runs (CRU, CPLHIST)
+
+- New simulations. 
+
+
 
 ## Nov 7th 2025
 -PRs
