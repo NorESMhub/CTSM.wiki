@@ -21,6 +21,8 @@ TIMELINE
 Next week
 ## Nov 14th 2025
 
+- Land ice discussion. 
+
 - Misc science things. 
    - Visit from Simone Stünzi next week. 
    - WIE-MIP participation discussion.
