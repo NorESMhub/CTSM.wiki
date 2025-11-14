@@ -36,11 +36,19 @@ Next week
 
 - Issues?
 
-- Tuning & diagnostics 
+- Diagnostics? 
 
-- Look at diagnostics from historical transient runs (CRU, CPLHIST)
+- Tuning 
+   - Look at diagnostics from historical transient runs (CRU, CPLHIST)
+   - Tracing of BDT crash in CPLHIST runs. 
+   - How to test against GCB top-down constraints? 
+   - Decide if we need to test any other configurations (biomass, soilC biases) 
+
+   
 
 - New simulations. 
+   - Offline
+   - Coupled
 
 
 
