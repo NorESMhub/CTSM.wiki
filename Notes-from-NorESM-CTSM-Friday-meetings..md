@@ -27,11 +27,16 @@ Next week
    - GCB excitement. 
    - Next Monday UiO meeting? 
 
-- PRs
+- Overview. Where are we wrt the timeline? 
 
-- Issues
+- PRs & code updates
+   - FATES compsets for NorESM
+   - Discussion on the CLM6-FATES release code 
+   - CTSM5.4 status? 
 
--Tuning & diagnostics 
+- Issues?
+
+- Tuning & diagnostics 
 
 - Look at diagnostics from historical transient runs (CRU, CPLHIST)
 
