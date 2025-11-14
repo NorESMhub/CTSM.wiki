@@ -12,36 +12,56 @@ TIMELINE
 
 - 28th Nov: Need initial 1850 state 2deg spun up with CPLHIST
 - 21th Nov: Need to start LAST AD and post AD spin-up process of final version. 120y/d for 2deg. 
+   - Notes to self on 21st. Make sure we have changed land use classses, rangeland settings and land use defaults n 1850
 - 14th Nov: Ideally have the CTSM5.4 code. Start test of current version with this codebase. 
+      - CTSM5.4 conflicts in BVOCs main issue here. This needs integrating with NorESM/CTSM branch. Probably won't have this until the end of next week (21st). Need this for CMIP7 datasets.  
+      - Land spinup might be 2x faster with the reserved nodes. 
+      - Ocean BGC have also not started spinup, is likely limiting factor. Will take 40 days. 
+      - 
 - 7th  Nov: 
    - Start testing future scenarios with the landtest01 version. DONE
-   -  Potentially start new landtest02 spinup based on results from landtest01. NOT DONE
-- 31st Oct. Will have CPLHIST. Start a spinup (landtest01) with best current version. Do full spin-up & historical run. With constant harvest and fire etc.  
+   -  Potentially start new landtest02 spinup based on results from landtest01. 
+- 31st Oct. Will have CPLHIST. Start a spinup (landtest01) with best current version. Do full spin-up & historical run. With constant harvest and fire etc.  DONE
 
 Next week
 ## Nov 14th 2025
 
 - Land ice discussion. 
+   - Need to add some new glacier related parameters to new spinup runs. 
+   - Link to LW downscaling issue https://github.com/ESCOMP/CTSM/issues/3467
+   - Need new compset with Greenland and Antarctica. 
+   - Michele will run some test simulations before Thursday and one of us will run land diagnostics. 
+   - Possible snow parameters: 
+      - thermal conductivity (Jordan vs. Sturm over glaciers?)
+      - Snow density scheme (Leo van Kampenhout) CLM5 snow scheme vs CLM4 snow scheme. 
+      - xdrdt snow aging parameter. 
 
 - Misc science things. 
    - Visit from Simone Stünzi next week. 
-   - WIE-MIP participation discussion.
+   - WIE-MIP participation discussion. Rosie to pursue funding. 
    - GCB excitement. 
    - Next Monday UiO meeting? 
 
-- Overview. Where are we wrt the timeline? 
+- Overview. Where are we wrt. the timeline? 
 
 - PRs & code updates
    - FATES compsets for NorESM
    - Discussion on the CLM6-FATES release code 
-   - CTSM5.4 status? 
+   - beta06. has PR. Adds SPITFIRE_mode=4. Got rid of resistance bug. 
+   - Ndep issue with Jorg? 
 
 - Issues?
+   - People who are running and have crashes. Jerry, Tomas, Oyvind. 
+   - Charlie has changed the max patches settings in the parameter file for landuse. Need to test how this effects answers and logging. 
 
-- Diagnostics? 
+       - Turn off tiny patch logging logging thing. Jessie will make a PR to mute 
+- Diagnostics?  
+       - Update land use files? Switch defaults to turn on landuse. 
+ 
 
 - Tuning 
    - Look at diagnostics from historical transient runs (CRU, CPLHIST)
+       - 
    - Tracing of BDT crash in CPLHIST runs. 
    - How to test against GCB top-down constraints? 
    - Decide if we need to test any other configurations (biomass, soilC biases) 
