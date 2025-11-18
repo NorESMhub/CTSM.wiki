@@ -23,7 +23,45 @@ TIMELINE
    -  Potentially start new landtest02 spinup based on results from landtest01. 
 - 31st Oct. Will have CPLHIST. Start a spinup (landtest01) with best current version. Do full spin-up & historical run. With constant harvest and fire etc.  DONE
 
-Next week
+
+## Nov 18th 2025
+Biases in offine CRUJRA FATES
+link to Jessie's transient diagnostics  (Beta04, more or less. CRUJRA, not using AD spinup)
+https://ns9560k.web.sigma2.no/datalake/diagnostics/noresm/rosief/figs/ne16_transient_1900_rangeland_clearing.2025-11-16/OBS_comparison/ANN/
+- GPP: low in C3/C4
+- ET : highin tropics and NH. 
+- LAI: BDT in Eastern USA. 
+- LAI: low in semi arid areas. 
+- NBP: Unknown 
+- Biomass: not enough in tropical forest
+- Fire: Too much fire in non-african places. 
+- Snow: Too much snow in general but maybe not that bad. 
+- Size distribution. 'OK' in 2000-2023 
+- boreal forest is not growing fast enough. this is maybe a PPE 
+
+Biases in online CPLHIST FATES
+- BDT trees dying (maybe phenology)
+- Tropical forest oscillations. 
+
+Actions
+- Tropical forest oscillations. 
+   - Rosie to investigate options in CPLHIST mode. 
+- Boreal forest is not growing fast enough.
+   - Seed allocation test. 
+- BDT- rosie to report back on CPLHIST run with fix. 
+- grass might be dead. e.g. in ireland. 
+   - too much grazing. 
+   - too much root turnover. 
+- too much fire.
+   -  cloud to ground forcing 
+- Water balance error. 
+
+ 
+
+
+
+
+
 ## Nov 14th 2025
 
 - Land ice discussion. 
