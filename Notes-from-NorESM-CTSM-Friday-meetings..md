@@ -43,8 +43,11 @@ TIMELINE
 
 - Ongoing Simulations  (**beta06** codebase) 
    - ne16  beta06 run: https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/78
-   - ne16: beta06 + **nchill_fix** x beta07 params. https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/74
-   - ne16 beta06 + nchill_fix + beta07 params + **dmax_revert** https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/75
+   - ne16  beta06 + **beta07 params.** 
+https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/79
+   - ne16: beta06 + beta07 params + **nchill_fix**  
+https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/74
+   - ne16 beta06 + beta07 params + nchill_fix +  **dmax_revert** https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/75
    - ne16 beta06 + nchill_fix + **beta06 params** + dmax_revert https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/77
 
    - **ne30** nchill_fix + beta07 params + dmax_revert 
