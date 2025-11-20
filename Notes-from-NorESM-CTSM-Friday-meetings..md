@@ -23,14 +23,15 @@ TIMELINE
    -  Potentially start new landtest02 spinup based on results from landtest01. 
 - 31st Oct. Will have CPLHIST. Start a spinup (landtest01) with best current version. Do full spin-up & historical run. With constant harvest and fire etc.  DONE
 
-## Nov 20th 2025
+## Nov 21st 2025
 
 - Timeline. 
+   - should be about to start the final spinup... (but we don't have ctsm5.4 yet)
 
 - PRs
    - Beta07?
       - Nchill limit change (look at impact on global model)
-      - Parameter change for FATES (look at impact on global model)
+      - Parameter change for FATES (running 26n simulation to isolate changes.)
       - Roll back dmax changes? (look at impact on global model)
 - CTSM5.4 plan?
 
@@ -40,10 +41,11 @@ TIMELINE
 - Calibration priorities
    - PPE discussion 
 
-- Ongoing Simulations  (beta06 codebase) 
+- Ongoing Simulations  (**beta06** codebase) 
    - ne16 nchill_fix x beta07 params. https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/74
-   - ne16 nchill_fix + beta07 params + dmax_revert https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/75
-   - ne30 nchill_fix + beta07 params + dmax_revert 
+   - ne16 nchill_fix + beta07 params + **dmax_revert** https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/75
+   - ne16 nchill_fix + **beta06 params** + dmax_revert https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/77
+   - **ne30** nchill_fix + beta07 params + dmax_revert 
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/76
 
 New simulations?
