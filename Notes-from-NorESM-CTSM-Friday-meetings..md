@@ -11,7 +11,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 TIMELINE 
 
 - 28th Nov: Need initial 1850 state 2deg spun up with CPLHIST
-- 21th Nov: Need to start LAST AD and post AD spin-up process of final version. 120y/d for 2deg. 
+- **21th Nov:** Need to start LAST AD and post AD spin-up process of final version. 120y/d for 2deg. 
    - Notes to self on 21st. Make sure we have changed land use classses, rangeland settings and land use defaults n 1850
 - 14th Nov: Ideally have the CTSM5.4 code. Start test of current version with this codebase. 
       - CTSM5.4 conflicts in BVOCs main issue here. This needs integrating with NorESM/CTSM branch. Probably won't have this until the end of next week (21st). Need this for CMIP7 datasets.  
@@ -28,11 +28,11 @@ TIMELINE
 - Timeline. 
 
 - PRs
-   - Beta07 
-      - Nchill limit change
-      - Parameter change for FATES 
-      - Roll back dmax changes? 
-- CTSM5.4 plan
+   - Beta07?
+      - Nchill limit change (look at impact on global model)
+      - Parameter change for FATES (look at impact on global model)
+      - Roll back dmax changes? (look at impact on global model)
+- CTSM5.4 plan?
 
 - Issues 
    - Water balance error? 
@@ -40,13 +40,13 @@ TIMELINE
 - Calibration priorities
    - PPE discussion 
 
-- Simulations  (beta06 codebase) 
+- Ongoing Simulations  (beta06 codebase) 
    - ne16 nchill_fix x beta07 params. https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/74
    - ne16 nchill_fix + beta07 params + dmax_revert https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/75
    - ne30 nchill_fix + beta07 params + dmax_revert 
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/76
 
-Possible other simulations?
+New simulations?
 - AD spinup cases? 
 
 
