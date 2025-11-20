@@ -42,7 +42,7 @@ TIMELINE
    - PPE discussion 
 
 - Ongoing Simulations  (**beta06** codebase) 
-   - ne16  beta06 run: https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/78
+   - ne16  **beta06**: https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/78
    - ne16  beta06 + **beta07 params.** 
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/79
    - ne16: beta06 + beta07 params + **nchill_fix**  
