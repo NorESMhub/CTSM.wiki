@@ -23,13 +23,40 @@ TIMELINE
    -  Potentially start new landtest02 spinup based on results from landtest01. 
 - 31st Oct. Will have CPLHIST. Start a spinup (landtest01) with best current version. Do full spin-up & historical run. With constant harvest and fire etc.  DONE
 
+## Nov 20th 2025
+
+- Timeline. 
+
+- PRs
+   - Beta07 
+      - Nchill limit change
+      - Parameter change for FATES 
+      - Roll back dmax changes? 
+- CTSM5.4 plan
+
+- Issues 
+   - Water balance error? 
+
+- Calibration priorities
+   - PPE discussion 
+
+- Simulations  (beta06 codebase) 
+   - ne16 nchill_fix x beta07 params. https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/74
+   - ne16 nchill_fix + beta07 params + dmax_revert https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/75
+   - ne30 nchill_fix + beta07 params + dmax_revert 
+https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/76
+
+Possible other simulations?
+- AD spinup cases? 
+
+
 
 ## Nov 18th 2025
 Biases in offine CRUJRA FATES
 link to Jessie's transient diagnostics  (Beta04, more or less. CRUJRA, not using AD spinup)
 https://ns9560k.web.sigma2.no/datalake/diagnostics/noresm/rosief/figs/ne16_transient_1900_rangeland_clearing.2025-11-16/OBS_comparison/ANN/
 - GPP: low in C3/C4
-- ET : highin tropics and NH. 
+- ET : highin tropics and NH. - roll back dmax changes? 
 - LAI: BDT in Eastern USA. 
 - LAI: low in semi arid areas. 
 - NBP: Unknown 
@@ -37,10 +64,10 @@ https://ns9560k.web.sigma2.no/datalake/diagnostics/noresm/rosief/figs/ne16_trans
 - Fire: Too much fire in non-african places. 
 - Snow: Too much snow in general but maybe not that bad. 
 - Size distribution. 'OK' in 2000-2023 
-- boreal forest is not growing fast enough. this is maybe a PPE 
+- boreal forest is not growing fast enough. this is maybe a PPE?
 
 Biases in online CPLHIST FATES
-- BDT trees dying (maybe phenology)
+- BDT trees dying (maybe phenology)  - fixed with 
 - Tropical forest oscillations. 
 
 Actions
