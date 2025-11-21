@@ -39,7 +39,9 @@ TIMELINE
    - Water balance error? 
 
 - Calibration priorities
-   - PPE discussion 
+   - Boreal tree size
+   - Grasses? 
+   - NorESM PPE discussion 
 
 - Ongoing Simulations  (**beta06** codebase) 
    - ne16  **beta06**: https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/78
