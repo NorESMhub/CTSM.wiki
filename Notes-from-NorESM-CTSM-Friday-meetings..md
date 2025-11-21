@@ -81,12 +81,12 @@ Cascade of tests to locate the cause of the change in global temperature:
 3a) Beta06 code.  **Beta03b parameters**.
 4a) Beta06 code.  **200yinitC** 
 5a) Beta06 code.  **beta03 defaults** 
-*6a) Beta06 code.  Beta03 parameters. & defaults. (is it someone else fault)
+6a) *Beta06 code.  Beta03 parameters. & defaults. (is it someone else fault)
 
 ## List of simulations ROLL FORWARDS 
 1b) Beta03b code.  Beta03 parameters. (stable run) Kjetil has this script. 
-*2b) Beta03b code.  **beta06 defaults** 
-*3b) Beta03b code.  **beta06 defaults** **beta06 parameters**  (is it the code?)
+2b) *Beta03b code.  **beta06 defaults** 
+3b) *Beta03b code.  **beta06 defaults** **beta06 parameters**  (is it the code?)
 
 6b) Beta03b code.  **beta06 code?** 
 
