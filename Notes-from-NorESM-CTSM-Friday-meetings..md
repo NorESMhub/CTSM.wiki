@@ -54,8 +54,47 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/74
  
 New simulations?
 - AD spinup cases? 
+Beta03b  (stable one) does not have:
 
+Parameters.
+1) dmax parameter changes
+2) cohort min height changes 
 
+Defaults.
+3) medlyn gs
+4) fire 
+
+Code changes. 
+5) fco2 stuff
+6) seed coldstart
+
+Setup.
+7) Initialization file change 
+
+New runs to test:
+
+Cascade of tests to locate the cause of the change in global temperature: 
+
+## List of simulations ROLL BACK
+1a) Beta06 code.  Beta06 parameters. (Øyvind's run) 
+2a) Beta06 code.  **-dmax changes**  (Ada's run) 
+3a) Beta06 code.  **Beta03b parameters**.
+4a) Beta06 code.  **200yinitC** 
+5a) Beta06 code.  **beta03 defaults** 
+*6a) Beta06 code.  Beta03 parameters. & defaults. (is it someone else fault)
+
+## List of simulations ROLL FORWARDS 
+1b) Beta03b code.  Beta03 parameters. (stable run) Kjetil has this script. 
+*2b) Beta03b code.  **beta06 defaults** 
+*3b) Beta03b code.  **beta06 defaults** **beta06 parameters**  (is it the code?)
+
+6b) Beta03b code.  **beta06 code?** 
+
+Notes: 
+Beta03b = code from the beta03 tag for all components. 
+'defaults' = namelist hanges to medlyn and fire
+
+- Confirm that the old (beta03) restart does not work in offline beta06. 
 
 ## Nov 18th 2025
 Biases in offine CRUJRA FATES
