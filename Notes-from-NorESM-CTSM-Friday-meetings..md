@@ -23,6 +23,20 @@ TIMELINE
    -  Potentially start new landtest02 spinup based on results from landtest01. 
 - 31st Oct. Will have CPLHIST. Start a spinup (landtest01) with best current version. Do full spin-up & historical run. With constant harvest and fire etc.  DONE
 
+
+## Nov 28th 2025
+- PRs
+   - beta07
+   - CTSM5.4 
+
+Issues
+   - CMORization pipeline https://github.com/NorESMhub/NorESM/discussions/741
+   - water balance error. 
+
+Calibration
+   - PPE discussion. 
+
+
 ## Nov 21st 2025
 
 - Timeline. 
