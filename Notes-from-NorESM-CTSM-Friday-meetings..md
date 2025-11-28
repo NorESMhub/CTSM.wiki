@@ -38,10 +38,10 @@ Calibration
    - Plans for assessment of sanity of land parameters. 
 
 Status of spinup runs. 
-28u 180y
+- 28u 180y
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/79
 
-28v 90y 
+- 28v 90y 
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/81
   
 
