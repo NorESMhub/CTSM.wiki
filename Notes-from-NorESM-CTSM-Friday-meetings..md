@@ -10,8 +10,8 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 ## Next meeting: 
 TIMELINE 
 
-- 28th Nov: Need initial 1850 state 2deg spun up with CPLHIST
-- **21th Nov:** Need to start LAST AD and post AD spin-up process of final version. 120y/d for 2deg. 
+- **28th Nov:** Need initial 1850 state 2deg spun up with CPLHIST
+- 21th Nov: Need to start LAST AD and post AD spin-up process of final version. 120y/d for 2deg. 
    - Notes to self on 21st. Make sure we have changed land use classses, rangeland settings and land use defaults n 1850
 - 14th Nov: Ideally have the CTSM5.4 code. Start test of current version with this codebase. 
       - CTSM5.4 conflicts in BVOCs main issue here. This needs integrating with NorESM/CTSM branch. Probably won't have this until the end of next week (21st). Need this for CMIP7 datasets.  
@@ -26,7 +26,7 @@ TIMELINE
 
 ## Nov 28th 2025
 - PRs
-   - beta07
+   - Beta07/ nchill & parameters. 
    - CTSM5.4 
 
 Issues
@@ -35,7 +35,15 @@ Issues
 
 Calibration
    - PPE discussion. 
+   - Plans for assessment of sanity of land parameters. 
 
+Status of spinup runs. 
+28u 180y
+https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/79
+
+28v 90y 
+https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/81
+  
 
 ## Nov 21st 2025
 
