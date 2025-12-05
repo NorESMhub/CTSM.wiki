@@ -9,8 +9,6 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 ## Next meeting: 
 TIMELINE 
-NEW TIELINE?
-Monday- spin-up (1&2 deg) to Ada? 
 
 - **28th Nov:** Need initial 1850 state 2deg spun up with CPLHIST
 - 21th Nov: Need to start LAST AD and post AD spin-up process of final version. 120y/d for 2deg. 
@@ -28,6 +26,9 @@ Monday- spin-up (1&2 deg) to Ada?
 ## Dec 5th 2025
 
 - Timeline 
+   - NEW TIMELINE?
+   - Monday- spin-up (1&2 deg) to Ada? 
+
 
 - PRs 
    - grazing flux
