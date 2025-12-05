@@ -9,6 +9,8 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 ## Next meeting: 
 TIMELINE 
+NEW TIELINE?
+Monday- spin-up (1&2 deg) to Ada? 
 
 - **28th Nov:** Need initial 1850 state 2deg spun up with CPLHIST
 - 21th Nov: Need to start LAST AD and post AD spin-up process of final version. 120y/d for 2deg. 
@@ -23,6 +25,21 @@ TIMELINE
    -  Potentially start new landtest02 spinup based on results from landtest01. 
 - 31st Oct. Will have CPLHIST. Start a spinup (landtest01) with best current version. Do full spin-up & historical run. With constant harvest and fire etc.  DONE
 
+## Dec 5th 2025
+
+- Timeline 
+
+- PRs 
+   - grazing flux
+   - [status of ](https://github.com/NorESMhub/fates/pull/43)
+   - Discussion about what to do 9and what needs to be done) while Matvey is away. 
+   - CTSM5.4
+
+- Issues
+
+- Calibration
+   - small boreal trees. 
+   - next PPE parameter space
 
 ## Nov 28th 2025
 - PRs
