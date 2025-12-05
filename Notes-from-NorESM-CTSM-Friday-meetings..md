@@ -27,20 +27,29 @@ TIMELINE
 
 - Timeline 
    - NEW TIMELINE?
-   - Monday- spin-up (1&2 deg) to Ada? 
-
+   - Monday- spin-up (1&2 deg) to Ada? Decide on tuning from PPE. 
+   - PI control to happen in January. Ideally emission driven. 
+   - Timeline of July 1st for having two scenarios. (whole process takes about 6 weeks at 2deg under ideal conditions. Ocean spinup takes another 2 months. )
+   - CMORization. Need to have all the CMIP needed variables in time for the PI spin-up. 
+    
+   - Thursday meeting (11th) will decide on workflow for CMORization. 
 
 - PRs 
-   - grazing flux
-   - [status of ](https://github.com/NorESMhub/fates/pull/43)
-   - Discussion about what to do 9and what needs to be done) while Matvey is away. 
+   - Grazing flux - put on ice for now
+   - [Status of PR 43 & 170](https://github.com/NorESMhub/fates/pull/43)
+      - hopefully we will have ctsm5.4. This might not be compatible with restarts from pr170. (ctsm5.3.083) 
+      - We will make offline spinup runs ASAP once Matvey has done PR170.   
+      - Need to run the check FCO2 flux on the new runs. 
+   - Discussion about what to do and what needs to be done) while Matvey is away. 
    - CTSM5.4
 
 - Issues
+   - Water balance error; only happens in full FATES. Mostly caused by the initial density being too high. 
+   - z_avg for snow. 
 
 - Calibration
-   - small boreal trees. 
-   - next PPE parameter space
+   - Small boreal trees. Need to look at NPP allocation to figure out where all the C is going. 
+   - Next PPE parameter space
 
 ## Nov 28th 2025
 - PRs
