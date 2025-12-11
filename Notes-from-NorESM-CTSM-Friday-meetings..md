@@ -31,6 +31,8 @@ TIMELINE
    - Small boreal trees
    - 1850 soil carbon 
 
+- Snow in antarctica spinup
+
 - CMORization
 
 - Timeline for simulations. 
