@@ -23,6 +23,17 @@ TIMELINE
    -  Potentially start new landtest02 spinup based on results from landtest01. 
 - 31st Oct. Will have CPLHIST. Start a spinup (landtest01) with best current version. Do full spin-up & historical run. With constant harvest and fire etc.  DONE
 
+## Dec 12th 2025
+- PRs
+   - CTSM5.4
+   
+- Calibration
+   - Small boreal trees
+   - 1850 soil carbon 
+
+- CMORization
+
+
 ## Dec 5th 2025
 
 - Timeline 
