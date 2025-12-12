@@ -24,18 +24,28 @@ TIMELINE
 - 31st Oct. Will have CPLHIST. Start a spinup (landtest01) with best current version. Do full spin-up & historical run. With constant harvest and fire etc.  DONE
 
 ## Dec 12th 2025
+
+- Snow in antarctica spinup
+   - 
+
 - PRs
-   - CTSM5.4
+   - CTSM5.4: Matvey nearly done with 5.4 tag :) 
+
+- Timeline for simulations. 
+   - 2deg offline land spinup running. Restart files sent to Tomas. Beta07+ (ctsm only) 
+
+- PPE diagnostics. 
+   - Kjetil will send Marit .json file. 
+   - 1 degree after 5.4 
    
 - Calibration
    - Small boreal trees
    - 1850 soil carbon 
 
-- Snow in antarctica spinup
+-Coupled PPE
 
 - CMORization
 
-- Timeline for simulations. 
 
 ## Dec 5th 2025
 
