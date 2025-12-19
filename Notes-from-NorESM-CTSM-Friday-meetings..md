@@ -23,6 +23,14 @@ TIMELINE
    -  Potentially start new landtest02 spinup based on results from landtest01. 
 - 31st Oct. Will have CPLHIST. Start a spinup (landtest01) with best current version. Do full spin-up & historical run. With constant harvest and fire etc.  DONE
 
+## Dec 19th 2025
+
+- NCAR situation
+
+- Plans and status of runs
+
+- Tuning issues and mini PPE output. 
+
 ## Dec 12th 2025
 
 - Snow in antarctica spinup
