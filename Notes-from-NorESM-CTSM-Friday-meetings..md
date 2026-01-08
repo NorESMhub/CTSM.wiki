@@ -7,8 +7,27 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
-## Next meeting: 
-TIMELINE 
+## Jan 8th 2026
+- PRs?
+   - Strategy to deal with ongoing CTSM tags which may or may not be important. Do we need a release/dev branch approach here?
+
+- Issues
+   - CMORization 
+   - Keith's dew stability issue (caused a crash in CESM) 
+
+- Biases
+Diagnostics and benchmaring from the CLM6 meeting, for reference.
+https://webext.cgd.ucar.edu/I20TR/ctsm5.4.004_bgc_f09_131_HIST_ILAMB/lnd/_build_LMWG131_CLM5GSWP/
+https://webext.cgd.ucar.edu/I20TR/ctsm5.4.004_bgc_f09_131_HIST/lnd/ctsm5.4.004_bgc_f09_131_HIST_1850_2023_vs_ctsm5.4.CMIP7_ciso_ctsm5.3.075_f09_124_HIST_1850_2023/website/html_img/mean_diag_LatLon.html
+
+Bias issues: 
+Soil Carbon too low: https://github.com/NorESMhub/CTSM/issues/183
+Veg Carbon too high: https://github.com/NorESMhub/CTSM/issues/182
+Too much LH in tropics: https://github.com/NorESMhub/CTSM/issues/180
+
+- Other
+   - NorESM tutorial 
+
 
 - **28th Nov:** Need initial 1850 state 2deg spun up with CPLHIST
 - 21th Nov: Need to start LAST AD and post AD spin-up process of final version. 120y/d for 2deg. 
