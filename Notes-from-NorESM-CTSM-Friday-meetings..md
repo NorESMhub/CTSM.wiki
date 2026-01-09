@@ -12,9 +12,12 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
    - Strategy to deal with ongoing CTSM tags which may or may not be important. Do we need a release/dev branch approach here?
 
 - Issues
-   - CMORization 
-   - Keith's dew stability issue (caused a crash in CESM) 
+   - CMORization. 
+https://docs.google.com/spreadsheets/d/1XUdCTl1zKsWi_yTvMZqsMtBnnUPIhIeTPVSLHgL0Hdo/edit?gid=1341553017#gid=1341553017
 
+   - Regridding. 
+   - Keith's dew stability issue (caused a crash in CESM) 
+   
 - Biases
 Diagnostics and benchmaring from the CLM6 meeting, for reference.
 https://webext.cgd.ucar.edu/I20TR/ctsm5.4.004_bgc_f09_131_HIST_ILAMB/lnd/_build_LMWG131_CLM5GSWP/
