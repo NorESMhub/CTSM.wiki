@@ -14,8 +14,13 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 - Issues
    - CMORization. 
 https://docs.google.com/spreadsheets/d/1XUdCTl1zKsWi_yTvMZqsMtBnnUPIhIeTPVSLHgL0Hdo/edit?gid=1341553017#gid=1341553017
-
    - Regridding. 
+
+What we want:  RAW OUTPUT -> REGRIDDED HISTORY FILES -> CMORized  Which of these do we delete?
+Can we keep the the land raw history files?  It is important to trace causality between variables for interpreting behaviour at individual land points. 
+F90 tool    :  RAW OUTPUT ->. CMORized regridded files. (** With no regridding...**) 
+Jims tools  :  RAW OUTPUT -> CMORized regridded files (in run time.) **This is complex. **
+  
    - Keith's dew stability issue (caused a crash in CESM) 
    
 - Biases
@@ -24,9 +29,9 @@ https://webext.cgd.ucar.edu/I20TR/ctsm5.4.004_bgc_f09_131_HIST_ILAMB/lnd/_build_
 https://webext.cgd.ucar.edu/I20TR/ctsm5.4.004_bgc_f09_131_HIST/lnd/ctsm5.4.004_bgc_f09_131_HIST_1850_2023_vs_ctsm5.4.CMIP7_ciso_ctsm5.3.075_f09_124_HIST_1850_2023/website/html_img/mean_diag_LatLon.html
 
 Bias issues: 
+Too much LH in tropics: https://github.com/NorESMhub/CTSM/issues/180
 Soil Carbon too low: https://github.com/NorESMhub/CTSM/issues/183
 Veg Carbon too high: https://github.com/NorESMhub/CTSM/issues/182
-Too much LH in tropics: https://github.com/NorESMhub/CTSM/issues/180
 
 - Other
    - NorESM tutorial 
