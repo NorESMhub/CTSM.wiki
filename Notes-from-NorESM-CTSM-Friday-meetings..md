@@ -19,6 +19,7 @@ https://docs.google.com/spreadsheets/d/1XUdCTl1zKsWi_yTvMZqsMtBnnUPIhIeTPVSLHgL0
 
 
 - Other
+   - Restructuring of meetings to accomodate more broad science focus? Maybe have 1.5h with SE at beginning? 
 
 ## Jan 8th 2026
 - PRs?
