@@ -7,6 +7,19 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+## Jan 15th 2026
+- PRs
+
+- Issues
+   - CMORization. 
+https://docs.google.com/spreadsheets/d/1XUdCTl1zKsWi_yTvMZqsMtBnnUPIhIeTPVSLHgL0Hdo/edit?gid=1341553017#gid=1341553017
+   - Regridding. 
+
+- Biases
+
+
+- Other
+
 ## Jan 8th 2026
 - PRs?
    - Strategy to deal with ongoing CTSM tags which may or may not be important. Do we need a release/dev branch approach here?
