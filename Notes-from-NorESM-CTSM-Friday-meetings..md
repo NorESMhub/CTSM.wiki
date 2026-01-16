@@ -33,13 +33,14 @@ Rosie to continue process and make an issue about the issues with the land outpu
    - New timeline for bias corrections:  
        - soilC - maybe extend this analysis or parameterization into the bottom left of this figure https://docs.google.com/presentation/d/1cyT6C82dEoXenx4AvJsvHto76KcoVcQWv0xjEyDlNkI/edit?slide=id.g3b193e1c7b5_0_21#slide=id.g3b193e1c7b5_0_21
 
-       - vegC - 
-       - latent heat . Kjetil will compare 
+       - vegC - Issues with the conversion of biomass data products. Jessie will make two biomass (total and AG) classes in the ilamb config. 
+       - latent heat . https://github.com/NorESMhub/CTSM/issues/180. Kjetil will reduce the dsl_init to 0.7 in the coupled run. 
 
 - Other
    - Restructuring of meetings to accommodate more broad science focus? 
    - Maybe have 1.5h with SE at beginning? 
    - Maybe have two meetings? 
+   - We decided to mull this over a bit more. 
 
    - Jan Ivar 
       - ERA5 input files have some interesting edge cases. 
