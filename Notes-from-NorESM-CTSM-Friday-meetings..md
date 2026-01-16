@@ -14,7 +14,9 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
    - Crash in Water Balance error at beginning of historical simulation. 
    - CMORization. 
 https://docs.google.com/spreadsheets/d/1XUdCTl1zKsWi_yTvMZqsMtBnnUPIhIeTPVSLHgL0Hdo/edit?gid=1341553017#gid=1341553017
-   - Regridding. 
+   - Regridding of output for CMORization
+   - Regridding land mask issues for obs comparisons in diagnostics package. 
+   
 
 - Biases
 
