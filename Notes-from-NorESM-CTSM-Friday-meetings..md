@@ -9,20 +9,46 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 ## Jan 15th 2026
 - PRs
+   - Jessie's height PR still tbd. https://github.com/NorESMhub/fates/pull/40
 
 - Issues
    - Crash in Water Balance error at beginning of historical simulation. 
+     Jessie's issue here. Also links to previous issues. https://github.com/NorESMhub/CTSM/issues/186
+
    - CMORization. 
 https://docs.google.com/spreadsheets/d/1XUdCTl1zKsWi_yTvMZqsMtBnnUPIhIeTPVSLHgL0Hdo/edit?gid=1341553017#gid=1341553017
-   - Regridding of output for CMORization
+Rosie to continue process and make an issue about the issues with the land outputs. 
+
+   - Regridding of output for CMORization 
+      - Marit & Mariana discussing this offline. 
+      - ...and they have made a new noresm_pyregridding package to do all of the things. woo.  
+      - Land output on the SE grid should be retained. 
+      - Raw output - SE timepoint.  ----CMORization-----> 1 var 1 file with timesteps. Where does the time concatenation happen? 
+
    - Regridding land mask issues for obs comparisons in diagnostics package. 
-   
+      - https://github.com/NorESMhub/xesmf_clm_fates_diagnostic/issues/52
+      - Jessie has tested a fix for this that multiplies the model output by the land frac and this looks promising. 
 
 - Biases
+   - New timeline for bias corrections:  
+       - soilC - maybe extend this analysis or parameterization into the bottom left of this figure https://docs.google.com/presentation/d/1cyT6C82dEoXenx4AvJsvHto76KcoVcQWv0xjEyDlNkI/edit?slide=id.g3b193e1c7b5_0_21#slide=id.g3b193e1c7b5_0_21
 
+       - vegC - 
+       - latent heat . Kjetil will compare 
 
 - Other
-   - Restructuring of meetings to accomodate more broad science focus? Maybe have 1.5h with SE at beginning? 
+   - Restructuring of meetings to accommodate more broad science focus? 
+   - Maybe have 1.5h with SE at beginning? 
+   - Maybe have two meetings? 
+
+   - Jan Ivar 
+      - ERA5 input files have some interesting edge cases. 
+      - Spatial domain contain Norway & river basins extending outward. 
+      - Comparing with CRUJRA data 
+      - Need to be converted into the right input formats
+      - Is there QAQC checking? 
+      - Account number - Check in with Ane on the possibility of having a CICERO account that has a web-facing folder. 
+
 
 ## Jan 8th 2026
 - PRs?
