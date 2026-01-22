@@ -16,6 +16,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 - Issues
    - Shift to new CPLHIST forcing. https://github.com/NorESMhub/NorESM/discussions/764. Need to test the impact of the new forcing. 
    - Water Balance error. 
+     - Adriana says they were hitting it before. Need to ping her on the issue after we put all the details.
 
 - Diagnostics. 
    - What should the default .json file be? 
@@ -29,6 +30,8 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
    - Biomass
    - Fire?
 
+- Fates paramfiles for NGEET/ESCOMP.
+  
 
 
 ## Jan 15th 2026
