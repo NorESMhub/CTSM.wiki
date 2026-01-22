@@ -8,18 +8,26 @@ Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
 ## Jan 22nd 2026
+
+- Coupled simulation status. Timelines. 
+
 - PRs
+
 - Issues
-   - Shift to new CPLHIST forcing. https://github.com/NorESMhub/NorESM/discussions/764
+   - Shift to new CPLHIST forcing. https://github.com/NorESMhub/NorESM/discussions/764. Need to test the impact of the new forcing. 
+   - Water Balance error. 
 
 - Diagnostics. 
+   - What should the default .json file be? 
 
 - Biases
    - LH
-   - Biomasss
+   - Biomass
+   - Fire?
 
 - Misc. 
-   - CMORization update. 
+   - CMORization update/dicsussion. 
+   - Jan Ivar's issue with the ERA5 forcing. 
 
 ## Jan 15th 2026
 - PRs
