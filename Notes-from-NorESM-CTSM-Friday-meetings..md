@@ -20,14 +20,16 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 - Diagnostics. 
    - What should the default .json file be? 
 
+- Misc. 
+   - CMORization update/dicsussion. 
+   - Jan Ivar's issue with the ERA5 forcing. 
+
 - Biases
    - LH
    - Biomass
    - Fire?
 
-- Misc. 
-   - CMORization update/dicsussion. 
-   - Jan Ivar's issue with the ERA5 forcing. 
+
 
 ## Jan 15th 2026
 - PRs
