@@ -9,28 +9,42 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 ## Jan 23rd 2026
 
-- Coupled simulation status. Timelines. 
 
+ - Jan Ivar's issue with the ERA5 forcing: 
+   - 0.1 degree grid for Norway for NorSINK project etc. 
+   - Testing - surface data and mesh file with the normal forcing data. 
+   - ERA5 land data converted into normal CLM forcing format. 
+   - Run currently crashes after about 4 mins with no relevant error messages. 
+   - Opens first forcing data file & crashes.
+   - Has Iris done this successfully? Maybe memory issue? 
+   - How to make workflow repeatable etc. 
+ 
 - PRs
+   - Matvey will pull from ESCOMP before the next coupled tag. This will include the .json parameter file. 
+   - We should make a parameter update PR for the current tweaked parameter state. 
 
 - Issues
-   - Shift to new CPLHIST forcing. https://github.com/NorESMhub/NorESM/discussions/764. Need to test the impact of the new forcing. 
+   - Shift to new CPLHIST forcing. https://github.com/NorESMhub/NorESM/discussions/764. (this is for 1deg).  Need to test the impact of the new forcing. AND make some new 2deg CPLHIST forcing. (Kjetil will do that).  Need to use NorESM/beta10 checkout as CTSM will not work. 
    - Water Balance error. 
      - Adriana says they were hitting it before. Need to ping her on the issue after we put all the details.
+     - Happens when QVEGT goes to 0 suddenly. Why is the drop so sudden? Why doesn't SMP respond to BTRAN? What happens with on land use change? 
+     - 
 
 - Diagnostics. 
    - What should the default .json file be? 
 
 - Misc. 
    - CMORization update/dicsussion. 
-   - Jan Ivar's issue with the ERA5 forcing. 
 
 - Biases
-   - LH
-   - Biomass
-   - Fire?
+   - LH - if the BET medlyn slope is shifted to 3.25 the bias is mostly NOCOMP and forcing related, and thus a little intractable. 
+   - Biomass - 
+   - Fire? -  generally too high outside of the C Africa. Maybe a mini-PPE. 
+
+- Coupled simulation status. Timelines. 
 
 - Fates paramfiles for NGEET/ESCOMP.
+   - This is not yet ready but likely will be in 2 weeks or so. 
   
 
 
