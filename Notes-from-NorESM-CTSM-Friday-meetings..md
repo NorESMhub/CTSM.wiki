@@ -29,6 +29,11 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
    - Still fire (made worse by happier C4 grass
    - Atlantic forest fluxes too high. 
 
+-  Diagnostics
+   - How to make a new region
+   - Axis limits for comparison plots
+   
+
 ## Jan 23rd 2026
 
 
