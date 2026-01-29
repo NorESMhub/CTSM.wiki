@@ -7,6 +7,28 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+## Jan 30th 2026
+
+- WINS
+   - Fix to water balance error
+   - Fix of LAI bias
+   - Happieer grasses
+   - Jan Ivar+ made lots of progress on ERA5. 
+
+-Run status and planning
+   
+- PRs
+   - Tuning/bugfix tag(s)
+   - CTSM status? 
+
+- Issues
+   - CMORization table (discussion point)
+   - ERA5 forcing? 
+
+- Biases
+   - Still fire (made worse by happier C4 grass
+   - Atlantic forest fluxes too high. 
+
 ## Jan 23rd 2026
 
 
