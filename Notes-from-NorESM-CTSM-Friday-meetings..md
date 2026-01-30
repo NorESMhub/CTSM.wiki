@@ -20,7 +20,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
    - What else? 
 
 -Run status and planning
-   - New spinup started (Kjetil) 
+   - New CPLHIST spinup started (Kjetil) 
    - New historical transient (Jessie)  
    - Coupled spinup running with updates as far as the BTRAN fix?  (Kjetil)
    - New coupled PPE run and ready to look at (Marit/Herman/Johannes)
