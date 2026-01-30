@@ -10,21 +10,18 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 ## Jan 30th 2026
 
 - WINS
-   - Fix to water balance error
-   - Fix of LAI bias
-   - Happieer grasses
+   - Fix to water balance error, LAI biases for ENTs and C4G. Boreal and Eastern US biomass looking OK 
    - Jan Ivar+ made lots of progress on ERA5.
+   - Parameter file sent to NCAR (thanks Jessie) and integrated into NorESM/FATES (thanks Matvey) 
  
-- NOT WINS? 
+- NOT WINS? (for the sake of balance)  
+ 
 
 -Run status and planning
+   - New spinup started (Kjetil) 
+   - New historical transient (Jessie)  
    
 - PRs
-   - Tuning/bugfix tag(s)
-   - Make PR with allometry bug fixes. DONE/merged 
-   - Make PR with mortality updates. DONE/merged
-   - Add changes to fix LAI biases in ENT and C4G. 
-
    - CTSM updates status? 
 
 - Issues
@@ -39,12 +36,13 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
    - Support for BDT increase of Vcmax to 45. 
    - FIRE - is this affected by the wrong land use forcing.  parking for now.. 
   
-
 -  Diagnostics
-   - How to make a new region
+   - How to make a new region. 
    - Axis limits for comparison plots
    - Jessie's Amazon biomass products?
    
+- Misc  
+   - What to look at when we look at the secret PPE? 
 
 ## Jan 23rd 2026
 
