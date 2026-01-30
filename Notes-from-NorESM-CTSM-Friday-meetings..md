@@ -15,7 +15,9 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
    - Parameter file sent to NCAR (thanks Jessie) and integrated into NorESM/FATES (thanks Matvey) 
  
 - NOT WINS? (for the sake of balance)  
- 
+   - Still have CO2 imbalance problem in NorESM. Not done much testing in emission-driven mode. 
+   - 1 deg model very cold, affecting boreal forest and presumably SoilC spinup 
+   - What else? 
 
 -Run status and planning
    - New spinup started (Kjetil) 
