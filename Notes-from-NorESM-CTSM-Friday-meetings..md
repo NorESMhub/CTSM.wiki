@@ -34,8 +34,12 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 - Issues
    - Carbon balance - (Kjetil). Maybe need to add the seed mass and leaching flux. 
    - CMORization table (discussion point). 
+Main table
+https://docs.google.com/spreadsheets/d/1XUdCTl1zKsWi_yTvMZqsMtBnnUPIhIeTPVSLHgL0Hdo/edit?gid=1341553017#gid=1341553017
+Land table
+https://docs.google.com/spreadsheets/d/1ykKMq1_sN8NlUhaApLvadfwKUiU7-ahElo4G6Qmr688/edit?gid=1341553017#gid=1341553017
    - CMORization process- maybe use the NCAR CMOR prep utility? Jan from MetNo has been looking at this. 
-   - ERA5 forcing - status and do we need to use CTSM5.4 surface datasets vs CTSM5.3? 
+   - ERA5 forcing - status and do we need to use CTSM5.4 surface datasets vs CTSM5.3?  Maybe do make the CTSM5.4 datasets to check if these are more compatible with the 5.4 PR code. 
 
 - Notes on biases
    - Chinese imaginary ENT forest is still too productive. Maybe reinstate the temperate boreal needleleaf PFT? And change the turnover parameters (and maybe allometry? (jessie) 
