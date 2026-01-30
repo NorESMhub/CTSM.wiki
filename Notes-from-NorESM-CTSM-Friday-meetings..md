@@ -13,25 +13,37 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
    - Fix to water balance error
    - Fix of LAI bias
    - Happieer grasses
-   - Jan Ivar+ made lots of progress on ERA5. 
+   - Jan Ivar+ made lots of progress on ERA5.
+ 
+- NOT WINS? 
 
 -Run status and planning
    
 - PRs
    - Tuning/bugfix tag(s)
-   - CTSM status? 
+   - Make PR with allometry bug fixes. DONE/merged 
+   - Make PR with mortality updates. DONE/merged
+   - Add changes to fix LAI biases in ENT and C4G. 
+
+   - CTSM updates status? 
 
 - Issues
    - CMORization table (discussion point)
    - ERA5 forcing? 
 
 - Biases
-   - Still fire (made worse by happier C4 grass
-   - Atlantic forest fluxes too high. 
+   - ENTs are in between MODIS and AVHRR. Need to check only summertime comparison. 
+   - Atlantic forest fluxes too high. - need to modify the land use file. 
+   - Maybe reinstate the temperate boreal needleleaf PFT? And change the turnover parameters (and maybe allometry?
+   - Amazon GPP is very exactly between the data products. Do not change!
+   - Support for BDT increase of Vcmax to 45. 
+   - FIRE - is this affected by the wrong land use forcing.  parking for now.. 
+  
 
 -  Diagnostics
    - How to make a new region
    - Axis limits for comparison plots
+   - Jessie's Amazon biomass products?
    
 
 ## Jan 23rd 2026
