@@ -18,35 +18,39 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
    - Still have CO2 imbalance problem in NorESM. Not done much testing in emission-driven mode. 
    - 1 deg model very cold, affecting boreal forest and presumably SoilC spinup 
    - My run crashed last night for y2000 land use spinup with a lot of  max rss=488808448.0 MB statements. https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/98
+   - China biomass still too high maybe perhaps. 
 
 -Run status and planning
    - New CPLHIST spinup started (Kjetil) 
-   - New historical transient (Jessie)  
-   - Coupled spinup running with updates as far as the BTRAN fix?  (Kjetil)
+   - New CRUJRA historical transient (Jessie)  
+   - Coupled spinup running with updates as far as the BTRAN fix?  (Kjetil). Possible increase in climate variability from the BTRAN modification for BETs.  
    - New coupled PPE run and ready to look at (Marit/Herman/Johannes)
    - **What else do we need to do? **
 
 - PRs
-   - CTSM updates status? 
+   - CTSM updates status - more to come but not today.  
+   - Excess ice fix & CDEPS tbd today. Before starting spinup. 
 
 - Issues
-   - CMORization table (discussion point)
-   - ERA5 forcing - status and do we need to use CTSN5.4 surface datasets? 
+   - Carbon balance - (Kjetil). Maybe need to add the seed mass and leaching flux. 
+   - CMORization table (discussion point). 
+   - CMORization process- maybe use the NCAR CMOR prep utility? Jan from MetNo has been looking at this. 
+   - ERA5 forcing - status and do we need to use CTSM5.4 surface datasets vs CTSM5.3? 
 
 - Notes on biases
    - Chinese imaginary ENT forest is still too productive. Maybe reinstate the temperate boreal needleleaf PFT? And change the turnover parameters (and maybe allometry? (jessie) 
    - FIRE - is not very skillful. Not sure if we have time/energy/sufficient data to fix it. 
   
 -  Diagnostics
-   - How to make a new region? 
-   - Axis limits for comparison plots
+   - How to make a new region? .nc file in the repo. Marit has a script to modify it. 
+   - Axis limits for comparison plots. - Rosie make an issue. 
    - Jessie's Amazon biomass products?
+   - Zosia making new CLOSS diagnostic. 
    
 - Misc  
    - What to look at when we look at the secret PPE? 
 
 ## Jan 23rd 2026
-
 
  - Jan Ivar's issue with the ERA5 forcing: 
    - 0.1 degree grid for Norway for NorSINK project etc. 
