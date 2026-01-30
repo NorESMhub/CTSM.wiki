@@ -17,7 +17,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 - NOT WINS? (for the sake of balance)  
    - Still have CO2 imbalance problem in NorESM. Not done much testing in emission-driven mode. 
    - 1 deg model very cold, affecting boreal forest and presumably SoilC spinup 
-   - What else? 
+   - My run crashed last night for y2000 land use spinup with a lot of  max rss=488808448.0 MB statements. 
 
 -Run status and planning
    - New CPLHIST spinup started (Kjetil) 
