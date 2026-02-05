@@ -20,27 +20,34 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
    - Adjusting the AGB1 size structure means we need a new spinup
    - Discovered that we are using the wrong surface dataset for the ne16 runs
 
-
 -Run status and planning
+   - Need to redo the spinups with better size structure for ENTs. 
+   - Did the other spinups/transient simulations run? Did we look at them yet? 
 
 - PRs
-   - CTSM updates status 
+   - CTSM updates status? 
    - Need to make a parameter file PR. 
 
 - Issues 
-   - Higher dimensional output
+   - Higher dimensional outputs for operational runs. 
    - CMORization update (Rosie) 
    - fsurdat 78pft question. 
    - Carbon balance update (Kjetil). 
 
 - Notes on biases
+   - LAI bias from size structure adjustments. 
    - China bias? 
    - Biases in 1deg and 2deg runs with different surface datasets? 
 
 -  Diagnostics
-   - BVOCs
-   - Fire emissions.  
-   - Canopy height? 
+   - BVOCs (Adele) 
+   - Fire emissions.  (Marit/Zosia) 
+   - Canopy height? (Jessie) 
+
+- Other (longer term simulation planning) 
+   - What to do with new Nordic domain simulation capabilities. 
+   - Land simulation planning spreadsheet here: https://docs.google.com/spreadsheets/d/1PvyyoDf3DGd-aNHNz9VfC0E7Y_baQm_WNJrQeFVkvhI/edit?gid=1475145584#gid=1475145584]
+ 
 
 
 ## Jan 30th 2026
