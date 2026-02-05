@@ -40,6 +40,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 -  Diagnostics
    - BVOCs
    - Fire emissions.  
+   - Canopy height? 
 
 
 ## Jan 30th 2026
