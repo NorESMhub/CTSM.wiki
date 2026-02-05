@@ -236,9 +236,6 @@ Veg Carbon too high: https://github.com/NorESMhub/CTSM/issues/182
 
 ## Dec 12th 2025
 
-- Snow in antarctica spinup
-   - 
-
 - PRs
    - CTSM5.4: Matvey nearly done with 5.4 tag :) 
 
@@ -554,7 +551,7 @@ Actions
    - Harvest bug
       - Kjetil testing with a lower age threshold for harvest. Didn't fix the issue, just pushed it back later in the simulation. Progress ongoing.   https://github.com/NGEET/fates/issues/1478 
    - Stomatal Conductance issue: https://github.com/NGEET/fates/issues/1487 Rosie to investigate log files and make a branch if problem is persistant. 
--Tuning and diagnostics
+- Tuning and diagnostics
    - LH bias in coupled simulations. 
    - Low VegC bias in offline.
    - CPLHIST diagnostics (compare CRUJRA and CPLHIST simulations)
