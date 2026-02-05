@@ -40,8 +40,8 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
    - Biases in 1deg and 2deg runs with different surface datasets? 
 
 -  Diagnostics
-   - BVOCs (Adele) 
-   - Fire emissions.  (Marit/Zosia) 
+   - BVOCs (Adele) https://github.com/NorESMhub/xesmf_clm_fates_diagnostic/issues/51
+   - Fire emissions.  (Marit/Zosia)  https://github.com/NorESMhub/xesmf_clm_fates_diagnostic/pull/61
    - Canopy height? (Jessie) 
 
 - Other (longer term simulation planning) 
