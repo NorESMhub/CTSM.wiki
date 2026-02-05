@@ -12,11 +12,14 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 - WINS
    - Jessie found that minor changes to AGB1 that Adrianna had investigated cause the size class structure of ENTs to be much improved (from the obviously wrong condition of having only 0-5cm trees. 
-   - More gifs :) 
+   - More gifs, and wins from previous gif making :) 
+<img src="https://github.com/user-attachments/assets/6a286ae0-c9a4-4acd-a52d-f06481cc400b" width="400" alt="A smaller image" />
+
    - Fire emissions diagnostics implemented (Marit) 
    - Jan Ivar/Matvey/Mariana did a load of troubleshooting on the Nordic ERA5 drivers :)
 
 - NOT WINS
+
    - Adjusting the AGB1 size structure means we need a new spinup
    - Discovered that we are using the wrong surface dataset for the ne16 runs
 
