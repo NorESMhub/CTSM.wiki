@@ -7,8 +7,42 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
-## Jan 30th 2026
+## Feb 5th 2026
 
+
+- WINS
+   - Jessie found that minor changes to AGB1 that Adrianna had investigated cause the size class structure of ENTs to be much improved (from the obviously wrong condition of having only 0-5cm trees. 
+   - More gifs :) 
+   - Fire emissions diagnostics implemented (Marit) 
+   - Jan Ivar/Matvey/Mariana did a load of troubleshooting on the Nordic ERA5 drivers :)
+
+- NOT WINS
+   - Adjusting the AGB1 size structure means we need a new spinup
+   - Discovered that we are using the wrong surface dataset for the ne16 runs
+
+
+-Run status and planning
+
+- PRs
+   - CTSM updates status 
+   - Need to make a parameter file PR. 
+
+- Issues 
+   - Higher dimensional output
+   - CMORization update (Rosie) 
+   - fsurdat 78pft question. 
+   - Carbon balance update (Kjetil). 
+
+- Notes on biases
+   - China bias? 
+   - Biases in 1deg and 2deg runs with different surface datasets? 
+
+-  Diagnostics
+   - BVOCs
+   - Fire emissions.  
+
+
+## Jan 30th 2026
 - WINS
    - Fix to water balance error, LAI biases for ENTs and C4G. Boreal and Eastern US biomass looking OK 
    - Jan Ivar+ made lots of progress on ERA5.
