@@ -22,6 +22,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
    - Adjusting the AGB1 size structure means we need a new spinup
    - Discovered that we are using the wrong surface dataset for the ne16 runs
+   - Issue with crops in PFT file. 
 
 -Run status and planning
    - Need to redo the spinups with better size structure for ENTs. 
