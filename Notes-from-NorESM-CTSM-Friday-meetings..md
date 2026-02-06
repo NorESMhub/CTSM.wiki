@@ -27,12 +27,14 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 -Run status and planning
    - Need to redo the spinups with better size structure for ENTs. 
    - Did the other spinups/transient simulations run? Did we look at them yet? 
+   - Try 4x5 to see if it is faster/cheaper.
 
 - PRs
-   - CTSM updates status? 
+   - CTSM updates status? Matvey in process of bringing this in. Need to update json file with NorESM parameters. 
    - Need to make a parameter file PR. 
 
 - Issues 
+   - Olivia? Supported in beta11. Is it more efficient for running single site simulations? Need to have some advice on how to run single sites most effectively. 
    - Higher dimensional outputs for operational runs. 
    - CMORization update (Rosie) 
    - fsurdat 78pft question. 
