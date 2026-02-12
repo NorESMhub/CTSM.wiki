@@ -19,6 +19,9 @@ NOT WINS
 - PRs
 
 - Issues
+   - Crops. Summary of status. 
+      - The fsurdat does make a different to the initial conditions. [see here](https://ns9560k.web.sigma2.no/datalake/diagnostics/noresm/rosief/i2000.ne16pg3_tn14.fatesnocomp.noresm3_0_beta10.CRUJRA.06f_16hp_noLUC_16fsdat.2026-02-10/compare/i2000.ne16pg3_tn14.fatesnocomp.noresm3_0_beta10.CRUJRA.06f_16hp_noLUC_78fsdat.2026-02-10/ANN/i2000.ne16pg3_tn14.fatesnocomp.noresm3_0_beta10.CRUJRA.06f_16hp_noLUC_16fsdat.2026-02-10_compare_i2000.ne16pg3_tn14.fatesnocomp.noresm3_0_beta10.CRUJRA.06f_16hp_noLUC_78fsdat.2026-02-10_ANN_ELAI_0001-0003.png)
+      - Running with 
 
 - Biases
 
