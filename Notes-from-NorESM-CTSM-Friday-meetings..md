@@ -7,6 +7,25 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+## Feb 12th 2026
+
+WINS 
+- Size structure and biomass all looking better
+- Historical transient run looking OK
+
+NOT WINS
+- Ongoing confusion wrt land use. 
+
+- PRs
+
+- Issues
+
+- Biases
+
+- Run Status and Plans .
+
+
+
 ## Feb 5th 2026
 
 
