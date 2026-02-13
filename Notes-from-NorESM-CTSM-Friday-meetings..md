@@ -30,7 +30,6 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 https://docs.google.com/presentation/d/1VjqXmpNuhvzaI4RMapheKctD8wzVPlusgQyXqQka67s/edit?slide=id.g3c7b38d67c1_0_62#slide=id.g3c7b38d67c1_0_62
 
 - Biases
-   - Biomass and size structure improved
    - Still high GPP over the arctic. Is this causing v high global totals? 
 
 - ERA5: Jan Ivar working through some issues with nans in thedrivers.... 
