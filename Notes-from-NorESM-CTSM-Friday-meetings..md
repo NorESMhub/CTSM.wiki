@@ -9,30 +9,33 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 ## Feb 12th 2026
 
-WINS 
-- Size structure and biomass all looking better
-- Historical transient run looking OK
+- WINS 
+   - Size structure and biomass all looking better
+   - Historical transient run looking OK
 
-NOT WINS
-- Ongoing confusion wrt land use. 
+- NOT WINS
+   - Ongoing confusion wrt land use. 
+
+- Run Status and Plans 
+   - What is on the critical path to final version? 
+      - Merge in Jessie's ENT parameter changes. 
+      - Sort out crops
+      - 
 
 - PRs
+   - hHydraulic Failure: ttps://github.com/NGEET/fates/pull/1533
 
 - Issues
    - Crops. Summary of status here:
 https://docs.google.com/presentation/d/1VjqXmpNuhvzaI4RMapheKctD8wzVPlusgQyXqQka67s/edit?slide=id.g3c7b38d67c1_0_62#slide=id.g3c7b38d67c1_0_62
-   - ERA5: Jan Ivar working through some issues with nans in thedrivers.... 
-     
 
 - Biases
    - Biomass and size structure improved
    - Still high GPP over the arctic. Is this causing v high global totals? 
 
-- Run Status and Plans 
-   - On critical path to final version: 
-      - Merge in Jessie's ENT parameter changes. 
-      - Sort out crops
-      - 
+- ERA5: Jan Ivar working through some issues with nans in thedrivers.... 
+     
+
 
 
 
