@@ -15,15 +15,17 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 - NOT WINS
    - Ongoing confusion wrt land use. 
+   - Restart file in PPE member. 
 
 - Run Status and Plans 
-   - What is on the critical path to final version? 
+   - **What is on the critical path to final version? **
       - Merge in Jessie's ENT parameter changes. 
       - Sort out crops
-      - 
+      - ...
 
 - PRs
-   - hHydraulic Failure: ttps://github.com/NGEET/fates/pull/1533
+   - Hydraulic Failure: ttps://github.com/NGEET/fates/pull/1533
+   - ENT allometry updates: https://github.com/NorESMhub/fates/pull/52
 
 - Issues
    - Crops. Summary of status here:
@@ -34,9 +36,6 @@ https://docs.google.com/presentation/d/1VjqXmpNuhvzaI4RMapheKctD8wzVPlusgQyXqQka
 
 - ERA5: Jan Ivar working through some issues with nans in thedrivers.... 
      
-
-
-
 
 ## Feb 5th 2026
 
