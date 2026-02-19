@@ -26,6 +26,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 - Misc
    - Need to fill in driver resolution for the WIEMIP table: https://docs.google.com/spreadsheets/d/1HC5dopfePWRsw7y63REKAMvKff9eoMH8G1uqxheuGP0/edit?gid=0#gid=0 
+   - Hours request for Ane. 
 
 ## Feb 13th 2026
 
