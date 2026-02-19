@@ -17,6 +17,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 - PRs
    - HF mortality
+   - land use variables: https://github.com/NGEET/fates/pull/1535
 
 - Issues
    - 18 month emissions jump. 
@@ -33,6 +34,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
    - Need to fill in driver resolution for the WIEMIP table: https://docs.google.com/spreadsheets/d/1HC5dopfePWRsw7y63REKAMvKff9eoMH8G1uqxheuGP0/edit?gid=0#gid=0 
    - Hours request for Ane. 
    - Issues on output variables for CMIP data request. 
+   - Still working on the usermods PR. 
 
 ## Feb 13th 2026
 
