@@ -7,7 +7,27 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
-## Feb 12th 2026
+## Feb 20th 2026
+
+- WINS
+   - BVOC plots working 
+
+- NOT WINS
+   - Restart Issue
+
+- PRs
+   - HF mortality
+
+- Issues
+   - 18 month emissions jump. 
+
+- Biases
+   - GPP 
+
+- Misc
+   - Need to fill in driver resolution for the WIEMIP table: https://docs.google.com/spreadsheets/d/1HC5dopfePWRsw7y63REKAMvKff9eoMH8G1uqxheuGP0/edit?gid=0#gid=0 
+
+## Feb 13th 2026
 
 - WINS 
    - Size structure and biomass all looking better
