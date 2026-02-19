@@ -23,10 +23,16 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 - Biases
    - GPP 
+   - Feedback for Øyvind on beta01
+
+- Run Status and Plans 
+   - PI control before April 1. 
+
 
 - Misc
    - Need to fill in driver resolution for the WIEMIP table: https://docs.google.com/spreadsheets/d/1HC5dopfePWRsw7y63REKAMvKff9eoMH8G1uqxheuGP0/edit?gid=0#gid=0 
    - Hours request for Ane. 
+   - Issues on output variables for CMIP data request. 
 
 ## Feb 13th 2026
 
