@@ -11,19 +11,25 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 - WINS
    - BVOC plots working 
+   - Jan Ivar successfully ran Nordic ERA5 region.
+   - Jessie had an excellent CLM hut trip. 
+   - Mariana has permenent residency AND is going to Copenhagen :)
 
 - NOT WINS
    - Restart Issue
+   - 
 
 - PRs
-   - HF mortality
-   - land use variables: https://github.com/NGEET/fates/pull/1535
+   - HF mortality - being reviewed on NGEET side. https://github.com/NGEET/fates/pull/1533
+   - Land use variables: https://github.com/NGEET/fates/pull/1535
 
 - Issues
-   - 18 month emissions jump. 
+   - 18 month emissions jump - is this a land issue? Apparently not... 
+   - Restart issue. 
 
 - Biases
-   - GPP 
+   - GPP : https://ns9560k.web.sigma2.no/datalake/diagnostics/noresm/rosief/i2000.ne16pg3_tn14.fatesnocomp.noresm3_0_beta11.CRUJRA.14hlmpft_LUCy2k_2000FSx16pft_14fpft.2026-02-19/OBS_comparison/ANN/
+
    - Feedback for Øyvind on beta01
 
 - Run Status and Plans 
