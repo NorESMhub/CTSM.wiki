@@ -7,6 +7,22 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+
+## Feb 27th 2026
+
+WINS
+
+NOTWINS
+
+PRs
+   - Updated Usermods. 
+
+Issues
+
+Biases
+
+Misc
+
 ## Feb 20th 2026
 
 - WINS
