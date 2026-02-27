@@ -24,6 +24,7 @@ PRs
    - HF update. https://github.com/NorESMhub/fates/pull/50 merged on NGEET side. 
    - Land use output super PR (https://github.com/NGEET/fates/pull/1536)
    - Land use clearing logic https://github.com/NGEET/fates/pull/1489
+   - Parameter updates. This on! https://github.com/NorESMhub/fates/pull/52
 
 Issues
 - Crop parameterization?
