@@ -11,17 +11,26 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 ## Feb 27th 2026
 
 WINS
+- Restart bug vanquished!
+- Heroic sorting out of NBP outputs in time for LMWG seminar :)
+- FATES simulations apparently contradict the received wisdom of the GCB/TRENDY ensemble.
 
 NOTWINS
+- FATES simulations apparently contradict the received wisdom of the GCB/TRENDY ensemble.
 
 PRs
-   - Updated Usermods. 
+   - Updated usermods
+   - NEED TO ADD MORE PRS HERE
 
 Issues
+- Crop parameterization?
+-Linnea soil carbon idea
 
 Biases
+- Carbon budget!
 
 Misc
+ - CMIP data request. 
 
 ## Feb 20th 2026
 
