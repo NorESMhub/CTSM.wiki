@@ -27,13 +27,16 @@ PRs
 
 Issues
 - Crop parameterization?
--Linnea soil carbon idea
+- Linnea soil carbon idea
+- Carbon budget closure. Kjetil to double check. 
 
 Biases
 - Carbon budget!
 
 Misc
- - CMIP data request. 
+ - CMIP data request. https://github.com/NorESMhub/CTSM/issues/188
+    - CMORizing data will be done with Jim's tool. 
+    - Marianna will sned us a link to the yaml file that will be in charge of the land conversion. 
 
 ## Feb 20th 2026
 
