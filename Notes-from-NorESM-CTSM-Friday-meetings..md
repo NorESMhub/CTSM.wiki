@@ -20,6 +20,8 @@ NOTWINS
 
 PRs
    - Updated usermods
+   - Bug fix https://github.com/NorESMhub/fates/pull/54
+   - HF update. https://github.com/NorESMhub/fates/pull/50
    - NEED TO ADD MORE PRS HERE
 
 Issues
