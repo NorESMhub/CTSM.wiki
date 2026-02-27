@@ -21,8 +21,9 @@ NOTWINS
 PRs
    - Updated usermods
    - Bug fix https://github.com/NorESMhub/fates/pull/54
-   - HF update. https://github.com/NorESMhub/fates/pull/50
-   - NEED TO ADD MORE PRS HERE
+   - HF update. https://github.com/NorESMhub/fates/pull/50 merged on NGEET side. 
+   - Land use output super PR (https://github.com/NGEET/fates/pull/1536)
+   - Land use clearing logic https://github.com/NGEET/fates/pull/1489
 
 Issues
 - Crop parameterization?
