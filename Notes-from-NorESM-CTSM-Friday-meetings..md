@@ -7,11 +7,24 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
-## March 6th 2026
+## March 9th 2026
 
+- Recap of simulations and timeline. 
+   - Landuse PPE
+
+- PRs
+   - Timeline for the usermods PR? https://github.com/NorESMhub/CTSM/pull/198
+   - 
+
+- Issues
+   - Adrianna's crop LU tile issue and low crop GPP: https://github.com/NorESMhub/CTSM/issues/202 
+   - Historical land use emissions discussion: https://github.com/NorESMhub/CTSM/issues/201
+
+- Diagnostics 
+   - Forest Age data product/deliverable. https://github.com/NorESMhub/xesmf_clm_fates_diagnostic/issues/75
 
 Misc
-- Need to think about a way for single site simulations to be set up and a forum for discussing them. 
+- Need to think about a way for single site simulations to be set up and a forum for discussing them (Jeanne, Betty, Anna etc.)   
 
 ## Feb 27th 2026
 
@@ -627,9 +640,6 @@ Actions
    - Harvest bug: Kjetil found the place that the bug is happening, resulting from inconsistant logic between forest age and young forest fraction. Jessie has  Issue is here https://github.com/NGEET/fates/issues/1478
    - 2deg land use files might be OK. 
 
-- Tuning & diagnostics
-   - 
-
 - Spin-up strategy. 
    - People happy with this version. Will make CPLHIST next week. 
    - Nov for offline spinups AND
@@ -651,6 +661,7 @@ Actions
    - HPC meeting today. WRF input datasets. 
 
 ## Oct 17th 2025
+
 -PRs
    - Matvey testing Jessie's initial density PR. 
    - need to make an issue about the lack of hydraulic failure in permafrost. 
@@ -658,6 +669,7 @@ Actions
    - Harvest bug
       - Kjetil testing with a lower age threshold for harvest. Didn't fix the issue, just pushed it back later in the simulation. Progress ongoing.   https://github.com/NGEET/fates/issues/1478 
    - Stomatal Conductance issue: https://github.com/NGEET/fates/issues/1487 Rosie to investigate log files and make a branch if problem is persistant. 
+
 - Tuning and diagnostics
    - LH bias in coupled simulations. 
    - Low VegC bias in offline.
@@ -666,11 +678,6 @@ Actions
   - Example of output here: https://ns9560k.web.sigma2.no/datalake/diagnostics/noresm/kjetisaa/NorESM_Key_Simulations/n1850.ne16pg3_tn14.hybrid_fates-nocomp.noresm3_0_beta03a.2025-10-10/Point_Plots/
 -AOB 
    - Carbon mass conservation (email from Gang Tang). 
-
- 
-
-
-
 
 ## Oct 10th 2025
 - New PR:
@@ -878,12 +885,11 @@ Rosie:
 
 * Which parameter set to use for b01 (and workflow to get his in)
 Should we use 14 og 16 pfts? (Kjetil have produced 16pft param file, but currently it crashes when running it with ihist case). So probably we will run without the crops, but we still want an updated parameter file. Kjetil is working out which one from here (https://github.com/NorESMhub/noresm3_dev_simulations/discussions/168#discussioncomment-13584843), and we will try to make a final tag today.
+
+
+- Next meeting? 
+   - Add Charlie's parameter changes.  https://github.com/ckoven/fates/commit/6ab5305d1ebb10335564669cce1bf5a1d64ca1fb
  
-
-
-## Next meeting? 
--Add Charlie's parameter changes.  https://github.com/ckoven/fates/commit/6ab5305d1ebb10335564669cce1bf5a1d64ca1fb
-
 ## June 13th 2025
 - status NBP flux PR 
   - ctsm: https://github.com/NorESMhub/CTSM/pull/140
@@ -1069,13 +1075,11 @@ https://github.com/NorESMhub/NorESM/pull/654/files
 - Brainstorming benchmarking (and triaging of other capabilities) in diagnostics. 
 - Plan for when to work on fire emissions code
 
-
-## Agenda for hackathon 
-- Dignostics issues (see below) 
-- Discuss this: https://github.com/ESCOMP/CTSM/discussions/2977#discussioncomment-12357559
-- And this: https://github.com/ESCOMP/CTSM/discussions/2206#discussioncomment-12355094
-- And this: https://github.com/NorESMhub/noresm3_dev_simulations/discussions/88
-
+- Agenda for hackathon 
+   - Dignostics issues (see below) 
+   - Discuss this: https://github.com/ESCOMP/CTSM/discussions/2977#discussioncomment-12357559
+   - And this: https://github.com/ESCOMP/CTSM/discussions/2206#discussioncomment-12355094
+   - And this: https://github.com/NorESMhub/noresm3_dev_simulations/discussions/88
 
 ## Feb 27th 2025
 - Say hi to Helene :) 
