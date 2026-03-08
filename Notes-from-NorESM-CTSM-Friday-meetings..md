@@ -463,7 +463,7 @@ New runs to test:
 
 Cascade of tests to locate the cause of the change in global temperature: 
 
-### List of simulations ROLL BACK
+- List of simulations ROLL BACK
 
 *  1a) Beta06 code.  Beta06 parameters. (Øyvind's run) 
 *  2a) Beta06 code.  **-dmax changes**  (Ada's run) 
@@ -471,8 +471,8 @@ Cascade of tests to locate the cause of the change in global temperature:
 *  4a) Beta06 code.  **200yinitC** 
 *  5a) Beta06 code.  **beta03 defaults** 
 *  **6a)** Beta06 code.  Beta03 parameters. & defaults. (is it someone else fault)
-
-### List of simulations ROLL FORWARDS 
+- 
+ List of simulations ROLL FORWARDS 
 
 * 1b) Beta03b code.  Beta03 parameters. (stable run) Kjetil has this script. 
 * **2b)** Beta03b code.  ****beta06 defaults** 
