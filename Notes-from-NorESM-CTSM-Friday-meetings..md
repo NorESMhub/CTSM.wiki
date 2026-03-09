@@ -10,23 +10,27 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 ## March 9th 2026
 
 - Recap of simulations and timeline. 
+   - Need to have new spinup going by the end of this week? 
    - Landuse PPE
+   - Running on Olivia. Has a hanging issue. Kjetil doing diagnostics to check that Olivia and Betzy produce comparable results. https://ns9560k.web.sigma2.no/datalake/diagnostics/noresm/kjetisaa/LandSimulations/i1850.ne16pg3_tn14.ctsm5.4.002_noresm_v3.CPLHIST_postADspinup.Olivia.2026-03-06/
 
 - PRs
-   - Timeline for the usermods PR? https://github.com/NorESMhub/CTSM/pull/198
-   - Landuse output PR nearly done on NGEET https://github.com/NGEET/fates/pull/1536
+   - Timeline for the usermods PR? https://github.com/NorESMhub/CTSM/pull/198 - we think we can add things once the PI control is going but still would be good to get this out of the way. 
+   - Land-use output PR nearly done on NGEET https://github.com/NGEET/fates/pull/1536
    - Clearing logic still stuck. https://github.com/NGEET/fates/pull/1489
-
 
 - Issues
    - Adrianna's crop LU tile issue and low crop GPP: https://github.com/NorESMhub/CTSM/issues/202 
    - Historical land use emissions discussion: https://github.com/NorESMhub/CTSM/issues/201
+   - CMIP7/CMOR prep (Mariana) Going to use Jim's tool. Which depends on this yaml file
 
 - Diagnostics 
    - Forest Age data product/deliverable. https://github.com/NorESMhub/xesmf_clm_fates_diagnostic/issues/75
 
-Misc
-- Need to think about a way for single site simulations to be set up and a forum for discussing them (Jeanne, Betty, Anna etc.)   
+- Misc
+   - Need to think about a way for single site simulations to be set up and a forum for discussing them (Jeanne, Betty, Anna etc.) Betty has a setup for this that runs on th preproc queue that will only run 10 simulations at once, but maybe this is OK for Jeanne's SP simulations
+
+
 
 ## Feb 27th 2026
 
