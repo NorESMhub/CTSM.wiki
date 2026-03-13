@@ -8,16 +8,37 @@ Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
 ## March 13th 2026
+
+WINS :)
+   - Restart bug fixed!
+   - 80 years run in Nordic grid. 
+
+NOT WINS :( 
+   - Branch/hybrid confusion. 
+
 - PRs
+   - Grazing logic : will try and bring in early next week. https://github.com/NGEET/fates/pull/1489
+   - 95th percentile PR is now on NGEET/main. https://github.com/NorESMhub/fates/pull/40
+   - UserMods PR : needs some work - relevant to CMORization process. 
+   - Parameter updates 
 
 - Issues
-
+   - CMORization - now have the yml converter that digests the excel spreadsheet and feeds into the CMIP prep tool.
+   - Need to add some different size class bins. 
 
 - Biases
    - Low crops: https://docs.google.com/presentation/d/1zZnrO8dxBr5j0gssyvZzpAy18S-pAiddXyIve6XaXk8/edit?slide=id.g3cf59f661d4_0_104#slide=id.g3cf59f661d4_0_104
    - Biomass biases : https://github.com/NorESMhub/CTSM/issues/205
 
 - Misc 
+   - Linus Bockenhoff visit on Monday. Rosie to make an invite. 
+   - INES II paper planning. Overview of NorESM incl. C cycle (Ada), FATES-NorESM (Rosie)
+   - NEED TO START LAND SPINUP ASAP. 
+   - Ryan speedup project
+   - Fire emissions 
+   - Gregoire's progress on fire diagnostics. 
+   - Age class diagnostics - add extra age class outputs and then put those into the DBEN simulations.  
+   - BVOC emissions - should we shift to LPJ-GUESS method which is more physiologically based, 
 
 ## March 9th 2026
 
