@@ -7,6 +7,18 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+## March 13th 2026
+- PRs
+
+- Issues
+
+
+- Biases
+   - Low crops: https://docs.google.com/presentation/d/1zZnrO8dxBr5j0gssyvZzpAy18S-pAiddXyIve6XaXk8/edit?slide=id.g3cf59f661d4_0_104#slide=id.g3cf59f661d4_0_104
+   - Biomass biases : https://github.com/NorESMhub/CTSM/issues/205
+
+- Misc 
+
 ## March 9th 2026
 
 - Recap of simulations and timeline. 
