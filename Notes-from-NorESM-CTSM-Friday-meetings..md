@@ -7,6 +7,25 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+
+## Next meeting
+WINS: grazing no longer killing everything. 
+
+NOT WINS: 
+
+- Spinup state. 
+
+- PRs
+https://github.com/NorESMhub/fates/pull/55
+
+
+- issues
+Ada's concerns about land temperature eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdocs.google.com%2Fpresentation%2Fd%2F1VZMdOsiyliAXMTfLD5zXrKefWx0wKtMxsjeWpiDU3ks%2Fedit%3Fsh%3Da93JnLWn8ejnne5L%26ca%3D1%26usp%3Dcomment_email_document%26ts%3D69bbbb23%26usp_dm%3Dfalse&data=05%7C02%7Crosie.fisher%40cicero.oslo.no%7C8d178ec8512141034cb008de8595f348%7C87ea3ab60d34424ea0c4cda82a2494bc%7C0%7C0%7C639095076262886014%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=5pZLAGZUPrT%2FRVPh6m49j2fa5RbF7Jr6KLSTp8bGsCI%3D&reserved=0
+
+
+
+
+
 ## March 13th 2026
 
 WINS :)
