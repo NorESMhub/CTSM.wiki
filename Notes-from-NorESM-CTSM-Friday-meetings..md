@@ -13,6 +13,7 @@ WINS:
 - Grazing no longer killing everything. 
 - Discovered the rangeland bug before it's too late. 
 - NorSink meeting & Nordic FATES simulations successful 
+- Sassan Saatchi has sent new biomass maps of the Amazon. 
 
 NOT WINS: 
 - Discovered the rangeland bug - need to redo simulations.. 
@@ -22,12 +23,14 @@ NOT WINS:
    - [parameters](https://github.com/NorESMhub/fates/pull/52)
    - [grazing logic](https://github.com/NorESMhub/fates/pull/55)
    - [landuse pft map bug](https://github.com/NorESMhub/fates/pull/56)
-   - CTSM-upstream updates?
+   - CTSM-upstream updates? Is there a way that we can avoid getting the json parameter file updates? It seems risky to change the parameter file setup at this point...   (primarily because it will break everyone's workflow and this is not a good time to break everyone's workflow). 
+   - Land use clearing logic - do we need this to come in ahead of the json file update?  It is quite a big change (code, parameter, namelist) but doesn't change answers in the spin-up. https://github.com/NGEET/fates/pull/1489
 
 - Issues
    - Ada's concerns about land temperature?
    - Status of PPE
    - CMIP7 data request/CMOR process 
+   - Jerry's issue. Do we need to have an emissions-driven script to check. 
 
 - Biases: current i2000 case in [here](https://ns9560k.web.sigma2.no/datalake/diagnostics/noresm/rosief/grazing_ppe_49/OBS_comparison/ANN/). 
 
