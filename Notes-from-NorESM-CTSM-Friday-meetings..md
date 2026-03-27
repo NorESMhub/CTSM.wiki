@@ -9,24 +9,27 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 
 ## 27 March 2026
+
 WINS: 
 - Grazing no longer killing everything. 
 - Discovered the rangeland bug before it's too late. 
-- NorSink meeting & Nordic FATES simulations successful 
+- NorSink meeting & Nordic FATES simulations successful. Ryan onboard with FATES-norway effort. 
 - Sassan Saatchi has sent new biomass maps of the Amazon. 
+- Gregoire/Zosia developing new fire metrics. 
+- Erik has Hilda+ and LUH2- need to have a meeting about how to convert between them and run FATES. 
 
 NOT WINS: 
 - Discovered the rangeland bug - need to redo simulations.. 
 - Restart error in emission-driven mode.
 
-- PRs
+- PRs:
    - [parameters](https://github.com/NorESMhub/fates/pull/52)
    - [grazing logic](https://github.com/NorESMhub/fates/pull/55)
    - [landuse pft map bug](https://github.com/NorESMhub/fates/pull/56)
    - CTSM-upstream updates? Is there a way that we can avoid getting the json parameter file updates? It seems risky to change the parameter file setup at this point...   (primarily because it will break everyone's workflow and this is not a good time to break everyone's workflow). 
    - Land use clearing logic - do we need this to come in ahead of the json file update?  It is quite a big change (code, parameter, namelist) but doesn't change answers in the spin-up. https://github.com/NGEET/fates/pull/1489
 
-- Issues
+- Issues:
    - Ada's concerns about land temperature?
    - Status of PPE
    - CMIP7 data request/CMOR process 
