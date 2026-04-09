@@ -8,6 +8,32 @@ Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
 
+## 9 April 2026
+WINS
+We have managed to not fiddle with the parameter file for a whole week. 
+Jessie has simulations running on Olivia and appear to go faster. 
+Land temperature etc. improved in coupled simulations. 
+
+NOT WINS
+Restart bug still prohibiting emission-driven runs.
+Coupled model calibration is now very much up in the air.
+
+- PRs:
+   - Grazing logic parentheses. 
+   - Change to json parameters? 
+
+- Issues:
+   - CMIP7 data request/CMOR process 
+   - FATES restart bug 
+   - Spinup status for beta13. 
+   - Impact of climate changes on land? 
+
+- Biases: current i2000 case in [here](https://ns9560k.web.sigma2.no/datalake/diagnostics/noresm/rosief/grazing_ppe_49/OBS_comparison/ANN/). 
+Fire is still probably thw worst thing, but no plans to calibrate this pending the outcome of the landuse PPE. 
+
+- Simulation plans...
+
+
 ## 27 March 2026
 
 WINS: 
