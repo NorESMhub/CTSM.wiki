@@ -10,28 +10,38 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 ## 9 April 2026
 WINS
-We have managed to not fiddle with the parameter file for a whole week. 
-Jessie has simulations running on Olivia and appear to go faster. 
-Land temperature etc. improved in coupled simulations. 
+- We have managed to not fiddle with the parameter file for a whole week. 
+- Jessie has simulations running on Olivia and appear to go faster. 
 
 NOT WINS
-Restart bug still prohibiting emission-driven runs.
-Coupled model calibration is now very much up in the air.
+-  bug still prohibiting emission-driven runs.
 
 - PRs:
    - Grazing logic parentheses. 
    - Change to json parameters? 
 
 - Issues:
-   - CMIP7 data request/CMOR process 
-   - FATES restart bug 
-   - Spinup status for beta13. 
-   - Impact of climate changes on land? 
+   - Emission driven crash: https://github.com/NorESMhub/CTSM/issues/207
+      - Jerry's emission driven run crashes 70y into the simulation. 
+          - crashes on ERROR in TwoStreamMLPEMod.F90 at line 392"
+      - Matvey cannot reproduce the bug outside of Jerry's case. 
+      - Jessie's run crashed with ERROR in TwoStreamMLPEMod.F90 at line 1587. And then ran when it was resubmitted. 
+      - We need to make a proper pre-industrial and historical emission driven simulation case. _%bprp 
+      - Alok's issue with yearly boundary restarts. Mariana will discuss with this. She needs Kjetil's restart file to help debug this. 
+
+   - CMIP7 data request/CMOR process. Meet on Tuesday afternoon to discuss. 
+   - Spinup status for beta13 (Kjetil). 
+   - TRENDY compset - Jessie cherry picked commits to handle radiation streams and it crashes in CDEPS when trying to accept separate diffuse and direct radiation. Mariana will make changes on NorESMhub CDEPS and eventually push these to ESCOMP so we can all use the same TRENDY compset in the end. 
+   - Config_component needs changes in CTSM.   
 
 - Biases: current i2000 case in [here](https://ns9560k.web.sigma2.no/datalake/diagnostics/noresm/rosief/grazing_ppe_49/OBS_comparison/ANN/). 
 Fire is still probably thw worst thing, but no plans to calibrate this pending the outcome of the landuse PPE. 
 
-- Simulation plans...
+- Simulation plans.
+   - PPE spinup running but needs to switch back to betzy when olivia goes down. Takes about 100y/d when all is good. Matvey thinks that changing the PE layout will speed things up. These will come in by default in a later tag. 
+   - Kjetil's simulation was running on betzy before it shut down (400y into post-AD) but we have a restart file that we can see from 10 years pAD.
+   - We can use this restart file for both Mariana's tests and for the emission driven run. 
+
 
 
 ## 27 March 2026
