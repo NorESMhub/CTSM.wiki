@@ -27,6 +27,7 @@ NOT WINS
       - Matvey cannot reproduce the bug outside of Jerry's case. 
       - Jessie's run crashed with ERROR in TwoStreamMLPEMod.F90 at line 1587. And then ran when it was resubmitted. 
       - We need to make a proper pre-industrial and historical emission driven simulation case. _%bprp 
+      - 
       - Alok's issue with yearly boundary restarts. Mariana will discuss with this. She needs Kjetil's restart file to help debug this. 
 
    - CMIP7 data request/CMOR process. Meet on Tuesday afternoon to discuss. 
