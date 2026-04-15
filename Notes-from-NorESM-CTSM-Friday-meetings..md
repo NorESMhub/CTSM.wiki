@@ -7,6 +7,29 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+## 15 April 2026
+
+WINS
+   - Discovered drydep and drydep restart bugs. 
+
+NOT WINS
+   - Ongoing complexity with spinup/restart compatibility. 
+
+Process for freezing development 
+- Which FATES api will be brought into which NorESM tag? 
+- What are we waiting on?
+- Will those things be backwards compatible? 
+
+- PRs
+
+- Issues & tuning. 
+  - Southern ocean differences. 
+  - Diagnostics against CTSM. 
+  - Make CTSM parameter file with Linnea updates?
+
+- Diagnostics
+   - Need to make albedo work out of the box. 
+   - Updates to CMIP7 dta request process. 
 
 ## 9 April 2026
 WINS
