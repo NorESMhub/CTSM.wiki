@@ -45,19 +45,21 @@ NOT WINS
    - Plot out other soil carbon diagnostics. 
 
 TO DO 
-Rosie:  fire emissions diagnostics. (message gregoire on status) 
+Rosie:  fire emissions diagnostics. (message Gregoire on status) 
         review PRs etc.  
         compare FCO2 with CESM 
         make a mortality gif. 
 Kjetil: plot the historical simulation when it is done on Monday. 
         soil carbon diagnostics. 
         
-Marit:   
+Marit:   Go to CMIP7 workflow meeting!
+         Do CMIP7 workflow 
 Jessie:  make plots of mortality for FATES. 
          go to AI4PEX meeting! 
 Rosie : Jessie: CMIP variable requests. 
          
 Mariana: bugs! Ocean history output. 
+         Do CMIP7 workflow w/ Marit. 
 Matvey: work on beta14 & 15!
 
 
