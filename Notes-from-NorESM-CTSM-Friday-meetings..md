@@ -13,7 +13,9 @@ WINS
    - Discovered drydep and drydep restart bugs. 
 
 NOT WINS
+   - Exostance of drydep bug. 
    - Ongoing complexity with spinup/restart compatibility. 
+   - Issues getting historical simiulation to run 
 
 Process for freezing development 
 - Which FATES api will be brought into which NorESM tag? 
