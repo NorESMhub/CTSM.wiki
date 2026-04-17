@@ -7,31 +7,50 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
-## 15 April 2026
+## 17th April 2026
 
 WINS
-   - Discovered drydep and drydep restart bugs. 
+   - Discovered drydep and drydep-restart-timing bugs. 
 
 NOT WINS
-   - Exostance of drydep bug. 
+   - Existence of drydep bug. 
    - Ongoing complexity with spinup/restart compatibility. 
-   - Issues getting historical simiulation to run 
+   - Issues getting historical simulation to run 
 
-Process for freezing development 
-- Which FATES api will be brought into which NorESM tag? 
-- What are we waiting on?
-- Will those things be backwards compatible? 
+- Issues
+   - Random crashes in https://github.com/NorESMhub/noresm3_dev_simulations/issues/395 need to run w/ DEBUG
 
-- PRs
+- Plan for freezing development
+   - **alpha14**: https://github.com/NorESMhub/NorESM/issues/786
+   - **alpha15**: https://github.com/NorESMhub/NorESM/issues/795
+
+- Ongoing simulations:
+   - postAD spinup for CPLHIST from 'ncsrevise' branch. 700 year in: https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/103
+   - Historical transient CPLHIST 'ncsrevise' branch. Ongoing. : https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/104
+   - Kjetil: Testing drydep bug fix in coupled config:    https://github.com/NorESMhub/noresm3_dev_simulations/issues/395 
+
+- Planned simulations:
+   - Waiting on beta15 to start 'proper' CPLHIST spin-up. UNLESS the one we have works OK with beta15. 
+   - Possibly run new soil Carbon parameters. 
+   - WIEMIP: f09 grid surface datasets made by NCAR
+   - AI4PEX: not working in historical. Going to use old historical simulations. 
+   - NCS-REVISE PPE:  
 
 - Issues & tuning. 
-  - Southern ocean differences. 
-  - Diagnostics against CTSM. 
   - Make CTSM parameter file with Linnea updates?
 
 - Diagnostics
    - Need to make albedo work out of the box. 
-   - Updates to CMIP7 dta request process. 
+   - Plot out other soil carbon diagnostics. 
+
+TO DO 
+Rosie:
+Kjetil:
+Marit:
+Jessie:
+Mariana:
+
+
 
 ## 9 April 2026
 WINS
