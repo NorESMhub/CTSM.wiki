@@ -33,22 +33,32 @@ NOT WINS
    - Waiting on beta15 to start 'proper' CPLHIST spin-up. UNLESS the one we have works OK with beta15. 
    - Possibly run new soil Carbon parameters. 
    - WIEMIP: f09 grid surface datasets made by NCAR
-   - AI4PEX: not working in historical. Going to use old historical simulations. 
-   - NCS-REVISE PPE:  
+   - AI4PEX: not working in historical. Going to use old historical simulations. plan to wait for beta15.  
+   - NCS-REVISE PPE: plan to wait for beta15.  
 
 - Issues & tuning. 
   - Make CTSM parameter file with Linnea updates?
 
 - Diagnostics
    - Need to make albedo work out of the box. 
+   - fire emissions. 
    - Plot out other soil carbon diagnostics. 
 
 TO DO 
-Rosie:
-Kjetil:
-Marit:
-Jessie:
-Mariana:
+Rosie:  fire emissions diagnostics. (message gregoire on status) 
+        review PRs etc.  
+        compare FCO2 with CESM 
+        make a mortality gif. 
+Kjetil: plot the historical simulation when it is done on Monday. 
+        soil carbon diagnostics. 
+        
+Marit:   
+Jessie:  make plots of mortality for FATES. 
+         go to AI4PEX meeting! 
+Rosie : Jessie: CMIP variable requests. 
+         
+Mariana: bugs! Ocean history output. 
+Matvey: work on beta14 & 15!
 
 
 
