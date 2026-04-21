@@ -7,6 +7,23 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+## 24th April 2026
+
+WINS
+
+NOT WINS
+
+- land_tuning mode for CMIP7 compsets. 
+
+- To Do
+Rosie
+Kjetil
+Jessie
+Matvey
+Marit
+Mariana
+
+
 ## 17th April 2026
 
 WINS
@@ -45,10 +62,10 @@ NOT WINS
    - Plot out other soil carbon diagnostics. 
 
 TO DO 
-Rosie:  fire emissions diagnostics. (message Gregoire on status) 
+Rosie:  fire emissions diagnostics. (message Gregoire on status) x
         review PRs etc.  
         compare FCO2 with CESM 
-        make a mortality gif. 
+        make a mortality gif. x
 Kjetil: plot the historical simulation when it is done on Monday. 
         soil carbon diagnostics. 
         
