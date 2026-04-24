@@ -24,8 +24,8 @@ https://docs.google.com/presentation/d/1P0trCuWD24GRVHbVtgzrLwFCkchT9gkOCAngyQ-3
    - FATES initialization PRs from Matvey (which we need to have soon) and Ryan (which we maybe don't). 
 
 - To discuss:
-   - Need to create land_tuning mode for controlling CMIP7 compsets. 
-   - Historical simulation crashes.
+   - Need to create land_tuning mode for controlling CMIP7 compsets. x 
+   - Historical simulation crashes. x 
    - Stray missing variables in f_incl statements. 
 
 - Diagnostics
@@ -37,9 +37,16 @@ https://docs.google.com/presentation/d/1P0trCuWD24GRVHbVtgzrLwFCkchT9gkOCAngyQ-3
    - Kjetil: Start ne16 spinup/historical with Beta14 CPLHIST
    - Jessie: Review https://github.com/NGEET/fates/pull/1550 . 
         Start ne16 spinup/historical with Beta14 CRUJRA 
-   - Matvey: Beta15!
+   - Matvey: Beta15
+- Matvey will make two compsets for i1850 and . Based on input from the scripts Kjetil and Jessie will look at prior to beginning the spinup. 
+- Resolve issue with tiny patches. We are unsure 
    - Marit:
    - Mariana
+
+COMPSETS;
+- alias -sets up the long name from the short name. In config_compsets.xml
+- 
+- 
 
 
 ## 17th April 2026
