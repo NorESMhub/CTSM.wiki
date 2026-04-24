@@ -9,28 +9,37 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 ## 24th April 2026
 
-WINS
-- Beta14 probably done :)
-- Drydep bug apparently not a massive disaster
-- CESM FATES-CN coupling almost merged :) 
+- WINS
+   - Beta14 probably done :)
+   - Drydep bug apparently not a massive disaster
+   - CTSM FATES-CN coupling almost merged :) 
 
-NOT WINS
-- Albedo bias in grasslands wrt CESM3 and obs. 
-- Testing issues
-- Issues getting historical simulation to run 
+- NOT WINS
+   - Albedo bias in grasslands wrt CESM3 and obs. 
 https://docs.google.com/presentation/d/1P0trCuWD24GRVHbVtgzrLwFCkchT9gkOCAngyQ-34dY/edit?slide=id.g3979cd7d399_3_0#slide=id.g3979cd7d399_3_0
+   - Testing issues
+   - Issues getting historical simulation to run 
 
-To discuss 
-- Need to create land_tuning mode for controlling CMIP7 compsets. 
-- Stray missing variables in f_incl statements. 
+- PR's 
+   - FATES initialization PRs from Matvey (which we need to have soon) and Ryan (which we maybe don't). 
 
-- To Do
-Rosie: 
-Kjetil
-Jessie
-Matvey
-Marit
-Mariana
+- To discuss:
+   - Need to create land_tuning mode for controlling CMIP7 compsets. 
+   - Historical simulation crashes.
+   - Stray missing variables in f_incl statements. 
+
+- Diagnostics
+    - Gregoire's workflow issue 
+    - Rosie write access to ilambroot dir 
+
+- To do:
+   - Rosie:  Age class diagnostics. ECHOSAT. 
+   - Kjetil: Start ne16 spinup/historical with Beta14 CPLHIST
+   - Jessie: Review https://github.com/NGEET/fates/pull/1550 . 
+        Start ne16 spinup/historical with Beta14 CRUJRA 
+   - Matvey: Beta15!
+   - Marit:
+   - Mariana
 
 
 ## 17th April 2026
