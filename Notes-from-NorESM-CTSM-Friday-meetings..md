@@ -10,11 +10,13 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 ## 24th April 2026
 
 WINS
+- Beta14 probably done :)
 - Drydep bug apparently not a massive disaster
 - CESM FATES-CN coupling almost merged :) 
 
 NOT WINS
 - Albedo bias in grasslands wrt CESM3 and obs. 
+- Testing issues
 - Issues getting historical simulation to run 
 https://docs.google.com/presentation/d/1P0trCuWD24GRVHbVtgzrLwFCkchT9gkOCAngyQ-34dY/edit?slide=id.g3979cd7d399_3_0#slide=id.g3979cd7d399_3_0
 
