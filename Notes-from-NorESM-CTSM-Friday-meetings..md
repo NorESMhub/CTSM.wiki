@@ -30,7 +30,7 @@ https://docs.google.com/presentation/d/1P0trCuWD24GRVHbVtgzrLwFCkchT9gkOCAngyQ-3
 
 - Diagnostics
     - Gregoire's workflow issue 
-    - Rosie write access to ilambroot dir 
+    - Rosie write access to ilambroot dir x
 
 - To do:
    - Rosie:  Age class diagnostics. ECHOSAT. 
@@ -39,7 +39,7 @@ https://docs.google.com/presentation/d/1P0trCuWD24GRVHbVtgzrLwFCkchT9gkOCAngyQ-3
         Start ne16 spinup/historical with Beta14 CRUJRA 
    - Matvey: Beta15
 - Matvey will make two compsets for i1850 and . Based on input from the scripts Kjetil and Jessie will look at prior to beginning the spinup. 
-- Resolve issue with tiny patches. We are unsure 
+- Resolve issue with tiny patches. We are unsure how to do this. Maybe ask Charlie & Ryan. 
    - Marit:
    - Mariana
 
