@@ -7,6 +7,19 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+## 8th May 2026
+- WINS
+   - Beta16...
+   - Historical carbon cycle looks a lot better. 
+
+- NOT WINS 
+   - Historical run crash. 
+
+Issues 
+   - CMORization for non-CMIP runs (WIEMIP). 
+   - Access to derecho to get at WIEMIP drivers?
+
+
 ## 24th April 2026
 
 - WINS
