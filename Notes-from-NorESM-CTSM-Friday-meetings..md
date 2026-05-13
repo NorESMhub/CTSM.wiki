@@ -28,6 +28,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 Issues 
    - CMORization for non-CMIP runs (WIEMIP). 
    - Access to derecho to get at WIEMIP drivers?
+   - Change logging mortality frequency? 
 
 
 ## 24th April 2026
