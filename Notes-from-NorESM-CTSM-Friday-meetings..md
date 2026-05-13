@@ -16,7 +16,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 - CMORization for non-CMIP runs (WIEMIP)
 - Water balance bug
 - Emission driven runs and spinup with and without SoilC.  Spinup is running but Betzy is being slow. 
-
+- should we make an issue around the size of the fates restart files on the NGEET repo? 
 
 ## 8th May 2026
 - WINS
