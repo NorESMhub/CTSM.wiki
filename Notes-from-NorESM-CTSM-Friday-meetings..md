@@ -9,13 +9,21 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 
 ## 13th May 2026
 - WINS 
+   - R&J now have access to derecho and drivers for WIEMIP :)
 
 - NOT WINS 
-   - 
+   - Betzy is down...
 
-- CMORization for non-CMIP runs (WIEMIP)
-- Water balance bug
-- Emission driven runs and spinup with and without SoilC.  Spinup is running but Betzy is being slow. 
+- Spin-Up
+   - Has done 200y.  VegC is stable/slightly declining after 75y. 
+   - Should we artificially bump up the Anterctic snow hole?  Using a previous spin-up? 
+
+- PRs/code update status. 
+
+- CMORization - CMIP, WIEMIP... 
+- Water balance bug strategy. 
+- Assess Soil C parameter changes. 
+- Emission driven runs. 
 - should we make an issue around the size of the fates restart files on the NGEET repo? 
 
 ## 8th May 2026
