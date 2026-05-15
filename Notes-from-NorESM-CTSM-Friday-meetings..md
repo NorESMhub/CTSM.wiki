@@ -7,6 +7,10 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+
+## 20th May 2026
+- Look at CMOR/output namelists. 
+
 ## 13th May 2026
 - WINS 
    - R&J now have access to derecho and drivers for WIEMIP :)
@@ -19,7 +23,7 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
    - Should we artificially bump up the Anterctic snow hole?  Using a previous spin-up? 
 
 - PRs/code update status. 
-   - Compsets: Matvey handling compsets and defaults.
+   - Matvey working lots on compsets and defaults. https://github.com/NorESMhub/CTSM/pull/198
    - PR to ESCOMP to fix FATES tests that modify parameter file. 
    - CISM: cannot test properly. CH4 balance does't work. 
 
