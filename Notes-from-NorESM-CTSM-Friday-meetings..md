@@ -23,10 +23,10 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
    - PR to ESCOMP to fix FATES tests that modify parameter file. 
    - CISM: cannot test properly. CH4 balance does't work. 
 
-- Water balance bug strategy. 
-- CMORization - CMIP, WIEMIP. 
-- Assess Soil C parameter changes. 
-- Emission driven run script - can we make it ourselves?  Abby's emission driven tutorial? Make a script, share among ourselves incl. Mariana, maybe Dirk, and then share and then send to Jerry. 
+- Assess Soil C parameter changes. https://github.com/NorESMhub/CTSM/issues/183
+- Water balance bug strategy. https://github.com/NorESMhub/CTSM/issues/218
+- CMORization - CMIP, WIEMIP. Need to have CMIP7 usermods for the output. Marit testing the output lists. Matvey will add these to the compsets when ready. 
+- Emissions-driven run script - can we make it ourselves?  Abby's emission driven tutorial? Make a script, share among ourselves incl. Mariana, maybe Dirk, and then share and then send to Jerry. Matvey making a [PR](https://github.com/NorESMhub/CTSM/pull/198) with the right compset. 
 - Should we make an issue around the size of the fates restart files on the NGEET repo? we need to pay for storage. Compression scripts don't work on FATES files? 
 
 ## 8th May 2026
