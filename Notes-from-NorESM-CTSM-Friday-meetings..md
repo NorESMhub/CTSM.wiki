@@ -19,12 +19,15 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
    - Should we artificially bump up the Anterctic snow hole?  Using a previous spin-up? 
 
 - PRs/code update status. 
+   - Compsets: Matvey handling compsets and defaults.
+   - PR to ESCOMP to fix FATES tests that modify parameter file. 
+   - CISM: cannot test properly. CH4 balance does't work. 
 
-- CMORization - CMIP, WIEMIP... 
 - Water balance bug strategy. 
+- CMORization - CMIP, WIEMIP. 
 - Assess Soil C parameter changes. 
-- Emission driven runs. 
-- should we make an issue around the size of the fates restart files on the NGEET repo? 
+- Emission driven run script - can we make it ourselves?  Abby's emission driven tutorial? Make a script, share among ourselves incl. Mariana, maybe Dirk, and then share and then send to Jerry. 
+- Should we make an issue around the size of the fates restart files on the NGEET repo? we need to pay for storage. Compression scripts don't work on FATES files? 
 
 ## 8th May 2026
 - WINS
