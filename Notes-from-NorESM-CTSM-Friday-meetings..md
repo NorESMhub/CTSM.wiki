@@ -13,8 +13,14 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
    - We now have the WIEMIP data and it is working :)
    - Started transatlantic FATES calls (any follow up?) 
 
+Spin-ups running. 
+   - ne16 spinup running with beta16 (CPLHIST) 
+   - f19  spinup running with CRUJRA (NCS-REVISE)
+   - f09  spinup running with CRUJRA for WIEMIP (no landuse, some special forcing) 
+
 - NOT WINS
    - Still water balance error
+   - Rosie has lost (all) her hearing devices...
    - 
 
 - PRs
