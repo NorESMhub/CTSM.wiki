@@ -8,8 +8,23 @@ Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
 
-## 20th May 2026
-- Look at CMOR/output namelists. 
+## 22th May 2026
+- WINS
+   - We now have the WIEMIP data and it is working :)
+   - Started transatlantic FATES calls (any follow up?) 
+
+- NOT WINS
+   - Still water balance error
+   - 
+
+- PRs
+
+- Issues
+   - Look at CMOR/output namelists. 
+   - Water Balance error
+   - Action emissions-driven script 
+
+
 
 ## 13th May 2026
 - WINS 
@@ -45,6 +60,7 @@ Issues
    - CMORization for non-CMIP runs (WIEMIP). 
    - Access to derecho to get at WIEMIP drivers?
 
+- To do:
 
 ## 24th April 2026
 
