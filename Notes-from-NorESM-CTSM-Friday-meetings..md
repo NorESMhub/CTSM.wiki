@@ -8,6 +8,31 @@ Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
 
+## 29th May 2026
+- WINS
+   - Jessie Submitted NCS-REVISE LU PPE
+
+- NOT WINS
+   - Too many edge-case bugs! 
+
+- Issues
+   - Patch fusion: https://github.com/NorESMhub/CTSM/issues/223
+   - Water balance: https://github.com/NorESMhub/CTSM/issues/218 and https://github.com/NorESMhub/fates/pull/61
+   - Divide by 0 canopy_area: https://github.com/NorESMhub/CTSM/issues/222 and https://github.com/rosiealice/fates/tree/canopybugfix
+   - Mat's issue
+
+- Simulations running: 
+   - ne16 spinup running with beta16 (CPLHIST)
+   - NCS-REVISE PPE
+   - WIEMIP historical (crashed?) 
+
+- Outputs:
+   - Look at CMOR/output namelists. 
+   - PFT output for CLM variables. 
+
+- Compsets update?
+- Emission driven test script? 
+  
 ## 22th May 2026
 - WINS
    - We now have the WIEMIP data and it is working :)
