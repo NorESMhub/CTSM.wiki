@@ -11,15 +11,17 @@ https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-wo
 ## 29th May 2026
 - WINS
    - Jessie Submitted NCS-REVISE LU PPE
+   - Matvey made compsets work on Olivia
 
 - NOT WINS
    - Too many edge-case bugs! 
+   - Some of the landuse flux variables in FATES don't pass ERS tests. 
 
 - Issues
-   - Patch fusion: https://github.com/NorESMhub/CTSM/issues/223
    - Water balance: https://github.com/NorESMhub/CTSM/issues/218 and https://github.com/NorESMhub/fates/pull/61
    - Divide by 0 canopy_area: https://github.com/NorESMhub/CTSM/issues/222 and https://github.com/rosiealice/fates/tree/canopybugfix
-   - Mat's issue
+   - Patch fusion: https://github.com/NorESMhub/CTSM/issues/223
+   - Mats' issue, which Kjetil also has. 
 
 - Simulations running: 
    - ne16 spinup running with beta16 (CPLHIST)
