@@ -7,6 +7,16 @@ https://github.com/orgs/NorESMhub/projects/9
 Link to suggested workflow document
 https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/wiki/Suggested-workflow-for-running-LAND%E2%80%90ONLY-noresm2_5_alphaX-simulations-on-Betzy
 
+## 5th June 2026
+- WINS 
+   - 2/3 last weeks bugs gone away
+
+- NOT WINS
+
+- Simulation status: 
+   - ne16 CPLHIST spinup 
+   - NCS-REVISE PPE
+   - WIEMIP historical 
 
 ## 29th May 2026
 - WINS
