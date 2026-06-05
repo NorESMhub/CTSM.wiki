@@ -7,8 +7,10 @@ https://github.com/orgs/NorESMhub/projects/9
 ## 5th June 2026
 - WINS 
    - 2/3 last weeks bugs gone away
+   - PPE running
 
 - NOT WINS
+   - 2 of the PPE members crashed with a (10^-5) water balance error. 
 
 - Simulation status: 
    - ne16 CPLHIST spinup 
@@ -16,9 +18,12 @@ https://github.com/orgs/NorESMhub/projects/9
    - WIEMIP historical 
 
 - Issues 
-   - Divide by 0 crash  https://github.com/NorESMhub/CTSM/issues/222
-   - Assess impact of grazing of storage pool: https://github.com/NorESMhub/fates/pull/62
-   - 
+   - **Divide by 0 crash**:  https://github.com/NorESMhub/CTSM/issues/222   Matvey will make a PR on this.  
+   - **New water balance issue**. May or may not be the same problem. Jessie looking at the cohort properties. 
+   - **Assess impact of grazing of storage pool:** https://github.com/NorESMhub/fates/pull/62 . 
+   - **Patch fusion**: https://github.com/NorESMhub/CTSM/issues/223 - marit has made a PR to the land use tool that removes some littler patches. Currenty 10^-18 is threshold. Current files have 10^-25.
+   -** SMP drought phenology issue.** 
+   - **LH_LU type history **variables don't work. 
 
 
 ## 29th May 2026
@@ -31,10 +36,14 @@ https://github.com/orgs/NorESMhub/projects/9
    - Some of the landuse flux variables in FATES don't pass ERS tests. 
 
 - Issues
-   - Water balance: https://github.com/NorESMhub/CTSM/issues/218 and https://github.com/NorESMhub/fates/pull/61
-   - Divide by 0 canopy_area: https://github.com/NorESMhub/CTSM/issues/222 and https://github.com/rosiealice/fates/tree/canopybugfix
-   - Patch fusion: https://github.com/NorESMhub/CTSM/issues/223
-   - Mats' issue, which Kjetil also has. 
+   - Water balance: https://github.com/NorESMhub/CTSM/issues/218 and https://github.com/NorESMhub/fates/pull/61 
+   - Divide by 0 canopy_area: https://github.com/NorESMhub/CTSM/issues/222 and https://github.com/rosiealice/fates/tree/canopybugfix.
+   - Patch fusion: https://github.com/NorESMhub/CTSM/issues/223 
+   - Data request. 
+ 
+- Biases
+   - Albedo
+   - Amazon in coupled run. 
 
 - Simulations running: 
    - ne16 spinup running with beta16 (CPLHIST)
