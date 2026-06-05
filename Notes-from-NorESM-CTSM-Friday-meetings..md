@@ -21,10 +21,30 @@ https://github.com/orgs/NorESMhub/projects/9
    - **Divide by 0 crash**:  https://github.com/NorESMhub/CTSM/issues/222   Matvey will make a PR on this.  
    - **New water balance issue**. May or may not be the same problem. Jessie looking at the cohort properties. 
    - **Assess impact of grazing of storage pool:** https://github.com/NorESMhub/fates/pull/62 . 
-   - **Patch fusion**: https://github.com/NorESMhub/CTSM/issues/223 - marit has made a PR to the land use tool that removes some littler patches. Currenty 10^-18 is threshold. Current files have 10^-25.
-   -** SMP drought phenology issue.** 
-   - **LH_LU type history **variables don't work. 
+   - **Patch fusion**: https://github.com/NorESMhub/CTSM/issues/223 - marit has made a PR to the land use tool that removes some littler patches. Currently 10^-18 is threshold. Current files have 10^-25. 
+      - 1. Test the existing 10^-25 file in historical period - LU PPE is already doing this :) 
+      - 2. Make a file that gets rid of patches that are smaller than a bigger number, like 10^-5 and se what happens. 
+   -** SMP drought phenology issue.**  This is fixed but... Needs answers testing. 
+   - **LH_LU type history **variables don't work and we won't fix this as it's too annoying. 
 
+- PRs
+   - Compsets PR.https://github.com/NorESMhub/CTSM/pull/224
+        - Need to check that this creates the right lnd_in setup:
+        - Check out the compsets PR 
+        - Make a case and compare it to one where everything is set correctly. 
+        - Kjetil to send the latest setup as a case directory. 
+  - Make a PR to CDEPS to set the right CO2 file?  
+ 
+- Biases
+   - Albedo
+   - Amazon in coupled run. 
+
+- To Do
+   - Marit: Make landuse file with large threshold
+   - Matvey: Make /0 PR, SMP bug, 
+   - Jessie: Run grazing check. CDEPS PR. Water balance issues check. 
+   - Kjetil: Make 'definitive' run for Metvey to check setup. Move LU files. 
+   - Rosie: Continue /0 investigation to look at additional termination statement. Investigate water balance issues. 0 cohort patches.  Look at albedo diagnostics. Look at why Amazon LAI is too low now. 
 
 ## 29th May 2026
 - WINS
@@ -40,10 +60,7 @@ https://github.com/orgs/NorESMhub/projects/9
    - Divide by 0 canopy_area: https://github.com/NorESMhub/CTSM/issues/222 and https://github.com/rosiealice/fates/tree/canopybugfix.
    - Patch fusion: https://github.com/NorESMhub/CTSM/issues/223 
    - Data request. 
- 
-- Biases
-   - Albedo
-   - Amazon in coupled run. 
+
 
 - Simulations running: 
    - ne16 spinup running with beta16 (CPLHIST)
