@@ -22,14 +22,15 @@ https://github.com/orgs/NorESMhub/projects/9
    - NCS-REVISE PPE: all but one crashed. 
 
 - Issues
-   - Water balance error
-   - 2015 error
-   - fragile restart errors
-   - carbon balance error. 
+   - Water balance error: https://github.com/NorESMhub/CTSM/issues/229
+   - 2015 error: 
+   - fragile restart errors : https://github.com/NorESMhub/CTSM/issues/231
+   - carbon balance error. : https://github.com/NorESMhub/CTSM/issues/232
+   - ne30 restart crash https://github.com/NorESMhub/CTSM/issues/236
 
 - Biases. 
    - cold land
-   - amazon LAI
+   - amazon LAI: https://github.com/NorESMhub/CTSM/issues/230
    - fire. 
 
 ## 5th June 2026
