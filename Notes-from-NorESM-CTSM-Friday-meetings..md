@@ -12,6 +12,7 @@ https://github.com/orgs/NorESMhub/projects/9
    - Kjetil found a way to warm up the land. 
    - Workflow for making landuse files now online. 
    - Emission-driven simulations running out of the box, gone for 60 years :)
+   - ne30 restart crash https://github.com/NorESMhub/CTSM/issues/236 resolved. 
 
 - NOT WINS
    - Lots of crashes
@@ -26,7 +27,7 @@ https://github.com/orgs/NorESMhub/projects/9
    - 2015 error: 
    - fragile restart errors : https://github.com/NorESMhub/CTSM/issues/231
    - carbon balance error. : https://github.com/NorESMhub/CTSM/issues/232
-   - ne30 restart crash https://github.com/NorESMhub/CTSM/issues/236
+
 
 - Biases. 
    - cold land
