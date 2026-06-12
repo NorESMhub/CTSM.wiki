@@ -10,6 +10,7 @@ https://github.com/orgs/NorESMhub/projects/9
    - WIEMIP C4MIP-type runs (constant LUC) completed
    - Found a way to tune the fire down
    - Kjetil found a way to warm up the land. 
+   - Workflow for making landuse files now online. 
 
 - NOT WINS
    - Lots of crashes
