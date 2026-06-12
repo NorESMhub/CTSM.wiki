@@ -15,7 +15,7 @@ https://github.com/orgs/NorESMhub/projects/9
 
 - NOT WINS
    - Lots of crashes
-   - S Amazon unhealth 
+   - S. Amazon unhealthy 
 
 - Simulation status: 
    - ne16 CPLHIST spinup. To be restarted? 
