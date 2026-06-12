@@ -24,7 +24,7 @@ https://github.com/orgs/NorESMhub/projects/9
 
 - Issues
    - Water balance error: https://github.com/NorESMhub/CTSM/issues/229
-   - 2015 error: 
+   - 2015 error: Jessie testing with new landuse files at f19. https://github.com/NorESMhub/CTSM/issues/231
    - fragile restart errors : https://github.com/NorESMhub/CTSM/issues/231
    - carbon balance error. : https://github.com/NorESMhub/CTSM/issues/232
 
