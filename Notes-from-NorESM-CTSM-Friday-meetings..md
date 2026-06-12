@@ -37,6 +37,12 @@ https://github.com/orgs/NGEET/projects/20
    - amazon LAI: https://github.com/NorESMhub/CTSM/issues/230
    - fire. 
 
+TO DO 
+- Jessie: Testing new LU files for Make crash script for carbon balance to send to adrianna. 
+- Rosie: Water balance error. Update crash script and push to GH
+- Kjetil: Historical ne16 CPLHIST to see if it hits the 2015 bug. 
+- Matvey: 2015 bug. 
+
 ## 5th June 2026
 - WINS 
    - 2/3 last weeks bugs gone away
@@ -59,6 +65,7 @@ https://github.com/orgs/NGEET/projects/20
       - 2. Make a file that gets rid of patches that are smaller than a bigger number, like 10^-5 and se what happens. 
    -** SMP drought phenology issue.**  This is fixed but... Needs answers testing. 
    - **LH_LU type history **variables don't work and we won't fix this as it's too annoying. 
+   - div 0 error: https://github.com/NorESMhub/CTSM/issues/222 fixed with PR64. 
 
 - PRs
    - Compsets PR.https://github.com/NorESMhub/CTSM/pull/224
