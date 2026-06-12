@@ -4,6 +4,22 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
+## 12th June 2026
+
+- WINS 
+   - WIEMIP C4MIP-type runs (constant LUC) completed
+   - Found a way to tune the fire down
+   - Kjetil found a way to warm up the land. 
+
+- NOT WINS
+   - Lots of crashes
+   - S Amazon unhealth 
+
+- Simulation status: 
+   - ne16 CPLHIST spinup. To be restarted? 
+   - NCS-REVISE PPE: all but one crashed. 
+
+
 ## 5th June 2026
 - WINS 
    - 2/3 last weeks bugs gone away
