@@ -19,6 +19,16 @@ https://github.com/orgs/NorESMhub/projects/9
    - ne16 CPLHIST spinup. To be restarted? 
    - NCS-REVISE PPE: all but one crashed. 
 
+- Issues
+   - Water balance error
+   - 2015 error
+   - fragile restart errors
+   - carbon balance error. 
+
+- Biases. 
+   - cold land
+   - amazon LAI
+   - fire. 
 
 ## 5th June 2026
 - WINS 
