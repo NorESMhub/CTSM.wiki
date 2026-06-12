@@ -28,6 +28,8 @@ https://github.com/orgs/NorESMhub/projects/9
    - fragile restart errors : https://github.com/NorESMhub/CTSM/issues/231
    - carbon balance error. : https://github.com/NorESMhub/CTSM/issues/232
 
+   - What shall we ask Adrianna to work on 
+
 
 - Biases. 
    - cold land
