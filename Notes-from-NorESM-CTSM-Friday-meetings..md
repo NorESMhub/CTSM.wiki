@@ -11,6 +11,7 @@ https://github.com/orgs/NorESMhub/projects/9
    - Found a way to tune the fire down
    - Kjetil found a way to warm up the land. 
    - Workflow for making landuse files now online. 
+   - Emission-driven simulations running out of the box :)
 
 - NOT WINS
    - Lots of crashes
