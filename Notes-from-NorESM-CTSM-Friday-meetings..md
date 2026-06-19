@@ -4,6 +4,26 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
+## 19th June 2026
+
+-WINS 
+   - Emissions driven simulation looks pretty good!
+   - WIEMIP 1st set of simulations complete :)
+   - Marit figured out lots of stuff related to small numbers
+   - Kjetil warmed up the land successfully. 
+
+- NOT WINS
+   - Complica
+
+- PRs 
+   - Need to make PR for parameter updates
+
+- Issues
+
+- Biases
+   - Adjusted L2FR and fire and root profile depth slightly to help Amazon. 
+
+
 ## 12th June 2026
 
 - WINS 
