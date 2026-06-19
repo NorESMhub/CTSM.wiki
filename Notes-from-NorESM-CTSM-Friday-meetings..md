@@ -11,19 +11,27 @@ https://github.com/orgs/NorESMhub/projects/9
    - WIEMIP 1st set of simulations complete :)
    - Marit figured out lots of stuff related to small numbers
    - Kjetil warmed up the land successfully. 
-
+   - Nearly able to CMORize WIEMIP output :) 
+  
 - NOT WINS
    - Complicated bug PR situation
    - ? 
 
 - PRs 
    - Need to make PR for parameter updates
+   - Need to review PR 66
+   - Storage grazing on hold for now. 
+   - 
 
 - Issues
+   - Jerry's issues with CO2 variables. 
+   - Water balance bug update. 
 
 - Biases
-   - Adjusted L2FR and fire and root profile depth slightly to help Amazon. 
+   - Adjusted L2FR and fire and root profile depth slightly to help Amazon. https://github.com/NorESMhub/CTSM/issues/230
+   - Diagnostics for coupled run with this adjustment. 
 
+- Summertime? 
 
 ## 12th June 2026
 
