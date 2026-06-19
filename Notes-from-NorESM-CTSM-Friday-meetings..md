@@ -13,7 +13,8 @@ https://github.com/orgs/NorESMhub/projects/9
    - Kjetil warmed up the land successfully. 
 
 - NOT WINS
-   - Complica
+   - Complicated bug PR situation
+   - ? 
 
 - PRs 
    - Need to make PR for parameter updates
