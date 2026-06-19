@@ -24,8 +24,10 @@ https://github.com/orgs/NorESMhub/projects/9
    - 
 
 - Issues
+   - There are lots of issues in the list of issues... 
    - Jerry's issues with CO2 variables. 
-   - Water balance bug update. 
+   - Water balance bug update. https://github.com/NorESMhub/CTSM/compare/noresm...rosiealice:ctsm:fix/root-sink-transpiration-balance?expand=1
+   - Land use files. 
 
 - Biases
    - Adjusted L2FR and fire and root profile depth slightly to help Amazon. https://github.com/NorESMhub/CTSM/issues/230
