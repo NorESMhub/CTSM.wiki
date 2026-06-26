@@ -23,7 +23,7 @@ NOT WINS
    - issue with >1 PFT on patches. 
 
 - Biases
-   - High CO2 response. 
+   - High CO2 response - maybe just have to live with at this point. Did we turn down the size mortality in favour of background mortality? 
 
 
 ## 19th June 2026
