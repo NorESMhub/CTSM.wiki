@@ -7,6 +7,9 @@ https://github.com/orgs/NorESMhub/projects/9
 ## 25th June 2026
 
 WINS 
+- WIEMIP historical run running :) 
+- progress on cleaning up small patch sitution
+- promising lead on water balance error. 
 
 NOT WINS
 - crash in H scenario 
