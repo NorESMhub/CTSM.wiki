@@ -10,8 +10,9 @@ WINS
 
 NOT WINS
 - crash in H scenario 
-- very high uptake in 1% runs in coupled mode.
-- quite high uptake in 1% runs in WIEMIP runs. 
+- very high uptake in 1% runs in coupled mode. - probably due in part to not equilibrated spinup. 
+- quite high uptake in 1% runs in WIEMIP runs. but also high climate sensivity. 
+
 
 
 ## 19th June 2026
