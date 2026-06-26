@@ -4,6 +4,16 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
+## 25th June 2026
+
+WINS 
+
+NOT WINS
+- crash in H scenario 
+- very high uptake in 1% runs in coupled mode.
+- quite high uptake in 1% runs in WIEMIP runs. 
+
+
 ## 19th June 2026
 
 -WINS 
