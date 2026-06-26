@@ -16,6 +16,14 @@ NOT WINS
 - very high uptake in 1% runs in coupled mode. - probably due in part to not equilibrated spinup. 
 - quite high uptake in 1% runs in WIEMIP runs. but also high climate sensivity. 
 
+- Issues
+   - Water Balance error
+   - Crash in HL/small patch issues
+   - Anything else crashing the model? 
+   - issue with >1 PFT on patches. 
+
+- Biases
+   - High CO2 response. 
 
 
 ## 19th June 2026
