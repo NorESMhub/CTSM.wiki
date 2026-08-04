@@ -34,9 +34,22 @@ https://github.com/orgs/NorESMhub/projects/9
    - Two candidate model runs at present [486](https://github.com/norESMhub/noresm3_dev_simulations/issues/486) and [487](https://github.com/norESMhub/noresm3_dev_simulations/issues/487) 
 
 To Do 
-   - Running NorESM outputs through CMORization suite. 
-   - High 1% cors. 
+   - **Marit/Mariana (Matvey?)** : breakdown the landuse PRs into finer phases to discern which of them breaks the alpha tests 
+   - Get parameter file into Beta23. 
+   - Getting aux-clm tests working on Olivia. 
+   - **Kjetil** doing TRENDY - maybe start the 1 degree in parallel. Maybe 1 deg CO2 increase at the end? 
+   - **Jessie** - WIEMIP and AI4PEX. (TRENDY- S3, potential vegetation. and kill all trees in 1950. At 2 deg)  
+   - Running NorESM outputs through CMORization suite
+   - **Rosie** - looking at demographic data sets for NextGenC [discussion here](https://github.com/rosiealice/CICERO_CLMFATES_projects/discussions/51)  and? 
+     Look at land-use PPE. 
 
+   - Compute hours. 
+Things that should be on the CICERO account. (not in INESII or NorESM4CMIP7) 
+   - NCS-REVISE (Adele's simulations and other simulations) 
+   - WIE-MIP (already charging to CICERO accounts) 
+   - TRENDY (running now)
+   - NorSink ()
+   - NextGenCarbon ()
 
 ## 25th June 2026
 
