@@ -4,6 +4,34 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
+4th August 2026
+(catch up after summer) 
+
+- WINS
+   - Jessie running WIEMIP overshoot scenarios and CMORization happening easily. 
+   - Land looks OK in the coupled simulations. Also model is warming now, which is good. 
+
+- NOT WINS
+   - Still doing NorESM tuning stuff. 
+
+- Issues
+   - CMORization. 
+
+- PRs. 
+   - Parameter file [PR](https://github.com/NorESMhub/CTSM/pull/243)
+      - Tests hanging on Olivia likely because the input data got wiped over the summer. 
+      - Tests pass on Betzy OK. Maybe proceed without spending too much time on Olivia. 
+      -
+   - Strategy for robust FATES land use code updates (needs tests to be working)  
+      - Pre-alpha tests crash for these PRs 
+
+- Tuning of NorESM
+   - Two candidate model runs at present [486](https://github.com/norESMhub/noresm3_dev_simulations/issues/486) and [487](https://github.com/norESMhub/noresm3_dev_simulations/issues/487) 
+
+To Do 
+   - Running NorESM outputs through CMORization suite. 
+
+
 ## 25th June 2026
 
 WINS 
