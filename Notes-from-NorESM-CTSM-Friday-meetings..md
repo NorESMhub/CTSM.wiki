@@ -8,20 +8,25 @@ https://github.com/orgs/NorESMhub/projects/9
 (catch up after summer) 
 
 - WINS
-   - Jessie running WIEMIP overshoot scenarios and CMORization happening easily. 
-   - Land looks OK in the coupled simulations. Also model is warming now, which is good. 
+   - Jessie running WIEMIP overshoot scenarios and CMORization happening easily :D 
+   - Land looks OK in the coupled simulations. Also model is warming now, which is good.
+   - Kjetil has TRENDY runs up and running :D Including the fast LU drivers generation. Currently at 2 degrees.  Running on Olivia. 
+   - Land didn't crash the coupled model over the summer.   TRENDY running with the new parameter file. Possibly could do a 1% CO2 run with that to see what the new parameter files do. 
 
 - NOT WINS
    - Still doing NorESM tuning stuff. 
+   - We still aren't 100% sure we can do the historical runs. 
+   - Litter pools very large in the 1% CO2 run in WIEMIP. 
 
 - Issues
-   - CMORization. 
+   - CMORization - Marit has made a nl flag to adapt the outputs to different contexts. 
 
 - PRs. 
    - Parameter file [PR](https://github.com/NorESMhub/CTSM/pull/243)
       - Tests hanging on Olivia likely because the input data got wiped over the summer. 
       - Tests pass on Betzy OK. Maybe proceed without spending too much time on Olivia. 
       -
+
    - Strategy for robust FATES land use code updates (needs tests to be working)  
       - Pre-alpha tests crash for these PRs 
 
@@ -30,6 +35,7 @@ https://github.com/orgs/NorESMhub/projects/9
 
 To Do 
    - Running NorESM outputs through CMORization suite. 
+   - High 1% cors. 
 
 
 ## 25th June 2026
