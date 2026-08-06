@@ -4,6 +4,23 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
+7th August 2026
+
+-WINS
+-NOT WINS
+
+- Issues
+  - **Essential Model Documentation for CLM-FATES**
+     - Example entry for [JULES](https://github.com/WCRP-CMIP/Essential-Model-Documentation/blob/src-data/component_config/land-surface_jules-gl9_h113_v117.json) 
+     - Example vertical grid: [117](https://github.com/WCRP-CMIP/Essential-Model-Documentation/blob/src-data/vertical_computational_grid/v117.json)
+     - CLM is currently missing a vertical grid description. 
+
+-PRs
+
+-Tuning 
+
+-To Do. 
+
 4th August 2026
 (catch up after summer) 
 
