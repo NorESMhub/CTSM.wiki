@@ -6,7 +6,10 @@ https://github.com/orgs/NorESMhub/projects/9
 
 7th August 2026
 
+Maybe a short meeting as we already had a meeting on Tuesday? 
+
 -WINS
+
 -NOT WINS
 
 - Issues
@@ -14,12 +17,27 @@ https://github.com/orgs/NorESMhub/projects/9
      - Example entry for [JULES](https://github.com/WCRP-CMIP/Essential-Model-Documentation/blob/src-data/component_config/land-surface_jules-gl9_h113_v117.json) 
      - Example vertical grid: [117](https://github.com/WCRP-CMIP/Essential-Model-Documentation/blob/src-data/vertical_computational_grid/v117.json)
      - CLM is currently missing a vertical grid description. 
+   - Update on the land use bugfix testing... 
 
 -PRs
 
 -Tuning 
 
--To Do. 
+-To Do.  (from Tuesday)
+
+   - **Marit/Mariana (Matvey?)** : breakdown the landuse PRs into finer phases to discern which of them breaks the alpha tests 
+   - Get parameter file into Beta23. 
+   - Getting aux-clm tests working on Olivia. 
+   - **Kjetil** doing TRENDY - maybe start the 1 degree in parallel. Maybe 1 deg CO2 increase at the end? 
+   - **Jessie** - WIEMIP and AI4PEX. (TRENDY- S3, potential vegetation. and kill all trees in 1950. At 2 deg)  
+   - Running NorESM outputs through CMORization suite
+   - **Rosie** - looking at demographic data sets for NextGenC [discussion here](https://github.com/rosiealice/CICERO_CLMFATES_projects/discussions/51)  and? 
+   - Model description paper. 
+     Look at land-use PPE. 
+
+- Other 
+   - Proposals... 
+
 
 4th August 2026
 (catch up after summer) 
