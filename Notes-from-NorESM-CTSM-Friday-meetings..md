@@ -8,35 +8,33 @@ https://github.com/orgs/NorESMhub/projects/9
 
 Maybe a short meeting as we already had a meeting on Tuesday? 
 
--WINS
+- WINS
+   - NorESM tuning maybe decided?
+   - NextGenC annual report 
 
--NOT WINS
+- NOT WINS
+   - 
 
 - Issues
   - **Essential Model Documentation for CLM-FATES**
      - Example entry for [JULES](https://github.com/WCRP-CMIP/Essential-Model-Documentation/blob/src-data/component_config/land-surface_jules-gl9_h113_v117.json) 
      - Example vertical grid: [117](https://github.com/WCRP-CMIP/Essential-Model-Documentation/blob/src-data/vertical_computational_grid/v117.json)
      - CLM is currently missing a vertical grid description. 
-   - Update on the land use bugfix testing... 
+     - Rosie to email Mats and Will to discuss. 
+ 
+   - Update on the land use bugfix testing... (still getting the tests to work). 
+   - 
+   
 
--PRs
+- PRs
 
--Tuning 
+- Tuning 
 
--To Do.  (from Tuesday)
+- To Do.  (from Tuesday)
+   - Kjetil starting full output run today. 
+   - Rosie. Mats/Will email. Secondary forest outputs in [PR243](https://github.com/NorESMhub/CTSM/pull/243/changes). 
+   - Jessie WIEMIP runs (no fire, maybe some additional 1%CO2 climate runs).  https://wiemip.github.io/progress-tracker/ 
 
-   - **Marit/Mariana (Matvey?)** : breakdown the landuse PRs into finer phases to discern which of them breaks the alpha tests 
-   - Get parameter file into Beta23. 
-   - Getting aux-clm tests working on Olivia. 
-   - **Kjetil** doing TRENDY - maybe start the 1 degree in parallel. Maybe 1 deg CO2 increase at the end? 
-   - **Jessie** - WIEMIP and AI4PEX. (TRENDY- S3, potential vegetation. and kill all trees in 1950. At 2 deg)  
-   - Running NorESM outputs through CMORization suite
-   - **Rosie** - looking at demographic data sets for NextGenC [discussion here](https://github.com/rosiealice/CICERO_CLMFATES_projects/discussions/51)  and? 
-   - Model description paper. 
-     Look at land-use PPE. 
-
-- Other 
-   - Proposals... 
 
 
 4th August 2026
