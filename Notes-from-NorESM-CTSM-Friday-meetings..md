@@ -4,6 +4,29 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
+14th August 2026
+
+- WINS
+   - Lots of papers coming out of WIEMIP (in principle). 
+   - Lots of people want to work with CLM-FATES... 
+   - Land side of next tag (beta23) done now
+
+- NOT WINS
+   - Shelby has gone back to the US. 
+   - Erik leaving to DNT (work on NCS-REVISE?) 
+   - Perhaps too many people want to work with CLM-FATES... 
+
+- PRs
+   - Next tag - changes from upstream (mostly BFB) 
+   - 
+
+- Issues
+   - CMORization
+
+- To Do
+
+- Other. 
+
 7th August 2026
 
 Maybe a short meeting as we already had a meeting on Tuesday? 
