@@ -18,14 +18,17 @@ https://github.com/orgs/NorESMhub/projects/9
 
 - PRs
    - Next tag - changes from upstream (mostly BFB) 
-   - 
+   - Land Use tools PR. 
 
 - Issues
-   - CMORization
+   - CMORization - maybe easiest to fix on teams? Maybe in a special thread to make it easier to track? 
 
 - To Do
+   - Rosie - tell Ryan that Erik is leaving. Sort out handoff. 
+   - All - iterate on the CMIP google sheet. 
+   - Marit - land use PR. Need to remove the unnessecary variables. 
 
-- Other. 
+- Other
 
 7th August 2026
 
