@@ -4,6 +4,26 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
+27th August 2026
+
+WINS
+   - Fixed a bug in the land use drivers (special logic
+
+NOT WINS
+   - There is another bug in the land use drivers (Australia)
+
+To discuss
+
+- PRs?
+
+Issues
+   - https://github.com/NorESMhub/CTSM/issues/250
+   - Land use driver files
+   - CMORization
+   - Litter pools vs. possible new spin-up. 
+
+
+
 14th August 2026
 
 - WINS
