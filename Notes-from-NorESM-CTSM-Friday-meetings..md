@@ -8,6 +8,7 @@ https://github.com/orgs/NorESMhub/projects/9
 
 WINS
    - Fixed a bug in the land use drivers (special logic
+   - Ben has got a 5 degree 'NorESM' model with FATES running 
 
 NOT WINS
    - There is another bug in the land use drivers (Australia)
@@ -18,6 +19,7 @@ To discuss
 
 Issues
    - https://github.com/NorESMhub/CTSM/issues/250
+   - https://github.com/NorESMhub/CTSM/issues/252
    - Land use driver files
    - CMORization
    - Litter pools vs. possible new spin-up. 
