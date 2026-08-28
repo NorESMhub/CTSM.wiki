@@ -4,26 +4,30 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
-27th August 2026
+28th August 2026
 
 WINS
-   - Fixed a bug in the land use drivers (special logic
+   - Fixed a bug in the land use drivers (special logic)
    - Ben has got a 5 degree 'NorESM' model with FATES running 
+   - FATES is v popular in CLM. 
+   - 
 
 NOT WINS
    - There is another bug in the land use drivers (Australia)
+   - Time for supporting FATES activities is quite non-trivial. 
 
-To discuss
+- PRs
+   - Beta24: btran fix. Module fixes 
+   - Make FATES_SECONDARY_AREA_ANTHRO_AP and FATES_SECONDARY_AREA_AP 'active' to allow the age structure to be diagnosed in the CMIP7/scenario runs. 
 
-- PRs?
-
-Issues
-   - https://github.com/NorESMhub/CTSM/issues/250
-   - https://github.com/NorESMhub/CTSM/issues/252
+- Issues
+   - Ice Sheet spin-up discussion: 
+   - Carbon balance bug:https://github.com/NorESMhub/CTSM/issues/250 . Currently crashing TRENDY. 
+   - Heiko CMOR issue: https://github.com/NorESMhub/CTSM/issues/252 (Heiko says he is maybe on top of this now)
    - Land use driver files
-   - CMORization
+   - CMORization to dos? 
    - Litter pools vs. possible new spin-up. 
-
+   - Anna Walsh Vilander (UiO) is coming at 10.45. Just to say hi. 
 
 
 14th August 2026
