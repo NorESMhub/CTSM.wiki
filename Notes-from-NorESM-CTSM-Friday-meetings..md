@@ -11,21 +11,42 @@ https://github.com/orgs/NorESMhub/projects/9
    - Lots of progress (Jessie, Marit, Matvey, Mariana) on sorting out the CMIP/CMOR pipeline. 
    - The ice sheet looks much better apparently. 
    - CLM-FATES-Nor EMD process complete.
-   - Anna WV restarted MetOs meetings. 
+   - Anna WV restarted Monday MetOs meetings. 
    - [ECHOSAT diagnostics](https://github.com/NorESMhub/xesmf_clm_fates_diagnostic/pull/98)  now work and look pretty good. 
 
 - Not Wins
-   - General machine slowness issues. 
-   - Ongoing land use bug saga
+   - General machine slowness issues.  Can't get files out of Olivia for last 5 years of TRENDY. 
+   - Ongoing land use bug saga.
    - Large C loss in early 20thC 
-   - Potentially large C response in WIEMIP runs (but also large climate response). 
+   - Potentially large CO2 response in WIEMIP runs (but also large climate response). 
 
 - PRs
+   - No PRs! 
+   - Beta25. Will add parameter defaults for ice albedo. Plausibly add any logic changes for rangeland?
 
 - Issues
-   - Land use drivers problem. 
+   - Land use drivers problem. H2O, carbon balance and 2stream errors being hit in marginal vegetated areas. Nearly all in Australia. All involve a rangeland transition. 
+       - Idea 1. Kill everything including shrubs and grass when we transition to rangeland. 
+       - Idea 2. Logging daily not annually. 
+       - Kjetil planning to test **CPLHIST x LUC x transientCO2 x 1850climate (TRENDY expt5?) to test coupled model with transient land use issues.  
+       - Rosie planning to set off TRENDY 2000-2020 to get at _SZPF outputs. Can test different LUC settings in the meantime. (Use CTSMBeta24 for this...)
+       - Parameter file for killing shrubs and grasses is [here](https://github.com/NorESMhub/fates/pull/86)
+
+   - How to manage the process of updating parameter files and settings if we don't use a script that we share? 
+      - EITHER make a branch with the parameter file on it instead of pointing to a random parameter file. 
+      - OR use the modify param files tool to make changes firectly to the parameter file. 
+      - In principle both of these are better than pointing to a file that you have modified in your workspace (this causes issues with moving between Olivia and Betzy). 
+      - (this only applies to the FATES param file). 
+      
+   - Issues to address in Jessie's list. Moving issue to NorESM/CTSM  
 
 - To Do 
+   - Update ice parameter defaults. Matvey. 
+   - Rosie to look at higher res output for NorSink. 
+
+- OTHER
+   - WIEMIP meetings. BVOCs and soils. 
+   - No meeting next Friday. 
 
 28th August 2026
 
