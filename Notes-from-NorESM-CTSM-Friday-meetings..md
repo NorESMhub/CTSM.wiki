@@ -4,13 +4,29 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
+4th Sept 2026
+
+- WINS
+   - Kjetil has been pushing a boulder uphill to ge the TRENDY simulations done! 
+   - Lots of progress (Jessie, Marit, Matvey, Mariana) on sorting out the CMIP/CMOR pipeline. 
+   - The ice sheet looks much better apparently. 
+   - CLM-FATES-Nor EMD process complete.
+   - Anna WV restarted MetOs meetings. 
+   - [ECHOSAT diagnostics](https://github.com/NorESMhub/xesmf_clm_fates_diagnostic/pull/98)  now work and look pretty good. 
+
+- Not Wins
+   - Ongoing land use bug saga
+   - Large C loss in early 20thC 
+   - Potentially large C response in WIEMIP runs (but also large climate response). 
+
+- PRs
+
 28th August 2026
 
 WINS
    - Fixed a bug in the land use drivers (special logic)
    - Ben has got a 5 degree 'NorESM' model with FATES running 
    - FATES is v popular in CLM. 
-   - 
 
 NOT WINS
    - There is another bug in the land use drivers (Australia)
