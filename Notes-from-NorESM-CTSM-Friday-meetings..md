@@ -15,6 +15,7 @@ https://github.com/orgs/NorESMhub/projects/9
    - [ECHOSAT diagnostics](https://github.com/NorESMhub/xesmf_clm_fates_diagnostic/pull/98)  now work and look pretty good. 
 
 - Not Wins
+   - General machine slowness issues. 
    - Ongoing land use bug saga
    - Large C loss in early 20thC 
    - Potentially large C response in WIEMIP runs (but also large climate response). 
