@@ -21,6 +21,11 @@ https://github.com/orgs/NorESMhub/projects/9
 
 - PRs
 
+- Issues
+   - Land use drivers problem. 
+
+- To Do 
+
 28th August 2026
 
 WINS
