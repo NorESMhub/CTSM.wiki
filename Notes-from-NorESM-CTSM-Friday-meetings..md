@@ -70,12 +70,12 @@ https://github.com/orgs/NorESMhub/projects/9
 
 ## 28th August 2026
 
-WINS
+- WINS
    - Fixed a bug in the land use drivers (special logic)
    - Ben has got a 5 degree 'NorESM' model with FATES running 
    - FATES is v popular in CLM. 
 
-NOT WINS
+- NOT WINS
    - There is another bug in the land use drivers (Australia)
    - Time for supporting FATES activities is quite non-trivial. 
 
