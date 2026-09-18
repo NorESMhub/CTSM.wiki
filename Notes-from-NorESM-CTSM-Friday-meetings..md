@@ -117,7 +117,6 @@ NOT WINS
    - All - iterate on the CMIP google sheet. 
    - Marit - land use PR. Need to remove the unnessecary variables. 
 
-- Other
 
 ## 7th August 2026
 
