@@ -22,7 +22,7 @@ https://github.com/orgs/NorESMhub/projects/9
    - https://github.com/NorESMhub/CTSM/issues/250
 
  - TODO:
-   - continue ne30 investigating:
+     - continue ne30 investigating:
      - 
 ## 4th Sept 2026
 
