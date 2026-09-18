@@ -13,12 +13,16 @@ https://github.com/orgs/NorESMhub/projects/9
    - ne30pg3 ihist is failing with carbon balance in fates
 
  - PRs:
-  - https://github.com/NorESMhub/fates/pull/86
-  - https://github.com/NorESMhub/CTSM/pull/256
+   - https://github.com/NorESMhub/fates/pull/86
+   - https://github.com/NorESMhub/CTSM/pull/256
 
  - ISSUES:
-  - https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/108
+   - https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/108
+   - https://github.com/NorESMhub/CTSM/issues/250
 
+ - TODO:
+   - continue ne30 investigating:
+     - 
 4th Sept 2026
 
 - WINS
