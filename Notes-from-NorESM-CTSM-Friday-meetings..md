@@ -9,6 +9,7 @@ https://github.com/orgs/NorESMhub/projects/9
 
  - WINS:
    - NULL
+
  - NOT WINS:
    - ne30pg3 ihist is failing with carbon balance in fates
 
