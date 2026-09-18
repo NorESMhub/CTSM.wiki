@@ -4,6 +4,21 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
+18th Sep 2026
+
+
+ - WINS:
+   - NULL
+ - NOT WINS:
+   - ne30pg3 ihist is failing with carbon balance in fates
+
+ - PRs:
+  - https://github.com/NorESMhub/fates/pull/86
+  - https://github.com/NorESMhub/CTSM/pull/256
+
+ - ISSUES:
+  - https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/108
+
 4th Sept 2026
 
 - WINS
