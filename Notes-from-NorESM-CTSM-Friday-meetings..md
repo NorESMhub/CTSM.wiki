@@ -126,9 +126,6 @@ Maybe a short meeting as we already had a meeting on Tuesday?
    - NorESM tuning maybe decided?
    - NextGenC annual report 
 
-- NOT WINS
-   - 
-
 - Issues
   - **Essential Model Documentation for CLM-FATES**
      - Example entry for [JULES](https://github.com/WCRP-CMIP/Essential-Model-Documentation/blob/src-data/component_config/land-surface_jules-gl9_h113_v117.json) 
@@ -136,9 +133,7 @@ Maybe a short meeting as we already had a meeting on Tuesday?
      - CLM is currently missing a vertical grid description. 
      - Rosie to email Mats and Will to discuss. 
  
-   - Update on the land use bugfix testing... (still getting the tests to work). 
-   - 
-   
+   - Update on the land use bugfix testing... (still getting the tests to work).
 
 - PRs
 
