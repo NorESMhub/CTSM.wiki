@@ -4,7 +4,7 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
-18th Sep 2026
+## 18th Sep 2026
 
 
  - WINS:
@@ -23,7 +23,7 @@ https://github.com/orgs/NorESMhub/projects/9
  - TODO:
    - continue ne30 investigating:
      - 
-4th Sept 2026
+## 4th Sept 2026
 
 - WINS
    - Kjetil has been pushing a boulder uphill to ge the TRENDY simulations done! 
@@ -67,7 +67,7 @@ https://github.com/orgs/NorESMhub/projects/9
    - WIEMIP meetings. BVOCs and soils. 
    - No meeting next Friday. 
 
-28th August 2026
+## 28th August 2026
 
 WINS
    - Fixed a bug in the land use drivers (special logic)
@@ -92,7 +92,7 @@ NOT WINS
    - Anna Walsh Vilander (UiO) is coming at 10.45. Just to say hi. 
 
 
-14th August 2026
+## 14th August 2026
 
 - WINS
    - Lots of papers coming out of WIEMIP (in principle). 
@@ -118,7 +118,7 @@ NOT WINS
 
 - Other
 
-7th August 2026
+## 7th August 2026
 
 Maybe a short meeting as we already had a meeting on Tuesday? 
 
@@ -151,7 +151,7 @@ Maybe a short meeting as we already had a meeting on Tuesday?
 
 
 
-4th August 2026
+## 4th August 2026
 (catch up after summer) 
 
 - WINS
