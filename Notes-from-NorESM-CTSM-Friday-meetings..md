@@ -14,15 +14,15 @@ https://github.com/orgs/NorESMhub/projects/9
    - weird Olivia behaviour.
 
  - PRs:
-   - https://github.com/NorESMhub/fates/pull/86
+   - https://github.com/NGEET/fates/pull/1595
    - https://github.com/NorESMhub/CTSM/pull/256
 
  - ISSUES:
    - https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/108
-   - https://github.com/NorESMhub/CTSM/issues/250
+   - https://github.com/NGEET/fates/pull/1595
 
  - TODO:
-     - continue ne30 investigating
+     - 
 
 
 ## 18th Sep 2026
