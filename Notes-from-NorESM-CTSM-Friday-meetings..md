@@ -5,24 +5,42 @@ Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
 ## 25th Sep 2026
+ WINS
+   - ILAMB TRENDY results look great
+   - ILMF was great
+   - NextGenCarbon meeting and review good
+   - Adele´s simulations are going
+   - Marit is at FUTURA 
+   - WIEMIP anaysis and papers starting to come together
+   - Rosie has a new Mac! 
+   - We think wwe can start PI control at 2deg
 
+- NOT WINS
+   - Jesssie´s Olivia runs all died. 
+   - 1 deg PI control still not there. 
 
- - WINS:
-   - beta25
+- PRs 
+   - FATES tag finished. 
+   - CTSM tag still tbd today. 
+   - CIME tag will change. We wont be able to run anything with old code. 
 
- - NOT WINS:
-   - weird Olivia behaviour.
+- Simulations
+   - PI control should be started. Waiting on Beta25 
+   - WIEMIP: 
+   
+- CLM FATES tutorial. NCAR needs a compset. Which works in 1850
+   - Needs our updates on NGEET
+   - NCAR need to run spinup
+   - NCAR needs the land use tool. 
+   - There are PRs for the land use tool on FATES repo that Greg/Ryan need to 
+   - They will need land use files on regular grids. 
 
- - PRs:
-   - https://github.com/NGEET/fates/pull/1595
-   - https://github.com/NorESMhub/CTSM/pull/256
+- TO DO 
+   - Remind people that the PRs are there and need to be working for the tutorial. 
+   - Land only cases for NorESM release. 
+   - Forcing files, initial condition files and compsets. 
+   - CRUJRA24b goes to present day. 1 degree regular grid.
 
- - ISSUES:
-   - https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/108
-   - https://github.com/NGEET/fates/pull/1595
-
- - TODO:
-     - 
 
 
 ## 18th Sep 2026
