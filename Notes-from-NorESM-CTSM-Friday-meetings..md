@@ -6,14 +6,14 @@ https://github.com/orgs/NorESMhub/projects/9
 
 ## 25th Sep 2026
  WINS
-   - ILAMB TRENDY results look great
-   - ILMF was great
-   - NextGenCarbon meeting and review good
-   - Adele´s simulations are going
-   - Marit is at FUTURA 
-   - WIEMIP anaysis and papers starting to come together
-   - Rosie has a new Mac! 
-   - We think wwe can start PI control at 2deg
+    - ILAMB TRENDY results look great
+    - ILMF was great
+    - NextGenCarbon meeting and review good
+    - Adele´s simulations are going
+     - Marit is at FUTURA 
+    - WIEMIP anaysis and papers starting to come together
+    - Rosie has a new Mac! 
+    - We think wwe can start PI control at 2deg
 
 - NOT WINS
    - Jesssie´s Olivia runs all died. 
