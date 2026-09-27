@@ -4,7 +4,7 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
-## 25th Sep 2026
+## Sep 25th 2026
 - WINS
     - ILAMB TRENDY results look great
     - ILMF was great
@@ -43,7 +43,7 @@ https://github.com/orgs/NorESMhub/projects/9
 
 
 
-## 18th Sep 2026
+## Sep 18th 2026
 
 
  - WINS:
@@ -63,7 +63,7 @@ https://github.com/orgs/NorESMhub/projects/9
  - TODO:
      - continue ne30 investigating
 
-## 4th Sept 2026
+## Sept 4th 2026
 
 - WINS
    - Kjetil has been pushing a boulder uphill to ge the TRENDY simulations done! 
@@ -107,7 +107,7 @@ https://github.com/orgs/NorESMhub/projects/9
    - WIEMIP meetings. BVOCs and soils. 
    - No meeting next Friday. 
 
-## 28th August 2026
+## August 28th 2026
 
 - WINS
    - Fixed a bug in the land use drivers (special logic)
@@ -132,7 +132,7 @@ https://github.com/orgs/NorESMhub/projects/9
    - Anna Walsh Vilander (UiO) is coming at 10.45. Just to say hi. 
 
 
-## 14th August 2026
+## August 14th 2026
 
 - WINS
    - Lots of papers coming out of WIEMIP (in principle). 
@@ -157,7 +157,7 @@ https://github.com/orgs/NorESMhub/projects/9
    - Marit - land use PR. Need to remove the unnessecary variables. 
 
 
-## 7th August 2026
+## August 7th 2026
 
 Maybe a short meeting as we already had a meeting on Tuesday? 
 
@@ -185,7 +185,7 @@ Maybe a short meeting as we already had a meeting on Tuesday?
 
 
 
-## 4th August 2026
+## August 4th 2026
 (catch up after summer) 
 
 - WINS
@@ -232,7 +232,7 @@ Things that should be on the CICERO account. (not in INESII or NorESM4CMIP7)
    - NorSink ()
    - NextGenCarbon ()
 
-## 25th June 2026
+##  June 25th 2026
 
 WINS 
 - WIEMIP historical run running :) 
@@ -254,7 +254,7 @@ NOT WINS
    - High CO2 response - maybe just have to live with at this point. Did we turn down the size mortality in favour of background mortality? 
 
 
-## 19th June 2026
+## June 19th 2026
 
 -WINS 
    - Emissions driven simulation looks pretty good!
@@ -285,7 +285,7 @@ NOT WINS
 
 - Summertime? 
 
-## 12th June 2026
+## June 12th 2026
 
 - WINS 
    - WIEMIP C4MIP-type runs (constant LUC) completed
@@ -324,7 +324,7 @@ TO DO
 - Kjetil: Historical ne16 CPLHIST to see if it hits the 2015 bug. 
 - Matvey: 2015 bug. 
 
-## 5th June 2026
+## June 5th 2026
 - WINS 
    - 2/3 last weeks bugs gone away
    - PPE running
@@ -367,7 +367,7 @@ TO DO
    - Kjetil: Make 'definitive' run for Metvey to check setup. Move LU files. 
    - Rosie: Continue /0 investigation to look at additional termination statement. Investigate water balance issues. 0 cohort patches.  Look at albedo diagnostics. Look at why Amazon LAI is too low now. 
 
-## 29th May 2026
+## May 29th 2026
 - WINS
    - Jessie Submitted NCS-REVISE LU PPE
    - Matvey made compsets work on Olivia
@@ -394,8 +394,8 @@ TO DO
 
 - Compsets update?
 - Emission driven test script? 
-  
-## 22th May 2026
+ 
+## May 22th 2026
 - WINS
    - We now have the WIEMIP data and it is working :)
    - Started transatlantic FATES calls (any follow up?) 
@@ -419,7 +419,7 @@ Spin-ups running.
 
 
 
-## 13th May 2026
+## May 13th 2026
 - WINS 
    - R&J now have access to derecho and drivers for WIEMIP :)
 
@@ -441,7 +441,7 @@ Spin-ups running.
 - Emissions-driven run script - can we make it ourselves?  Abby's emission driven tutorial? Make a script, share among ourselves incl. Mariana, maybe Dirk, and then share and then send to Jerry. Matvey making a [PR](https://github.com/NorESMhub/CTSM/pull/198) with the right compset. 
 - Should we make an issue around the size of the fates restart files on the NGEET repo? we need to pay for storage. Compression scripts don't work on FATES files? 
 
-## 8th May 2026
+## May 8th 2026
 - WINS
    - Beta16...
    - Historical carbon cycle looks a lot better. 
@@ -455,7 +455,7 @@ Issues
 
 - To do:
 
-## 24th April 2026
+## April 24th 2026
 
 - WINS
    - Beta14 probably done :)
@@ -493,11 +493,9 @@ https://docs.google.com/presentation/d/1P0trCuWD24GRVHbVtgzrLwFCkchT9gkOCAngyQ-3
 
 COMPSETS;
 - alias -sets up the long name from the short name. In config_compsets.xml
-- 
-- 
 
 
-## 17th April 2026
+## April 17th 2026
 
 WINS
    - Discovered drydep and drydep-restart-timing bugs. 
@@ -554,7 +552,7 @@ Matvey: work on beta14 & 15!
 
 
 
-## 9 April 2026
+## April 9th 2026
 WINS
 - We have managed to not fiddle with the parameter file for a whole week. 
 - Jessie has simulations running on Olivia and appear to go faster. 
@@ -591,7 +589,7 @@ Fire is still probably thw worst thing, but no plans to calibrate this pending t
 
 
 
-## 27 March 2026
+##  March 27th 2026
 
 WINS: 
 - Grazing no longer killing everything. 
@@ -622,9 +620,6 @@ NOT WINS:
 
 - Simulation plans 
    - Spinup
-
-
-
 
 
 
