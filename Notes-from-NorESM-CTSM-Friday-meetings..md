@@ -5,7 +5,7 @@ Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
 ## 25th Sep 2026
- WINS
+- WINS
     - ILAMB TRENDY results look great
     - ILMF was great
     - NextGenCarbon meeting and review good
