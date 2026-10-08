@@ -4,6 +4,20 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
+## Oct 9th 2026
+- WINS
+   - FATES simulations look pretty good over the Amazon in TRENDY  (Slides here)[https://docs.google.com/presentation/d/1skcovn97FJuTxLUAawULsJ4lyXg8AyCDhsx0jGrTo-E/edit?usp=sharing]
+   - Various EU proposals submitted. 
+
+- NOT WINS
+   - FATES is a pretty big outlier (with EDv3) in WIEMIP. But m[text](url)aybe this is OK? 
+
+
+- Issues
+   - Question from Greg: _"Will the NorESM team be pointing to the NGEET/fates maintenance branch/tag that we'll be creating for CTSM after integrating the fixes from [https://github.com/NGEET/fates/pull/1621]   I'm assuming the answer is "no" given what you mentioned Matvey the restart updates that exist in NGEET/fates and not NorESM fates."_
+
+
+
 ## Sep 25th 2026
 - WINS
     - ILAMB TRENDY results look great
