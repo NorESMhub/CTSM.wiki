@@ -6,7 +6,7 @@ https://github.com/orgs/NorESMhub/projects/9
 
 ## Oct 9th 2026
 - WINS
-   - FATES simulations look pretty good over the Amazon in TRENDY  (Slides here)[https://docs.google.com/presentation/d/1skcovn97FJuTxLUAawULsJ4lyXg8AyCDhsx0jGrTo-E/edit?usp=sharing]
+   - FATES simulations look pretty good over the Amazon in TRENDY  [Slides here](https://docs.google.com/presentation/d/1skcovn97FJuTxLUAawULsJ4lyXg8AyCDhsx0jGrTo-E/edit?usp=sharing)
    - Various EU proposals submitted. 
 
 - NOT WINS
