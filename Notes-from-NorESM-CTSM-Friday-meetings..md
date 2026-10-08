@@ -12,6 +12,7 @@ https://github.com/orgs/NorESMhub/projects/9
 
 - NOT WINS
    - FATES is a pretty big outlier (with EDv3) in WIEMIP. But maybe this is OK (see above)? 
+   - Continuing machine issues with coupled runs, spinup, and Adele's simulations.
 
 
 - Issues
