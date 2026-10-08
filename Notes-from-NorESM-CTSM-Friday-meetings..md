@@ -7,10 +7,11 @@ https://github.com/orgs/NorESMhub/projects/9
 ## Oct 9th 2026
 - WINS
    - FATES simulations look pretty good over the Amazon in TRENDY  [Slides here](https://docs.google.com/presentation/d/1skcovn97FJuTxLUAawULsJ4lyXg8AyCDhsx0jGrTo-E/edit?usp=sharing)
+   - Matvey did huge PR to NGEET [here](https://github.com/NGEET/fates/pull/1621)
    - Various EU proposals submitted. 
 
 - NOT WINS
-   - FATES is a pretty big outlier (with EDv3) in WIEMIP. But m[text](url)aybe this is OK? 
+   - FATES is a pretty big outlier (with EDv3) in WIEMIP. But maybe this is OK (see above)? 
 
 
 - Issues
