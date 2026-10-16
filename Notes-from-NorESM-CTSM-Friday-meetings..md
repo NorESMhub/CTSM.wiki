@@ -4,6 +4,20 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
+## Oct 16th 2026
+- WINS
+   - starting PI control!?
+
+- NOT WINS
+   - twostream bug 
+
+- Issues 
+   - twostream bug 
+   - Documentation
+
+- 
+
+
 ## Oct 9th 2026
 - WINS
    - FATES simulations look pretty good over the Amazon in TRENDY  [Slides here](https://docs.google.com/presentation/d/1skcovn97FJuTxLUAawULsJ4lyXg8AyCDhsx0jGrTo-E/edit?usp=sharing)
