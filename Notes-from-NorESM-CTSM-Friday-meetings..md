@@ -4,21 +4,33 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
+## Oct 23th 2026
+- Question for @mvdebolskiy @ckoven: we can't remember why FATES_LHFLUX_LU and FATES_SHFLUX_LU to issue 
+https://github.com/NorESMhub/CTSM/issues/188
+
 ## Oct 16th 2026
+
 - WINS
-   - starting PI control!?
+   - Starting PI control?
+   - Jessie realizes that there are in fact tiny transitions in the land use files and has redone them all
 
 - NOT WINS
-   - twostream bug 
+   - Twostream bug. https://github.com/NorESMhub/CTSM/issues/262
+   - Matvey is sick :( 
 
 - Issues 
-   - twostream bug 
+   - Twostream bug 
    - Documentation in NorESM main paper
    - Documentation in FATES paper
    - Documentation in FATES read-the.docs. 
    - NorESM-FATES PR comments. 
+   - Need to clean up bias issues. 
 
-- 
+- To Do
+- Rosie to email Will to ask about what to say for headline CLM updates.
+- Rosie: write documentation
+- Rosie: make overshoot gifs. 
+- To Do: sanity checking of CMORized output plots. 
 
 
 ## Oct 9th 2026
