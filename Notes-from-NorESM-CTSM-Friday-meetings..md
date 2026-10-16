@@ -13,7 +13,9 @@ https://github.com/orgs/NorESMhub/projects/9
 
 - Issues 
    - twostream bug 
-   - Documentation
+   - Documentation in NorESM main paper
+   - Documentation in FATES paper
+   - Documentation in FATES read-the.docs. 
    - NorESM-FATES PR comments. 
 
 - 
