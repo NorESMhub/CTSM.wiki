@@ -8,6 +8,19 @@ https://github.com/orgs/NorESMhub/projects/9
 - Question for @mvdebolskiy @ckoven: we can't remember why FATES_LHFLUX_LU and FATES_SHFLUX_LU to issue 
 https://github.com/NorESMhub/CTSM/issues/188
 
+
+## Oct 22nd 2026
+- WINS
+   - Actually started PI control!
+
+- NOT WINS
+   - endlessly annoying Sigma2 file deletion issues
+
+- To discuss
+
+   - FATES documentation paper. 
+
+
 ## Oct 16th 2026
 
 - WINS
