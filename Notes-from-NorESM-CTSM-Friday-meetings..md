@@ -12,14 +12,25 @@ https://github.com/NorESMhub/CTSM/issues/188
 ## Oct 22nd 2026
 - WINS
    - Actually started PI control!
+   - Possibly/maybe/temporarily fixed endlessly annoying Sigma2 file deletion issues..
+   - Invented a new type of drink. 
+   - Greg is merging land use tool updates in to NGEET 
 
 - NOT WINS
-   - endlessly annoying Sigma2 file deletion issues
+   - Endlessly annoying Sigma2 file deletion issues
 
 - To discuss
-
+   - NorESM documentation paper. 
    - FATES documentation paper. 
+      - Which simulations to analyse.
+      - How to present diagnostics. 
 
+   - CMORization
+
+   - Tiny things fix from Ryan?
+
+   - CLM tutorial/seminar. 
+   - Christoph Rüdiger coming on Monday 
 
 ## Oct 16th 2026
 
