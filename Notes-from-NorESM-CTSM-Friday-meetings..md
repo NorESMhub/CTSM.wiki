@@ -9,6 +9,23 @@ https://github.com/orgs/NorESMhub/projects/9
 https://github.com/NorESMhub/CTSM/issues/188
 
 
+## Oct 29th 2026
+- WINS
+   - Sigma2 issues seems slightly less bad.
+   - CMOR diagnostics dashboard thing is awesome. 
+   - CMIP7 hyper-author paper/model-developer-advocacy project gaining momentum. 
+   - Jan Ivar is keen to get involved in land things, esp Norway simulations and calibration/DA workflows. 
+
+- Not Wins
+   - WIEMIP data is very distracting and interesting. 
+ 
+- To discuss
+   - Hui's crop modeling project. 
+   - AI4PEX tree killing issues. 
+   - Documentation paper. 
+
+
+
 ## Oct 22nd 2026
 - WINS
    - Actually started PI control!
@@ -26,7 +43,6 @@ https://github.com/NorESMhub/CTSM/issues/188
       - How to present diagnostics. 
 
    - CMORization
-
    - Tiny things fix from Ryan?
 
    - CLM tutorial/seminar. 
