@@ -15,14 +15,18 @@ https://github.com/NorESMhub/CTSM/issues/188
    - CMOR diagnostics dashboard thing is awesome. 
    - CMIP7 hyper-author paper/model-developer-advocacy project gaining momentum. 
    - Jan Ivar is keen to get involved in land things, esp Norway simulations and calibration/DA workflows. 
+   - 
 
 - Not Wins
    - WIEMIP data is very distracting and interesting. 
  
 - To discuss
+   - Historical simulations - what to do about tiny patch/LU fix? Continue historical, check climate. Fix comes in with beta29. Included in scenarios.
+   - Cmor issues
    - Hui's crop modeling project. 
-   - AI4PEX tree killing issues. 
+   - AI4PEX tree killing issues - try using harvest code - land use file with 100% harvest for first year, 0% other years, logging event code set to Jan 1st - 19500101. 
    - Documentation paper. 
+   
 
 
 
