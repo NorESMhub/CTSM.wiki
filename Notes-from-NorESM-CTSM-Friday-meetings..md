@@ -18,6 +18,7 @@ https://github.com/NorESMhub/CTSM/issues/188
 
 - To discuss
    - Ongoing bugfix complexity
+   - Various CMORization miggles. (https://github.com/ESMCI/cmip7-prep/issues/) 
 
 
 - To Do 
