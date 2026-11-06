@@ -8,6 +8,19 @@ https://github.com/orgs/NorESMhub/projects/9
 - Question for @mvdebolskiy @ckoven: we can't remember why FATES_LHFLUX_LU and FATES_SHFLUX_LU to issue 
 https://github.com/NorESMhub/CTSM/issues/188
 
+## Dec 6th 2026
+
+- WINS
+   - FATES has probably the only remotely defensible simulation of the ecology of the Amazon in CMIP7 
+
+- NOT WINS
+   - Ongoing bugfix complexity
+
+- To discuss
+   - Ongoing bugfix complexity
+
+
+- To Do 
 
 ## Oct 29th 2026
 - WINS
