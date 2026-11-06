@@ -4,25 +4,38 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
-## Oct 23th 2026
-- Question for @mvdebolskiy @ckoven: we can't remember why FATES_LHFLUX_LU and FATES_SHFLUX_LU to issue 
-https://github.com/NorESMhub/CTSM/issues/188
 
 ## Dec 6th 2026
 
 - WINS
    - FATES has probably the only remotely defensible simulation of the ecology of the Amazon in CMIP7 
+   - CMORization tool is amazing. :) 
+   - Jessie successfully killed trees in AI4PEX simulations. 
 
 - NOT WINS
    - Ongoing bugfix complexity
+   - PE layout concerns (non-BFB changes) 
 
-- To discuss
+- To Discuss
    - Ongoing bugfix complexity
-   - Various CMORization miggles. (https://github.com/ESMCI/cmip7-prep/issues/) 
-   - AI4PEX tree killing issues? 
+      - Ryans fix creates large differences in VegC (1Gt/20 years). And possibly has infinite loops. Fixing these still generates large differences. 
+      - Marit's fix does not change answers noticeably. 
+      - Tests do fix the bug :) 
+      - We still need to review Marit's fix as it is mostly vibe-coded :) 
+      
 
+   - PE layout concerns (non-BFB changes) 
+      - Year boundary problem. Is it caused by land use? Can we run with PotVeg?  Not spun up... Jessie has a spun up potential vegetation? 
+      - Need to figure out the minimum test that captures the error (Dec28-1Jan) (Mariana)
+      - Maybe do a report on the code to scan for elements that are triggered by the end of the year. 
+
+   - Various CMORization niggles. (https://github.com/ESMCI/cmip7-prep/issues/) 
 
 - To Do 
+   - Review Marit's code. 
+   - Matvey to sanitise Marit's PR. 
+   - Ideally add some more comments to functions of PR. 
+   - Mariana to follow up Matveys 5y ERP tests 
 
 ## Oct 29th 2026
 - WINS
