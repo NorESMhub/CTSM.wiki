@@ -4,6 +4,21 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
+## Dec 13th 2026
+- WINS
+   - Fix for small patches seems ready to go. 
+   - Global Carbon Budget plots look pretty good wrt FATES results
+
+
+- NOT WINS
+   - Still have year boundary issue
+   - Mid-20thC forest clearing flux 
+
+- To discuss
+   - CMORization testing 
+   - Year boundary issue 
+   - 
+
 
 ## Dec 6th 2026
 
