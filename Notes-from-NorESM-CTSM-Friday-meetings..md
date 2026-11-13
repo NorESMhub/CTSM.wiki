@@ -4,20 +4,46 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
-## Dec 13th 2026
+## Nov 13th 2026
 - WINS
-   - Fix for small patches seems ready to go. 
-   - Global Carbon Budget plots look pretty good wrt FATES results
-
+   - Fix for small patches seems ready to go.  Plan is to add Marit's fix to the release branch of NorESM3 and then maybe use Ryan's fix for development/NGEET? 
+   - Finished ESM-hist! 
+   - CMIP7 simulation tracker dashboard :) 
+   - Global Carbon Budget plots look pretty good wrt FATES results. 
+   - Marit is going to Greece.
 
 - NOT WINS
    - Still have year boundary issue
-   - Mid-20thC forest clearing flux 
+   - Microsoft is all messed up. Need to have a google chat instead? 
+   - Mid-20thC forest clearing flux causes 20ppm high deviation in emissions-driven historical runs 
+   - Marit away next week. 
 
-- To discuss
-   - CMORization testing 
-   - Year boundary issue 
-   - 
+- To Discuss
+   - CMORization/CMIP prep testing 
+      - Workflow stopped when it encountered a missing variable.  Needs to be set to keep going. Change so that this is the default. 
+      - New code which deals with the additional dimension outputs to be tested.
+      -  
+   - Year boundary issue: can't reproduce in offline forcing... Is definitely land as Mats test isolated the impact of the land. 
+   - Small patch fix. When to bring in? 
+      - 1a. At the end of all the 2deg historical runs? 
+      - 1b. After three first historical runs but before the last 2 historical runs? 
+      - 2. After the 2deg Scenario runs but before the 1deg historical runs? 
+      - 3. As soon as possible irrespective and document what we did with the namelist? 
+
+- To Do
+   - Offline future? scenarios with and without the bug fix at ne16?
+   - Land use driver generation : needed for Scenario compsets. Need to tell Dirk where the existing compsets are via his issue.  
+      - Jessie has created the scenario forcing for VL and H and maybe M. 
+      - HL & LN need creating. 
+      - ML L are still missing from CMIP/Louise. 
+      - Extensions for most of these are missing. 
+      - Need to make a note of which forcings need regenerating on the FATES tool repo. Matvey can note which ones need to be remade. 
+   - Edit Jorg's issues to tell him to change the namelist option for runs 4 & 5 if available. 
+   - Make history file differences for the restarted and not restarted year boundary runs to try and focus on where they differences might be. 
+
+- Misc 
+   - Bill Collins visit. 
+   - CLM tutorial. 
 
 
 ## Dec 6th 2026
