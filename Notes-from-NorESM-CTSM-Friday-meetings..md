@@ -8,19 +8,33 @@ https://github.com/orgs/NorESMhub/projects/9
 - WINS
    - Historical simulations still going
    - CLM tutorial seemed to go OK and people had lots of questions about exotic uses for FATES
- 
 
 - NOT WINS
-   - Unsure what to do wrt the year boundary issue
+   - Unsure what to do wrt the year boundary issue. Probably we do not need to prioritise this right now.
+   -  
 
-- To discuss
+- To Discuss
    - CMIP7 usermods changes PR
+       - Some variables in 3h tape are not actually needed. 
+       - Instantaneous VEGC_LU is needed. 
+       - Can't do any of the other _LU instantaneous outputs but those are requested by LUMIP and LUMIP is not actually a thing any more. 
+
+
+   - Population density data for scenarios (Fang Li, not on Derecho.)
    - LU scenario forcing files
+      - LN HL HL-ext
       - f19 y2000 land-use forcing files? (for Zosia)
    - Testing CMORization of higher dim. variables. 
 
-  
 - To Do
+   - Wait on and/or pester NCAR to process the population density. 
+   - Kjetil will reply to Mariana. 
+  
+- Simulations
+   - DA-MIP first, and then scenarios. Øyvind doing those. 
+   - ScenarioMIP waiting on forcings. 
+
+
 
 ## Nov 13th 2026
 - WINS
