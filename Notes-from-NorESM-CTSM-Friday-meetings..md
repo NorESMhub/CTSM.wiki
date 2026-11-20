@@ -4,6 +4,24 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
+# Nov 20th 2026
+- WINS
+   - Historical simulations still going
+   - CLM tutorial seemed to go OK and people had lots of questions about exotic uses for FATES
+ 
+
+- NOT WINS
+   - Unsure what to do wrt the year boundary issue
+
+- To discuss
+   - CMIP7 usermods changes PR
+   - LU scenario forcing files
+      - f19 y2000 land-use forcing files? (for Zosia)
+   - Testing CMORization of higher dim. variables. 
+
+  
+- To Do
+
 ## Nov 13th 2026
 - WINS
    - Fix for small patches seems ready to go.  Plan is to add Marit's fix to the release branch of NorESM3 and then maybe use Ryan's fix for development/NGEET? 
