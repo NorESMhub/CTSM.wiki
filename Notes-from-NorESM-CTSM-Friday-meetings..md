@@ -4,14 +4,13 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
-# Nov 20th 2026
+## Nov 20th 2026
 - WINS
    - Historical simulations still going
    - CLM tutorial seemed to go OK and people had lots of questions about exotic uses for FATES
 
 - NOT WINS
    - Unsure what to do wrt the year boundary issue. Probably we do not need to prioritise this right now.
-   -  
 
 - To Discuss
    - CMIP7 usermods changes PR
@@ -29,6 +28,8 @@ https://github.com/orgs/NorESMhub/projects/9
 - To Do
    - Wait on and/or pester NCAR to process the population density. 
    - Kjetil will reply to Mariana. 
+   - Matvey to make changes to usermods PR
+   - Matvey to make a script to change permissions for Kjetil & Jessie's data storage. Relating to https://github.com/NorESMhub/cime/pull/122
   
 - Simulations
    - DA-MIP first, and then scenarios. Øyvind doing those. 
