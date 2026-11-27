@@ -9,6 +9,7 @@ https://github.com/orgs/NorESMhub/projects/9
    - CMIP7 simulations still going :)
    - C4MIP simulations mostly done and Flat10MIP ongoing
    - Inputs aren't going to be deleted for some more time... 
+   - Jessie is done with WIEMIP! :) 
 
 - NOT WINS
    - Discovered bugs in mortality units that make some of the outputs inviable.
