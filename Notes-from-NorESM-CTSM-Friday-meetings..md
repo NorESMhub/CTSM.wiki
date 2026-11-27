@@ -24,11 +24,15 @@ https://github.com/orgs/NorESMhub/projects/9
 - To Do  
    - Merge extensions PR: Jessie. 
    - Scenario compsets and land use 
-   - Make PRs for the mortality units issues : Rosie 
+   - Make PRs for the mortality units issues to noresm3_0_rel branch : Rosie 
 https://github.com/NGEET/fates/issues/1644
 https://github.com/NGEET/fates/issues/1651
 https://github.com/NGEET/fates/issues/1650
    - Bonus add fields for outputting the missing components of mortality_cflux_pf
+
+   - 
+
+Matvey leaving on 14th Dec. 
 
 
 ## Nov 20th 2026
