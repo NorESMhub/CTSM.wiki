@@ -4,6 +4,33 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
+## Nov 27th 2026
+- WINS
+   - CMIP7 simulations still going :)
+   - C4MIP simulations mostly done and Flat10MIP ongoing
+   - Inputs aren't going to be deleted for some more time... 
+
+- NOT WINS
+   - Discovered bugs in mortality units that make some of the outputs inviable.
+   - 
+
+- To Discuss
+   - What do do with unit change issues.  Try and fix asap to add in before the scenarios start. 
+   - Population density from last week. This is done :) 
+   - High dimensional output in CMIP7-prep
+   - Land MIP instructions somewhat missing. 
+   - High output last 20 years simulation. 
+
+- To Do  
+   - Merge extensions PR: Jessie. 
+   - Scenario compsets and land use 
+   - Make PRs for the mortality units issues : Rosie 
+https://github.com/NGEET/fates/issues/1644
+https://github.com/NGEET/fates/issues/1651
+https://github.com/NGEET/fates/issues/1650
+   - Bonus add fields for outputting the missing components of mortality_cflux_pf
+
+
 ## Nov 20th 2026
 - WINS
    - Historical simulations still going
