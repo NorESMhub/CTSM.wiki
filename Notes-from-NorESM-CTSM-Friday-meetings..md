@@ -4,6 +4,12 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
+## Dec 4th 2026
+
+- Retuning for MM simulations. 
+- Out of dat defaults for I2000Clm60FatesCrujraRs compset in Zosia's runs
+- Single site configurations
+
 ## Nov 27th 2026
 - WINS
    - CMIP7 simulations still going :)
