@@ -14,7 +14,7 @@ https://github.com/orgs/NorESMhub/projects/9
    
 - NOT WINS
    - CMORization needs more attention
-   - Rather urgent deliverabøe 
+   - Rather urgent deliverable 
 
 
 - To discuss
