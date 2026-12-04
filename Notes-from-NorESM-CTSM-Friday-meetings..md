@@ -6,7 +6,7 @@ https://github.com/orgs/NorESMhub/projects/9
 
 ## Dec 4th 2026
 
-- WUNS
+- WINS
    - Zosia has set up FATES for fire PPE work :)
    - Jessie is done with WIEMIP! 
    - Coupled simulations still going 
@@ -14,14 +14,34 @@ https://github.com/orgs/NorESMhub/projects/9
    
 - NOT WINS
    - CMORization needs more attention
-   - Rather urgent deliverable 
+   - Rather urgent deliverable NextGenCarbon tuning infrastructure. 
 
 
 - To discuss
    - Mortality fixes in Scenarios. 
+      - Logging and impact mortality fixes on Jessie' branch. 
+      - Test PRs already on FATES/noresm
+
+   - Extensions. No LU extensions for the scenarios in question. Will be created in due course... (downstream of LUH3) 
+   - Reconciling FATES release. 
+      - Adrianna running NOCOMP spinups for CLM release. 
+      - Matter of (Matvey's) time in fixing up the land only configurations. No I2000 cases in NorESM, for example 
+      - All defaults are on the NGEET repo for e.g. norman. 
+      - Make issue that changes the defaults for norman/twostream. 
+
    - CMIP7 prep discussion
-   - Retuning for MM simulations. 
+      - Marit has a PR on soil pools. 
+      - 
+
+   - Retuning for MM simulations. Kjetil needs to start MM spinup early next week. 
    - Single site tuning strategy for biomass biases. 
+
+- TO DO
+   - Test / pull in the mortality flux PRs: Matvey
+   - Make PR for fix to https://github.com/NGEET/fates/issues/1644 JESSIE 
+   - Add the fields we know we do not want to https://github.com/ESMCI/cmip7-prep/pull/192.  Looking at the https://ns9560k.web.sigma2.no/datalake/diagnostics/noresm/cmip7_planning/validation/n1850esmGHGGaxg.LM.nor30b27.003.20261024/index.html 
+for the missing fields. 
+
 
 
 <img width="893" height="155" alt="image" src="https://github.com/user-attachments/assets/0eb7cd1e-1c20-4aa3-bbf8-38c219908494" />
