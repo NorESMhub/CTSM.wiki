@@ -27,6 +27,9 @@ https://github.com/orgs/NorESMhub/projects/9
 
 <img width="893" height="155" alt="image" src="https://github.com/user-attachments/assets/0eb7cd1e-1c20-4aa3-bbf8-38c219908494" />
 
+<img width="1327" height="1345" alt="image" src="https://github.com/user-attachments/assets/733d9047-b297-4717-872d-4c15084ff992" />
+
+
 - Out of date defaults for I2000Clm60FatesCrujraRs compset in Zosia's runs
 
 
