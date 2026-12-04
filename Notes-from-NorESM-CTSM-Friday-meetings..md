@@ -10,6 +10,7 @@ https://github.com/orgs/NorESMhub/projects/9
    - Zosia has set up FATES for fire PPE work :)
    - Jessie is done with WIEMIP! 
    - Coupled simulations still going 
+   - Mortality fixes in new AI4PEX simulations. 
    
 - NOT WINS
    - CMORization needs more attention
@@ -17,9 +18,7 @@ https://github.com/orgs/NorESMhub/projects/9
 
 
 - To discuss
-
-
-- To discuss
+   - Mortality fixes in Scenarios. 
    - CMIP7 prep discussion
    - Retuning for MM simulations. 
    - Single site tuning strategy for biomass biases. 
