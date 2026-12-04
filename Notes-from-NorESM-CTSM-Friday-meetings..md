@@ -6,9 +6,29 @@ https://github.com/orgs/NorESMhub/projects/9
 
 ## Dec 4th 2026
 
-- Retuning for MM simulations. 
-- Out of dat defaults for I2000Clm60FatesCrujraRs compset in Zosia's runs
-- Single site configurations
+- WUNS
+   - Zosia has set up FATES for fire PPE work :)
+   - Jessie is done with WIEMIP! 
+   - Coupled simulations still going 
+   
+- NOT WINS
+   - CMORization needs more attention
+   - Rather urgent deliverabøe 
+
+
+- To discuss
+
+
+- To discuss
+   - CMIP7 prep discussion
+   - Retuning for MM simulations. 
+   - Single site tuning strategy for biomass biases. 
+
+
+<img width="893" height="155" alt="image" src="https://github.com/user-attachments/assets/0eb7cd1e-1c20-4aa3-bbf8-38c219908494" />
+
+- Out of date defaults for I2000Clm60FatesCrujraRs compset in Zosia's runs
+
 
 ## Nov 27th 2026
 - WINS
