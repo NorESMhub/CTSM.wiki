@@ -9,18 +9,24 @@ https://github.com/orgs/NorESMhub/projects/9
 - WINS
    - Ongoing not crashed NorESM simulations. 
    - FATES comparisons with hi-res biomass density and height distribution plots are a) possible and b) not too bad. 
+   - New global total widget on CMIP7 tracker :) 
 
--Not wins
-   - CMORization is very hard
-   - Discovered that there is a tendency for pasture to be dead in animated simulations. Need to check if this a general issue. But too late to change if it is... 
+- Not wins
+   - CMORization is very hard.
+   - Discovered that there is a tendency for pasture to be dead in animated simulations. 
 
 - To discuss
-   - Various CMIP7prep issues. 
-   - Offline Scenarios? To check if they crash?
+   - Various CMIP7prep issues.
 
 
 
-## Dec 4th 2026
+   - Contingencies for holidays. 
+      - If the LU forcing for four missing scenarios happens, Matvey will leave instructions for how to add them.
+      - Expt. with 2021 steady state initial conditions. We don't know which one it is. Dirk or Steve do know. 
+
+- To Do 
+   - Land-hist. Clarify when to spin up, but probably 1850. https://wcrp-cmip.github.io/cmip7-guidance/latest/CMIP7/Experiment_set_up_and_Forcings/land-hist/
+   - Will help with testing CMIP machinery. 
 
 - WINS
    - Zosia has set up FATES for fire PPE work :)
