@@ -4,6 +4,22 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
+## Dec 11th 2026
+
+- WINS
+   - Ongoing not crashed NorESM simulations. 
+   - FATES comparisons with hi-res biomass density and height distribution plots are a) possible and b) not too bad. 
+
+-Not wins
+   - CMORization is very hard
+   - Discovered that there is a tendency for pasture to be dead in animated simulations. Need to check if this a general issue. But too late to change if it is... 
+
+- To discuss
+   - Various CMIP7prep issues. 
+   - Offline Scenarios? To check if they crash?
+
+
+
 ## Dec 4th 2026
 
 - WINS
