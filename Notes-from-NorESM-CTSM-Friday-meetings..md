@@ -4,6 +4,26 @@ https://github.com/orgs/NorESMhub/projects/5
 Plans for simulations
 https://github.com/orgs/NorESMhub/projects/9
 
+## Dec 18th 2026
+
+- WINS 
+   - Only wins!
+   - Runs continue to not crash.
+   - It's Christmas!
+   - Lots of niggly things fixed in CMIP7prep. (thanks Marit and Jessie!)
+   - Karstein had a NorESM intro. 
+   - Bergen people have a grant to do DA calibration. 
+   - Zosia's spinup working
+
+- To discuss 
+   - Description paper
+   - Calibration workflow 
+   - OKing the runs for CMORization. 
+       
+      
+
+
+
 ## Dec 11th 2026
 
 - WINS
